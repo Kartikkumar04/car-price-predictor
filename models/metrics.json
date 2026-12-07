@@ -1,0 +1,912 @@
+{
+  "best_model": "Gradient Boosting",
+  "best_metrics": {
+    "model": "Gradient Boosting",
+    "r2": 0.9798,
+    "rmse_lakhs": 0.6487,
+    "mae_lakhs": 0.4073,
+    "mape_pct": 11.12,
+    "cv_r2_mean": 0.9821,
+    "cv_r2_std": 0.0033
+  },
+  "model_comparison": [
+    {
+      "model": "Gradient Boosting",
+      "r2": 0.9798,
+      "rmse_lakhs": 0.6487,
+      "mae_lakhs": 0.4073,
+      "mape_pct": 11.12,
+      "cv_r2_mean": 0.9821,
+      "cv_r2_std": 0.0033
+    },
+    {
+      "model": "Extra Trees",
+      "r2": 0.9749,
+      "rmse_lakhs": 0.7232,
+      "mae_lakhs": 0.4535,
+      "mape_pct": 12.12,
+      "cv_r2_mean": 0.9758,
+      "cv_r2_std": 0.0036
+    },
+    {
+      "model": "Random Forest",
+      "r2": 0.96,
+      "rmse_lakhs": 0.9124,
+      "mae_lakhs": 0.5835,
+      "mape_pct": 15.28,
+      "cv_r2_mean": 0.9536,
+      "cv_r2_std": 0.0056
+    },
+    {
+      "model": "Ridge Regression",
+      "r2": 0.8073,
+      "rmse_lakhs": 2.0031,
+      "mae_lakhs": 1.1793,
+      "mape_pct": 37.56,
+      "cv_r2_mean": 0.7885,
+      "cv_r2_std": 0.0148
+    },
+    {
+      "model": "Linear Regression",
+      "r2": 0.8063,
+      "rmse_lakhs": 2.0082,
+      "mae_lakhs": 1.1929,
+      "mape_pct": 38.23,
+      "cv_r2_mean": 0.7852,
+      "cv_r2_std": 0.0165
+    }
+  ],
+  "feature_importance": [
+    {
+      "feature": "car_age",
+      "importance_mean": 0.4033,
+      "importance_std": 0.0606
+    },
+    {
+      "feature": "max_power_bhp",
+      "importance_mean": 0.372,
+      "importance_std": 0.0533
+    },
+    {
+      "feature": "year",
+      "importance_mean": 0.1687,
+      "importance_std": 0.024
+    },
+    {
+      "feature": "engine_cc",
+      "importance_mean": 0.056,
+      "importance_std": 0.003
+    },
+    {
+      "feature": "km_driven",
+      "importance_mean": 0.0233,
+      "importance_std": 0.0035
+    },
+    {
+      "feature": "model",
+      "importance_mean": 0.0115,
+      "importance_std": 0.0023
+    },
+    {
+      "feature": "owner_rank",
+      "importance_mean": 0.0111,
+      "importance_std": 0.0015
+    },
+    {
+      "feature": "brand",
+      "importance_mean": 0.0084,
+      "importance_std": 0.001
+    },
+    {
+      "feature": "mileage_kmpl",
+      "importance_mean": 0.0081,
+      "importance_std": 0.0013
+    },
+    {
+      "feature": "log_km_driven",
+      "importance_mean": 0.0081,
+      "importance_std": 0.0015
+    },
+    {
+      "feature": "fuel_type",
+      "importance_mean": 0.0052,
+      "importance_std": 0.0007
+    },
+    {
+      "feature": "brand_tier",
+      "importance_mean": 0.0051,
+      "importance_std": 0.0015
+    },
+    {
+      "feature": "transmission",
+      "importance_mean": 0.0038,
+      "importance_std": 0.001
+    },
+    {
+      "feature": "km_per_year",
+      "importance_mean": 0.0013,
+      "importance_std": 0.0004
+    },
+    {
+      "feature": "power_to_cc_ratio",
+      "importance_mean": 0.0007,
+      "importance_std": 0.0005
+    },
+    {
+      "feature": "seller_type",
+      "importance_mean": 0.0003,
+      "importance_std": 0.001
+    },
+    {
+      "feature": "seats",
+      "importance_mean": -0.0,
+      "importance_std": 0.0
+    }
+  ],
+  "cleaning_report": {
+    "initial_rows": 1620,
+    "duplicates_removed": 18,
+    "outliers_removed": 2,
+    "final_rows": 1600,
+    "imputed_values": {
+      "mileage_kmpl": 49,
+      "engine_cc": 33,
+      "max_power_bhp": 26,
+      "seats": 38
+    }
+  },
+  "train_rows": 1280,
+  "test_rows": 320,
+  "diagnostics_sample": [
+    {
+      "actual": 1.68,
+      "predicted": 1.45,
+      "car": "Tata Tiago (2018)"
+    },
+    {
+      "actual": 4.06,
+      "predicted": 5.2,
+      "car": "Mahindra Scorpio-N (2019)"
+    },
+    {
+      "actual": 14.47,
+      "predicted": 14.18,
+      "car": "Skoda Kushaq (2025)"
+    },
+    {
+      "actual": 9.78,
+      "predicted": 9.55,
+      "car": "Mahindra Scorpio-N (2021)"
+    },
+    {
+      "actual": 0.85,
+      "predicted": 0.75,
+      "car": "Maruti Suzuki Ertiga (2011)"
+    },
+    {
+      "actual": 23.31,
+      "predicted": 20.7,
+      "car": "Toyota Fortuner (2022)"
+    },
+    {
+      "actual": 10.51,
+      "predicted": 10.42,
+      "car": "Honda Amaze (2026)"
+    },
+    {
+      "actual": 4.2,
+      "predicted": 4.5,
+      "car": "Tata Punch (2023)"
+    },
+    {
+      "actual": 3.71,
+      "predicted": 3.08,
+      "car": "Honda City (2018)"
+    },
+    {
+      "actual": 2.73,
+      "predicted": 3.52,
+      "car": "Volkswagen Polo (2020)"
+    },
+    {
+      "actual": 5.17,
+      "predicted": 5.63,
+      "car": "Mahindra XUV300 (2021)"
+    },
+    {
+      "actual": 8.3,
+      "predicted": 7.4,
+      "car": "Maruti Suzuki Baleno (2026)"
+    },
+    {
+      "actual": 2.2,
+      "predicted": 2.08,
+      "car": "Mahindra Bolero (2019)"
+    },
+    {
+      "actual": 6.48,
+      "predicted": 6.37,
+      "car": "Mahindra Bolero (2022)"
+    },
+    {
+      "actual": 7.47,
+      "predicted": 7.28,
+      "car": "Mahindra Bolero (2024)"
+    },
+    {
+      "actual": 3.03,
+      "predicted": 2.79,
+      "car": "Skoda Octavia (2015)"
+    },
+    {
+      "actual": 15.19,
+      "predicted": 12.45,
+      "car": "Volkswagen Virtus (2026)"
+    },
+    {
+      "actual": 5.08,
+      "predicted": 5.21,
+      "car": "Toyota Glanza (2022)"
+    },
+    {
+      "actual": 7.3,
+      "predicted": 7.87,
+      "car": "Hyundai Creta (2021)"
+    },
+    {
+      "actual": 3.23,
+      "predicted": 3.23,
+      "car": "Toyota Glanza (2019)"
+    },
+    {
+      "actual": 0.96,
+      "predicted": 1.06,
+      "car": "Kia Sonet (2013)"
+    },
+    {
+      "actual": 1.12,
+      "predicted": 1.04,
+      "car": "Honda City (2012)"
+    },
+    {
+      "actual": 4.51,
+      "predicted": 4.4,
+      "car": "Hyundai Venue (2020)"
+    },
+    {
+      "actual": 2.94,
+      "predicted": 3.35,
+      "car": "Tata Tiago (2022)"
+    },
+    {
+      "actual": 1.53,
+      "predicted": 1.53,
+      "car": "Kia Seltos (2013)"
+    },
+    {
+      "actual": 10.24,
+      "predicted": 10.7,
+      "car": "Kia Sonet (2026)"
+    },
+    {
+      "actual": 0.85,
+      "predicted": 1.08,
+      "car": "Maruti Suzuki Dzire (2012)"
+    },
+    {
+      "actual": 4.97,
+      "predicted": 5.46,
+      "car": "Mahindra Thar (2019)"
+    },
+    {
+      "actual": 2.83,
+      "predicted": 2.71,
+      "car": "Mahindra Thar (2017)"
+    },
+    {
+      "actual": 0.85,
+      "predicted": 0.63,
+      "car": "Maruti Suzuki Wagon R (2011)"
+    },
+    {
+      "actual": 1.53,
+      "predicted": 1.74,
+      "car": "Honda City (2011)"
+    },
+    {
+      "actual": 6.95,
+      "predicted": 7.48,
+      "car": "Tata Harrier (2020)"
+    },
+    {
+      "actual": 1.21,
+      "predicted": 1.34,
+      "car": "Maruti Suzuki Brezza (2012)"
+    },
+    {
+      "actual": 7.68,
+      "predicted": 7.58,
+      "car": "Maruti Suzuki Baleno (2025)"
+    },
+    {
+      "actual": 3.48,
+      "predicted": 2.93,
+      "car": "Toyota Fortuner (2011)"
+    },
+    {
+      "actual": 7.28,
+      "predicted": 9.05,
+      "car": "Maruti Suzuki Dzire (2026)"
+    },
+    {
+      "actual": 13.42,
+      "predicted": 13.82,
+      "car": "Hyundai Creta (2024)"
+    },
+    {
+      "actual": 1.9,
+      "predicted": 2.32,
+      "car": "Renault Kwid (2021)"
+    },
+    {
+      "actual": 13.68,
+      "predicted": 14.27,
+      "car": "Mahindra XUV700 (2024)"
+    },
+    {
+      "actual": 1.31,
+      "predicted": 1.61,
+      "car": "Renault Kwid (2019)"
+    },
+    {
+      "actual": 3.43,
+      "predicted": 2.98,
+      "car": "Honda City (2018)"
+    },
+    {
+      "actual": 1.39,
+      "predicted": 1.52,
+      "car": "Maruti Suzuki Swift (2016)"
+    },
+    {
+      "actual": 4.42,
+      "predicted": 3.76,
+      "car": "Toyota Innova Crysta (2016)"
+    },
+    {
+      "actual": 0.85,
+      "predicted": 1.08,
+      "car": "Renault Kwid (2017)"
+    },
+    {
+      "actual": 5.95,
+      "predicted": 5.99,
+      "car": "Tata Harrier (2019)"
+    },
+    {
+      "actual": 1.16,
+      "predicted": 1.35,
+      "car": "Tata Nexon (2014)"
+    },
+    {
+      "actual": 0.85,
+      "predicted": 0.95,
+      "car": "Renault Kwid (2015)"
+    },
+    {
+      "actual": 3.67,
+      "predicted": 3.34,
+      "car": "Tata Altroz (2021)"
+    },
+    {
+      "actual": 1.52,
+      "predicted": 1.49,
+      "car": "Tata Altroz (2016)"
+    },
+    {
+      "actual": 0.85,
+      "predicted": 0.99,
+      "car": "Toyota Glanza (2012)"
+    },
+    {
+      "actual": 2.55,
+      "predicted": 2.43,
+      "car": "Hyundai Verna (2015)"
+    },
+    {
+      "actual": 1.51,
+      "predicted": 1.46,
+      "car": "Mahindra Bolero (2013)"
+    },
+    {
+      "actual": 1.97,
+      "predicted": 1.95,
+      "car": "Mahindra Scorpio-N (2015)"
+    },
+    {
+      "actual": 14.86,
+      "predicted": 13.71,
+      "car": "Hyundai Creta (2025)"
+    },
+    {
+      "actual": 13.38,
+      "predicted": 9.68,
+      "car": "MG Hector (2023)"
+    },
+    {
+      "actual": 15.49,
+      "predicted": 14.0,
+      "car": "Mahindra XUV700 (2023)"
+    },
+    {
+      "actual": 10.4,
+      "predicted": 8.93,
+      "car": "Hyundai Verna (2023)"
+    },
+    {
+      "actual": 0.85,
+      "predicted": 0.86,
+      "car": "Hyundai i20 (2013)"
+    },
+    {
+      "actual": 0.94,
+      "predicted": 0.62,
+      "car": "Mahindra XUV300 (2011)"
+    },
+    {
+      "actual": 0.89,
+      "predicted": 0.79,
+      "car": "Mahindra XUV300 (2013)"
+    },
+    {
+      "actual": 18.14,
+      "predicted": 17.12,
+      "car": "Hyundai Creta (2026)"
+    },
+    {
+      "actual": 8.26,
+      "predicted": 8.02,
+      "car": "Mahindra Thar (2022)"
+    },
+    {
+      "actual": 1.03,
+      "predicted": 1.56,
+      "car": "Renault Kwid (2017)"
+    },
+    {
+      "actual": 3.24,
+      "predicted": 3.22,
+      "car": "Kia Sonet (2019)"
+    },
+    {
+      "actual": 5.12,
+      "predicted": 4.74,
+      "car": "Mahindra XUV300 (2020)"
+    },
+    {
+      "actual": 8.44,
+      "predicted": 7.54,
+      "car": "Toyota Glanza (2025)"
+    },
+    {
+      "actual": 5.17,
+      "predicted": 5.31,
+      "car": "Skoda Octavia (2018)"
+    },
+    {
+      "actual": 0.85,
+      "predicted": 0.63,
+      "car": "Maruti Suzuki Dzire (2011)"
+    },
+    {
+      "actual": 7.93,
+      "predicted": 8.59,
+      "car": "Mahindra XUV300 (2024)"
+    },
+    {
+      "actual": 3.69,
+      "predicted": 4.01,
+      "car": "Tata Punch (2022)"
+    },
+    {
+      "actual": 0.85,
+      "predicted": 0.81,
+      "car": "Maruti Suzuki Baleno (2013)"
+    },
+    {
+      "actual": 1.0,
+      "predicted": 1.06,
+      "car": "Hyundai Grand i10 Nios (2013)"
+    },
+    {
+      "actual": 6.37,
+      "predicted": 6.48,
+      "car": "Mahindra Thar (2020)"
+    },
+    {
+      "actual": 3.7,
+      "predicted": 3.41,
+      "car": "Skoda Kushaq (2018)"
+    },
+    {
+      "actual": 5.97,
+      "predicted": 6.93,
+      "car": "Mahindra XUV700 (2020)"
+    },
+    {
+      "actual": 1.21,
+      "predicted": 1.21,
+      "car": "Honda City (2012)"
+    },
+    {
+      "actual": 3.03,
+      "predicted": 3.19,
+      "car": "Maruti Suzuki Baleno (2021)"
+    },
+    {
+      "actual": 1.01,
+      "predicted": 0.87,
+      "car": "Volkswagen Polo (2015)"
+    },
+    {
+      "actual": 9.97,
+      "predicted": 8.84,
+      "car": "Kia Seltos (2023)"
+    },
+    {
+      "actual": 2.02,
+      "predicted": 1.81,
+      "car": "Maruti Suzuki Brezza (2015)"
+    },
+    {
+      "actual": 5.92,
+      "predicted": 5.65,
+      "car": "Tata Harrier (2019)"
+    },
+    {
+      "actual": 3.46,
+      "predicted": 3.1,
+      "car": "Hyundai Creta (2018)"
+    },
+    {
+      "actual": 3.82,
+      "predicted": 4.13,
+      "car": "Skoda Kushaq (2019)"
+    },
+    {
+      "actual": 0.85,
+      "predicted": 1.09,
+      "car": "Renault Kwid (2015)"
+    },
+    {
+      "actual": 3.48,
+      "predicted": 3.06,
+      "car": "Maruti Suzuki Ertiga (2019)"
+    },
+    {
+      "actual": 5.71,
+      "predicted": 6.36,
+      "car": "Mahindra XUV700 (2019)"
+    },
+    {
+      "actual": 12.18,
+      "predicted": 11.37,
+      "car": "Maruti Suzuki Brezza (2026)"
+    },
+    {
+      "actual": 10.0,
+      "predicted": 9.01,
+      "car": "Hyundai Venue (2024)"
+    },
+    {
+      "actual": 15.16,
+      "predicted": 15.65,
+      "car": "MG Hector (2024)"
+    },
+    {
+      "actual": 6.94,
+      "predicted": 7.41,
+      "car": "Tata Punch (2026)"
+    },
+    {
+      "actual": 1.75,
+      "predicted": 2.03,
+      "car": "Kia Seltos (2012)"
+    },
+    {
+      "actual": 2.04,
+      "predicted": 2.05,
+      "car": "Hyundai i20 (2016)"
+    },
+    {
+      "actual": 11.59,
+      "predicted": 12.03,
+      "car": "Mahindra Thar (2024)"
+    },
+    {
+      "actual": 2.13,
+      "predicted": 1.98,
+      "car": "Toyota Innova Crysta (2013)"
+    },
+    {
+      "actual": 6.33,
+      "predicted": 6.13,
+      "car": "Maruti Suzuki Ertiga (2022)"
+    },
+    {
+      "actual": 1.71,
+      "predicted": 2.2,
+      "car": "Mahindra Bolero (2017)"
+    },
+    {
+      "actual": 2.26,
+      "predicted": 2.21,
+      "car": "Tata Altroz (2019)"
+    },
+    {
+      "actual": 5.14,
+      "predicted": 5.63,
+      "car": "Maruti Suzuki Swift (2024)"
+    },
+    {
+      "actual": 5.18,
+      "predicted": 5.55,
+      "car": "Honda Amaze (2023)"
+    },
+    {
+      "actual": 14.52,
+      "predicted": 12.83,
+      "car": "Toyota Fortuner (2020)"
+    },
+    {
+      "actual": 0.88,
+      "predicted": 1.14,
+      "car": "Maruti Suzuki Swift (2013)"
+    },
+    {
+      "actual": 0.85,
+      "predicted": 0.49,
+      "car": "Tata Altroz (2012)"
+    },
+    {
+      "actual": 2.79,
+      "predicted": 3.08,
+      "car": "Renault Kwid (2021)"
+    },
+    {
+      "actual": 7.81,
+      "predicted": 7.78,
+      "car": "Mahindra Scorpio-N (2021)"
+    },
+    {
+      "actual": 3.21,
+      "predicted": 2.67,
+      "car": "Maruti Suzuki Baleno (2020)"
+    },
+    {
+      "actual": 2.25,
+      "predicted": 2.06,
+      "car": "MG Hector (2014)"
+    },
+    {
+      "actual": 4.98,
+      "predicted": 5.09,
+      "car": "Tata Tiago (2024)"
+    },
+    {
+      "actual": 10.03,
+      "predicted": 9.7,
+      "car": "Kia Sonet (2026)"
+    },
+    {
+      "actual": 4.37,
+      "predicted": 4.98,
+      "car": "Toyota Glanza (2023)"
+    },
+    {
+      "actual": 9.21,
+      "predicted": 9.89,
+      "car": "Maruti Suzuki Ertiga (2024)"
+    },
+    {
+      "actual": 6.83,
+      "predicted": 6.73,
+      "car": "Skoda Kushaq (2022)"
+    },
+    {
+      "actual": 3.82,
+      "predicted": 3.27,
+      "car": "Renault Kwid (2024)"
+    },
+    {
+      "actual": 0.91,
+      "predicted": 0.93,
+      "car": "Tata Nexon (2013)"
+    },
+    {
+      "actual": 16.23,
+      "predicted": 14.27,
+      "car": "Skoda Kushaq (2026)"
+    },
+    {
+      "actual": 1.47,
+      "predicted": 1.56,
+      "car": "Maruti Suzuki Swift (2019)"
+    },
+    {
+      "actual": 1.54,
+      "predicted": 1.43,
+      "car": "Maruti Suzuki Baleno (2017)"
+    },
+    {
+      "actual": 1.43,
+      "predicted": 1.22,
+      "car": "Tata Tiago (2018)"
+    },
+    {
+      "actual": 1.73,
+      "predicted": 1.6,
+      "car": "Tata Nexon (2015)"
+    },
+    {
+      "actual": 1.72,
+      "predicted": 2.02,
+      "car": "Maruti Suzuki Brezza (2018)"
+    },
+    {
+      "actual": 3.93,
+      "predicted": 3.92,
+      "car": "Mahindra XUV300 (2020)"
+    },
+    {
+      "actual": 10.79,
+      "predicted": 12.43,
+      "car": "Tata Nexon (2026)"
+    },
+    {
+      "actual": 11.67,
+      "predicted": 12.32,
+      "car": "Maruti Suzuki Ertiga (2026)"
+    },
+    {
+      "actual": 2.75,
+      "predicted": 3.17,
+      "car": "MG Hector (2015)"
+    },
+    {
+      "actual": 0.85,
+      "predicted": 0.75,
+      "car": "Honda Amaze (2012)"
+    },
+    {
+      "actual": 1.06,
+      "predicted": 1.29,
+      "car": "Tata Tiago (2017)"
+    },
+    {
+      "actual": 3.06,
+      "predicted": 3.55,
+      "car": "Skoda Kushaq (2019)"
+    },
+    {
+      "actual": 1.59,
+      "predicted": 1.93,
+      "car": "MG Hector (2013)"
+    },
+    {
+      "actual": 2.47,
+      "predicted": 2.25,
+      "car": "Maruti Suzuki Dzire (2019)"
+    },
+    {
+      "actual": 1.5,
+      "predicted": 1.79,
+      "car": "Hyundai Venue (2015)"
+    },
+    {
+      "actual": 7.49,
+      "predicted": 8.05,
+      "car": "Mahindra Bolero (2024)"
+    },
+    {
+      "actual": 1.13,
+      "predicted": 1.21,
+      "car": "Kia Seltos (2013)"
+    },
+    {
+      "actual": 2.55,
+      "predicted": 2.96,
+      "car": "Toyota Fortuner (2012)"
+    },
+    {
+      "actual": 10.78,
+      "predicted": 11.23,
+      "car": "Tata Nexon (2025)"
+    },
+    {
+      "actual": 0.85,
+      "predicted": 1.05,
+      "car": "Hyundai Venue (2013)"
+    },
+    {
+      "actual": 1.32,
+      "predicted": 1.11,
+      "car": "Volkswagen Polo (2016)"
+    },
+    {
+      "actual": 6.19,
+      "predicted": 6.0,
+      "car": "Skoda Kushaq (2021)"
+    },
+    {
+      "actual": 2.27,
+      "predicted": 2.99,
+      "car": "Mahindra XUV700 (2016)"
+    },
+    {
+      "actual": 5.12,
+      "predicted": 4.37,
+      "car": "Kia Seltos (2018)"
+    },
+    {
+      "actual": 2.39,
+      "predicted": 2.02,
+      "car": "Hyundai Creta (2015)"
+    },
+    {
+      "actual": 2.49,
+      "predicted": 2.73,
+      "car": "Tata Nexon (2015)"
+    },
+    {
+      "actual": 4.91,
+      "predicted": 6.05,
+      "car": "Mahindra XUV700 (2019)"
+    },
+    {
+      "actual": 2.17,
+      "predicted": 1.95,
+      "car": "Honda Amaze (2018)"
+    },
+    {
+      "actual": 4.18,
+      "predicted": 3.66,
+      "car": "Maruti Suzuki Ertiga (2020)"
+    },
+    {
+      "actual": 3.46,
+      "predicted": 3.71,
+      "car": "Volkswagen Polo (2021)"
+    },
+    {
+      "actual": 3.3,
+      "predicted": 3.25,
+      "car": "Maruti Suzuki Dzire (2020)"
+    },
+    {
+      "actual": 7.98,
+      "predicted": 8.81,
+      "car": "Hyundai Verna (2023)"
+    },
+    {
+      "actual": 3.85,
+      "predicted": 3.91,
+      "car": "Toyota Fortuner (2013)"
+    },
+    {
+      "actual": 1.73,
+      "predicted": 1.89,
+      "car": "Mahindra Scorpio-N (2011)"
+    },
+    {
+      "actual": 1.14,
+      "predicted": 1.49,
+      "car": "Toyota Glanza (2015)"
+    },
+    {
+      "actual": 8.12,
+      "predicted": 8.87,
+      "car": "Mahindra XUV700 (2021)"
+    }
+  ]
+}

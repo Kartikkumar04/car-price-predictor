@@ -1,0 +1,609 @@
+{
+  "brands": {
+    "Honda": {
+      "Amaze": {
+        "engine_cc": 1197,
+        "max_power_bhp": 89.5,
+        "mileage_kmpl": 20.17,
+        "seats": 5,
+        "fuel_types": [
+          "Diesel",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 3.27,
+        "count": 47
+      },
+      "City": {
+        "engine_cc": 1499,
+        "max_power_bhp": 119.5,
+        "mileage_kmpl": 19.21,
+        "seats": 5,
+        "fuel_types": [
+          "Diesel",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 3.72,
+        "count": 46
+      }
+    },
+    "Hyundai": {
+      "Creta": {
+        "engine_cc": 1491,
+        "max_power_bhp": 114.1,
+        "mileage_kmpl": 18.43,
+        "seats": 5,
+        "fuel_types": [
+          "Diesel",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 6.22,
+        "count": 45
+      },
+      "Grand i10 Nios": {
+        "engine_cc": 1212,
+        "max_power_bhp": 82.5,
+        "mileage_kmpl": 23.75,
+        "seats": 5,
+        "fuel_types": [
+          "CNG",
+          "Diesel",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 1.78,
+        "count": 36
+      },
+      "Venue": {
+        "engine_cc": 1198,
+        "max_power_bhp": 82.2,
+        "mileage_kmpl": 18.09,
+        "seats": 5,
+        "fuel_types": [
+          "Diesel",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 2.64,
+        "count": 43
+      },
+      "Verna": {
+        "engine_cc": 1502,
+        "max_power_bhp": 114.0,
+        "mileage_kmpl": 19.68,
+        "seats": 5,
+        "fuel_types": [
+          "Diesel",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 3.85,
+        "count": 41
+      },
+      "i20": {
+        "engine_cc": 1206,
+        "max_power_bhp": 82.0,
+        "mileage_kmpl": 22.21,
+        "seats": 5,
+        "fuel_types": [
+          "Diesel",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 2.52,
+        "count": 33
+      }
+    },
+    "Kia": {
+      "Seltos": {
+        "engine_cc": 1492,
+        "max_power_bhp": 115.5,
+        "mileage_kmpl": 18.54,
+        "seats": 5,
+        "fuel_types": [
+          "Diesel",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 2.6,
+        "count": 46
+      },
+      "Sonet": {
+        "engine_cc": 1200,
+        "max_power_bhp": 82.0,
+        "mileage_kmpl": 19.86,
+        "seats": 5,
+        "fuel_types": [
+          "Diesel",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 2.99,
+        "count": 43
+      }
+    },
+    "MG": {
+      "Hector": {
+        "engine_cc": 1456,
+        "max_power_bhp": 142.9,
+        "mileage_kmpl": 14.92,
+        "seats": 5,
+        "fuel_types": [
+          "Diesel",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 4.31,
+        "count": 44
+      }
+    },
+    "Mahindra": {
+      "Bolero": {
+        "engine_cc": 1492,
+        "max_power_bhp": 76.8,
+        "mileage_kmpl": 17.98,
+        "seats": 7,
+        "fuel_types": [
+          "Diesel"
+        ],
+        "transmissions": [
+          "Manual"
+        ],
+        "median_price": 2.24,
+        "count": 50
+      },
+      "Scorpio-N": {
+        "engine_cc": 2174,
+        "max_power_bhp": 173.4,
+        "mileage_kmpl": 16.43,
+        "seats": 7,
+        "fuel_types": [
+          "Diesel",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 4.22,
+        "count": 36
+      },
+      "Thar": {
+        "engine_cc": 2202,
+        "max_power_bhp": 132.4,
+        "mileage_kmpl": 16.18,
+        "seats": 4,
+        "fuel_types": [
+          "Diesel",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 5.67,
+        "count": 46
+      },
+      "XUV300": {
+        "engine_cc": 1508,
+        "max_power_bhp": 118.0,
+        "mileage_kmpl": 19.95,
+        "seats": 5,
+        "fuel_types": [
+          "Diesel",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 4.08,
+        "count": 42
+      },
+      "XUV700": {
+        "engine_cc": 2194,
+        "max_power_bhp": 185.7,
+        "mileage_kmpl": 16.2,
+        "seats": 7,
+        "fuel_types": [
+          "Diesel",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 7.18,
+        "count": 45
+      }
+    },
+    "Maruti Suzuki": {
+      "Alto 800": {
+        "engine_cc": 801,
+        "max_power_bhp": 47.2,
+        "mileage_kmpl": 23.16,
+        "seats": 5,
+        "fuel_types": [
+          "CNG",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Manual"
+        ],
+        "median_price": 0.98,
+        "count": 42
+      },
+      "Baleno": {
+        "engine_cc": 1206,
+        "max_power_bhp": 88.9,
+        "mileage_kmpl": 23.44,
+        "seats": 5,
+        "fuel_types": [
+          "CNG",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 1.74,
+        "count": 55
+      },
+      "Brezza": {
+        "engine_cc": 1470,
+        "max_power_bhp": 103.0,
+        "mileage_kmpl": 20.79,
+        "seats": 5,
+        "fuel_types": [
+          "CNG",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 2.91,
+        "count": 57
+      },
+      "Dzire": {
+        "engine_cc": 1190,
+        "max_power_bhp": 88.4,
+        "mileage_kmpl": 23.42,
+        "seats": 5,
+        "fuel_types": [
+          "CNG",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 2.47,
+        "count": 57
+      },
+      "Ertiga": {
+        "engine_cc": 1464,
+        "max_power_bhp": 102.3,
+        "mileage_kmpl": 21.55,
+        "seats": 7,
+        "fuel_types": [
+          "CNG",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 2.04,
+        "count": 56
+      },
+      "Swift": {
+        "engine_cc": 1189,
+        "max_power_bhp": 87.8,
+        "mileage_kmpl": 27.14,
+        "seats": 5,
+        "fuel_types": [
+          "CNG",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 2.14,
+        "count": 34
+      },
+      "Wagon R": {
+        "engine_cc": 1190,
+        "max_power_bhp": 89.1,
+        "mileage_kmpl": 27.61,
+        "seats": 5,
+        "fuel_types": [
+          "CNG",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 1.64,
+        "count": 50
+      }
+    },
+    "Renault": {
+      "Kwid": {
+        "engine_cc": 990,
+        "max_power_bhp": 67.4,
+        "mileage_kmpl": 21.78,
+        "seats": 5,
+        "fuel_types": [
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 1.82,
+        "count": 53
+      }
+    },
+    "Skoda": {
+      "Kushaq": {
+        "engine_cc": 994,
+        "max_power_bhp": 113.9,
+        "mileage_kmpl": 19.15,
+        "seats": 5,
+        "fuel_types": [
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 2.68,
+        "count": 53
+      },
+      "Octavia": {
+        "engine_cc": 1982,
+        "max_power_bhp": 189.8,
+        "mileage_kmpl": 16.06,
+        "seats": 5,
+        "fuel_types": [
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic"
+        ],
+        "median_price": 7.29,
+        "count": 43
+      }
+    },
+    "Tata": {
+      "Altroz": {
+        "engine_cc": 1205,
+        "max_power_bhp": 87.7,
+        "mileage_kmpl": 22.3,
+        "seats": 5,
+        "fuel_types": [
+          "CNG",
+          "Diesel",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 2.3,
+        "count": 30
+      },
+      "Harrier": {
+        "engine_cc": 1959,
+        "max_power_bhp": 167.6,
+        "mileage_kmpl": 19.23,
+        "seats": 5,
+        "fuel_types": [
+          "Diesel"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 5.89,
+        "count": 46
+      },
+      "Nexon": {
+        "engine_cc": 1205,
+        "max_power_bhp": 119.1,
+        "mileage_kmpl": 18.01,
+        "seats": 5,
+        "fuel_types": [
+          "Diesel",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 2.49,
+        "count": 45
+      },
+      "Punch": {
+        "engine_cc": 1214,
+        "max_power_bhp": 87.8,
+        "mileage_kmpl": 24.23,
+        "seats": 5,
+        "fuel_types": [
+          "CNG",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 2.18,
+        "count": 45
+      },
+      "Tiago": {
+        "engine_cc": 1204,
+        "max_power_bhp": 86.8,
+        "mileage_kmpl": 21.11,
+        "seats": 5,
+        "fuel_types": [
+          "CNG",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 1.52,
+        "count": 52
+      }
+    },
+    "Toyota": {
+      "Fortuner": {
+        "engine_cc": 2764,
+        "max_power_bhp": 203.8,
+        "mileage_kmpl": 10.8,
+        "seats": 7,
+        "fuel_types": [
+          "Diesel",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 13.8,
+        "count": 50
+      },
+      "Glanza": {
+        "engine_cc": 1178,
+        "max_power_bhp": 89.4,
+        "mileage_kmpl": 23.29,
+        "seats": 5,
+        "fuel_types": [
+          "CNG",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 2.35,
+        "count": 50
+      },
+      "Innova Crysta": {
+        "engine_cc": 2404,
+        "max_power_bhp": 149.5,
+        "mileage_kmpl": 14.14,
+        "seats": 7,
+        "fuel_types": [
+          "Diesel",
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 5.29,
+        "count": 55
+      }
+    },
+    "Volkswagen": {
+      "Polo": {
+        "engine_cc": 998,
+        "max_power_bhp": 109.6,
+        "mileage_kmpl": 18.59,
+        "seats": 5,
+        "fuel_types": [
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 2.57,
+        "count": 51
+      },
+      "Virtus": {
+        "engine_cc": 1002,
+        "max_power_bhp": 115.4,
+        "mileage_kmpl": 19.21,
+        "seats": 5,
+        "fuel_types": [
+          "Petrol"
+        ],
+        "transmissions": [
+          "Automatic",
+          "Manual"
+        ],
+        "median_price": 2.44,
+        "count": 33
+      }
+    }
+  },
+  "fuel_types": [
+    "CNG",
+    "Diesel",
+    "Petrol"
+  ],
+  "seller_types": [
+    "Dealer",
+    "Individual",
+    "Trustmark Dealer"
+  ],
+  "transmissions": [
+    "Automatic",
+    "Manual"
+  ],
+  "owners": [
+    "First Owner",
+    "Second Owner",
+    "Third Owner",
+    "Fourth & Above Owner"
+  ],
+  "year_range": [
+    2011,
+    2026
+  ],
+  "price_stats": {
+    "min": 0.85,
+    "median": 3.03,
+    "mean": 4.87,
+    "max": 48.0
+  },
+  "total_records": 1600
+}

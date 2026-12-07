@@ -1,0 +1,1621 @@
+car_name,brand,model,year,selling_price,km_driven,fuel_type,seller_type,transmission,owner,mileage,engine,max_power,seats
+Skoda Octavia,Skoda,Octavia,2025,23.45,15534,Petrol,Individual,Automatic,First Owner,15.75 kmpl,1913 CC,198.6 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2013,2.3,124503,Diesel,Individual,Manual,Second Owner,15.52 kmpl,2356 CC,144.9 bhp,7.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2017,5.01,81621,Diesel,Individual,Manual,Second Owner,14.91 kmpl,2483 CC,142.3 bhp,7.0
+Mahindra Bolero,Mahindra,Bolero,2024,7.96,14430,Diesel,Individual,Manual,First Owner,,1437 CC,77.3 bhp,7.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2023,4.4,43929,CNG,Individual,Automatic,Second Owner,27.05 km/kg,1226 CC,85.5 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2020,7.23,38792,Petrol,Individual,Automatic,Second Owner,15.29 kmpl,2170 CC,191.5 bhp,7.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2025,15.85,17759,Diesel,Individual,Manual,First Owner,,2242 CC,173.2 bhp,7.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2018,2.08,78242,CNG,Dealer,Automatic,First Owner,27.1 km/kg,1178 CC,85.6 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2022,3.98,61446,Petrol,Individual,Automatic,Second Owner,23.58 kmpl,1171 CC,85.4 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2012,1.1,188333,Petrol,Individual,Automatic,Second Owner,19.13 kmpl,1005 CC,110.5 bhp,5.0
+Honda Amaze,Honda,Amaze,2022,4.94,79812,Diesel,Dealer,Automatic,First Owner,21.35 kmpl,1207 CC,90.2 bhp,5.0
+Renault Kwid,Renault,Kwid,2025,4.66,17598,Petrol,Dealer,Manual,First Owner,22.18 kmpl,983 CC,66.3 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2019,17.09,56614,Diesel,Dealer,Automatic,First Owner,11.93 kmpl,2829 CC,195.6 bhp,7.0
+Tata Harrier,Tata,Harrier,2019,5.5,65810,Diesel,Dealer,Automatic,Third Owner,18.47 kmpl,1923 CC,172.8 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2016,2.35,169912,Petrol,Trustmark Dealer,Automatic,First Owner,20.05 kmpl,995 CC,108.3 bhp,
+Tata Punch,Tata,Punch,2024,6.06,14402,Petrol,Dealer,Manual,First Owner,19.63 kmpl,1181 CC,82.6 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2018,2.34,72461,Diesel,Individual,Manual,Second Owner,19.31 kmpl,1436 CC,77.0 bhp,7.0
+Tata Nexon,Tata,Nexon,2015,1.23,97219,Diesel,Dealer,Manual,Fourth & Above Owner,19.68 kmpl,1223 CC,118.3 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2017,0.95,90197,Petrol,Individual,Manual,First Owner,21.71 kmpl,826 CC,47.4 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2026,8.53,7595,CNG,Dealer,Manual,First Owner,29.04 km/kg,1167 CC,84.8 bhp,5.0
+Kia Sonet,Kia,Sonet,2020,2.93,85833,Petrol,Individual,Manual,Second Owner,18.25 kmpl,1179 CC,77.8 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2020,10.96,27651,Petrol,Dealer,Automatic,First Owner,15.62 kmpl,2002 CC,187.5 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2026,15.44,8077,Petrol,Trustmark Dealer,Manual,First Owner,18.6 kmpl,986 CC,111.8 bhp,5.0
+Renault Kwid,Renault,Kwid,2017,0.85,137666,Petrol,Dealer,Manual,Second Owner,21.56 kmpl,1021 CC,70.9 bhp,5.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2021,7.13,45837,Diesel,Individual,Manual,Second Owner,16.95 kmpl,2166 CC,175.9 bhp,7.0
+Volkswagen Virtus,Volkswagen,Virtus,2026,14.57,3868,Petrol,Trustmark Dealer,Manual,First Owner,19.76 kmpl,1008 CC,120.6 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2020,6.73,27878,Petrol,Dealer,Automatic,First Owner,14.8 kmpl,2187 CC,128.1 bhp,4.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2018,1.39,133217,Petrol,Dealer,Automatic,Third Owner,23.0 kmpl,1222 CC,89.7 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2015,0.85,97282,CNG,Individual,Manual,First Owner,28.07 km/kg,780 CC,49.7 bhp,5.0
+Kia Seltos,Kia,Seltos,2013,1.53,155540,Diesel,Dealer,Automatic,Second Owner,18.46 kmpl,1457 CC,119.5 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2026,15.19,8863,Petrol,Individual,Automatic,First Owner,20.01 kmpl,989 CC,114.2 bhp,5.0
+Tata Nexon,Tata,Nexon,2015,1.22,137870,Diesel,Dealer,Manual,Third Owner,20.94 kmpl,1217 CC,119.5 bhp,5.0
+Tata Nexon,Tata,Nexon,2014,1.16,159414,Diesel,Individual,Manual,First Owner,20.08 kmpl,1163 CC,124.6 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2013,0.85,180117,CNG,Individual,Manual,First Owner,27.39 km/kg,1184 CC,88.5 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2025,6.68,19610,Petrol,Individual,Manual,First Owner,19.24 kmpl,1034 CC,104.8 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2023,8.02,13015,Diesel,Individual,Manual,First Owner,19.01 kmpl,1167 CC,81.0 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2019,3.28,58931,Petrol,Individual,Manual,Fourth & Above Owner,16.43 kmpl,1477 CC,119.6 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2013,0.85,154553,Petrol,Dealer,Automatic,Fourth & Above Owner,22.34 kmpl,1163 CC,85.7 bhp,5.0
+Maruti Suzuki Brezza, Maruti Suzuki ,Brezza,2012,0.85,164981,CNG,Individual,Automatic,Second Owner,25.94 km/kg,,98.4 bhp,5.0
+Toyota Fortuner, Toyota ,Fortuner,2015,7.19,72940,Petrol,Individual,Automatic,First Owner,9.93 kmpl,2831 CC,207.8 bhp,7.0
+Skoda Octavia,Skoda,Octavia,2021,10.19,88248,Petrol,Individual,Automatic,First Owner,16.06 kmpl,1950 CC,194.0 bhp,5.0
+Tata Tiago,Tata,Tiago,2018,0.97,102840,Petrol,Individual,Manual,Fourth & Above Owner,19.37 kmpl,1170 CC,88.7 bhp,
+Toyota Glanza,Toyota,Glanza,2014,0.85,169152,Petrol,Individual,Automatic,Second Owner,21.94 kmpl,1184 CC,85.2 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2026,40.79,7773,Diesel,Trustmark Dealer,Manual,First Owner,11.15 kmpl,2818 CC,203.3 bhp,7.0
+Tata Tiago,Tata,Tiago,2016,0.86,110369,CNG,Trustmark Dealer,Manual,Third Owner,26.28 km/kg,1179 CC,85.4 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2018,4.06,75750,Petrol,Individual,Automatic,First Owner,18.3 kmpl,981 CC,116.9 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2017,3.18,73234,Diesel,Dealer,Automatic,Third Owner,18.18 kmpl,2164 CC,124.2 bhp,4.0
+Tata Altroz,Tata,Altroz,2016,0.85,140290,CNG,Individual,Automatic,Fourth & Above Owner,23.63 km/kg,1197 CC,89.3 bhp,5.0
+Hyundai i20,Hyundai,i20,2026,11.25,6485,Diesel,Individual,Automatic,First Owner,22.21 kmpl,1228 CC,80.5 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2024,5.14,31144,CNG,Dealer,Manual,First Owner,27.77 km/kg,1229 CC,89.9 bhp,5.0
+Honda City,Honda,City,2019,6.16,16844,Diesel,Dealer,Automatic,Second Owner,19.29 kmpl,1452 CC,114.9 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2015,1.5,167499,Diesel,Trustmark Dealer,Manual,First Owner,18.88 kmpl,1177 CC,85.3 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2013,0.91,185700,Petrol,Dealer,Automatic,Fourth & Above Owner,18.33 kmpl,981 CC,116.3 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2018,2.45,26632,Petrol,Individual,Automatic,Second Owner,22.94 kmpl,,92.3 bhp,5.0
+MG Hector,MG,Hector,2021,7.04,47554,Diesel,Dealer,Manual,Second Owner,14.92 kmpl,1467 CC,141.7 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2016,4.43,67197,Petrol,Individual,Automatic,Third Owner,16.4 kmpl,1929 CC,181.0 bhp,5.0
+Tata Harrier,Tata,Harrier,2025,14.93,5011,Diesel,Individual,Manual,Second Owner,19.05 kmpl,1916 CC,160.4 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2016,1.3,86562,Petrol,Individual,Automatic,First Owner,24.13 kmpl,1150 CC,88.9 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2020,8.26,23669,Petrol,Individual,Manual,First Owner,,2274 CC,181.5 bhp,7.0
+Toyota Glanza,Toyota,Glanza,2025,8.44,16886,Petrol,Individual,Automatic,First Owner,22.31 kmpl,1160 CC,87.8 bhp,5.0
+Honda Amaze,Honda,Amaze,2011,0.85,43264,Petrol,Dealer,Manual,Third Owner,19.59 kmpl,1172 CC,87.5 bhp,5.0
+Renault Kwid,Renault,Kwid,2019,1.49,78754,Petrol,Individual,Manual,First Owner,21.91 kmpl,964 CC,64.1 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2019,1.81,37786,Petrol,Dealer,Manual,Third Owner,19.79 kmpl,1228 CC,83.9 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2013,1.99,99559,Petrol,Individual,Manual,Third Owner,13.79 kmpl,2393 CC,149.7 bhp,7.0
+Honda Amaze,Honda,Amaze,2021,4.87,14217,Petrol,Individual,Automatic,First Owner,18.33 kmpl,1227 CC,89.5 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2015,3.03,117482,Petrol,Individual,Automatic,Third Owner,15.9 kmpl,1926 CC,196.9 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2017,2.92,113985,Petrol,Individual,Automatic,First Owner,18.39 kmpl,1037 CC,113.9 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2020,3.3,39299,Petrol,Individual,Automatic,First Owner,23.22 kmpl,1208 CC,88.2 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2017,6.33,27328,Petrol,Dealer,Automatic,First Owner,15.4 kmpl,2158 CC,191.0 bhp,7.0
+Mahindra Thar,Mahindra,Thar,2022,8.26,41426,Petrol,Individual,Automatic,First Owner,15.66 kmpl,2263 CC,127.4 bhp,4.0
+Honda City, Honda ,City,2011,1.53,58425,Diesel,Individual,Manual,First Owner,20.51 kmpl,1467 CC,120.8 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2014,1.49,161341,Petrol,Individual,Automatic,First Owner,21.1 kmpl,1520 CC,98.5 bhp,7.0
+Tata Punch,Tata,Punch,2013,0.85,84267,Petrol,Individual,Automatic,Third Owner,19.36 kmpl,1166 CC,91.5 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2021,3.34,23552,Petrol,Dealer,Automatic,First Owner,23.38 kmpl,1182 CC,88.6 bhp,5.0
+Hyundai i20,Hyundai,i20,2016,1.88,79662,Petrol,Dealer,Automatic,Second Owner,21.47 kmpl,1217 CC,81.5 bhp,5.0
+Hyundai i20,Hyundai,i20,2013,1.49,36016,Petrol,Dealer,Manual,First Owner,19.2 kmpl,1211 CC,81.4 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2024,7.49,19339,Diesel,Individual,Manual,First Owner,18.57 kmpl,1544 CC,79.3 bhp,7.0
+Honda Amaze,Honda,Amaze,2025,8.27,12186,Diesel,Individual,Manual,First Owner,21.78 kmpl,1158 CC,91.3 bhp,5.0
+Tata Tiago,Tata,Tiago,2017,0.9,149365,CNG,Individual,Automatic,Second Owner,26.65 km/kg,1214 CC,84.3 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2023,8.76,35476,Petrol,Individual,Manual,First Owner,19.0 kmpl,1024 CC,113.9 bhp,5.0
+Kia Seltos,Kia,Seltos,2025,15.25,4106,Diesel,Individual,Automatic,First Owner,,1472 CC,113.2 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2025,9.88,1841,Diesel,Dealer,Manual,First Owner,19.31 kmpl,1479 CC,77.7 bhp,7.0
+Mahindra XUV700,Mahindra,XUV700,2021,8.36,53942,Petrol,Individual,Manual,First Owner,15.36 kmpl,2254 CC,190.4 bhp,7.0
+Renault Kwid,Renault,Kwid,2025,4.56,7993,Petrol,Dealer,Manual,First Owner,20.43 kmpl,986 CC,64.8 bhp,5.0
+Kia Seltos,Kia,Seltos,2023,9.09,55780,Diesel,Individual,Manual,First Owner,19.51 kmpl,1473 CC,110.0 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2018,1.79,108118,CNG,Individual,Automatic,First Owner,26.89 km/kg,1235 CC,78.7 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2013,1.08,63537,Petrol,Individual,Automatic,Third Owner,17.64 kmpl,1497 CC,109.7 bhp,5.0
+Kia Seltos,Kia,Seltos,2011,1.19,144430,Diesel,Individual,Automatic,Second Owner,18.3 kmpl,1466 CC,118.7 bhp,5.0
+Tata Harrier,Tata,Harrier,2020,8.27,48116,Diesel,Individual,Automatic,First Owner,20.02 kmpl,1988 CC,169.0 bhp,5.0
+Renault Kwid,Renault,Kwid,2015,1.15,45011,Petrol,Dealer,Automatic,First Owner,20.93 kmpl,1022 CC,64.2 bhp,5.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2020,8.46,14977,Diesel,Individual,Automatic,First Owner,16.88 kmpl,2249 CC,173.4 bhp,7.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2012,0.88,104376,CNG,Individual,Automatic,First Owner,27.79 km/kg,1202 CC,88.2 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2018,1.06,117230,CNG,Individual,Automatic,Third Owner,31.9 km/kg,1166 CC,89.3 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2020,2.81,57190,CNG,Dealer,Automatic,Second Owner,,1174 CC,84.9 bhp,5.0
+Tata Nexon,Tata,Nexon,2017,2.19,100236,Petrol,Individual,Manual,First Owner,16.98 kmpl,1236 CC,124.0 bhp,5.0
+Tata Tiago,Tata,Tiago,2022,2.74,43641,Petrol,Individual,Manual,Second Owner,19.34 kmpl,1204 CC,80.6 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2011,0.85,197961,Petrol,Individual,Manual,Second Owner,17.69 kmpl,1236 CC,85.0 bhp,
+Tata Altroz,Tata,Altroz,2025,8.29,8046,Petrol,Dealer,Automatic,First Owner,20.44 kmpl,1168 CC,87.8 bhp,5.0
+MG Hector,MG,Hector,2017,4.39,88585,Diesel,Dealer,Automatic,Second Owner,16.46 kmpl,1475 CC,141.2 bhp,5.0
+Tata Altroz,Tata,Altroz,2021,3.67,48160,CNG,Trustmark Dealer,Manual,First Owner,24.94 km/kg,1226 CC,84.5 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2015,1.44,202160,Petrol,Individual,Manual,Second Owner,19.9 kmpl,1021 CC,117.3 bhp,5.0
+Tata Punch,Tata,Punch,2015,1.18,65896,CNG,Individual,Manual,Second Owner,25.56 km/kg,1221 CC,84.2 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2011,2.1,219089,Petrol,Dealer,Automatic,First Owner,15.32 kmpl,1949 CC,190.1 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2024,6.27,22001,Diesel,Individual,Automatic,First Owner,23.51 kmpl,1221 CC,81.6 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2025,10.68,7725,Petrol,Individual,Automatic,First Owner,19.43 kmpl,1501 CC,105.4 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2017,6.95,45835,Petrol,Individual,Automatic,First Owner,16.21 kmpl,1946 CC,192.6 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2022,7.94,61872,Diesel,Dealer,Automatic,Second Owner,16.78 kmpl,2223 CC,133.2 bhp,4.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2020,8.24,75948,Petrol,Individual,Manual,First Owner,13.34 kmpl,2429 CC,155.3 bhp,7.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2018,0.85,85487,CNG,Individual,Manual,Third Owner,27.02 km/kg,805 CC,48.1 bhp,5.0
+Tata Nexon,Tata,Nexon,2015,1.73,103373,Petrol,Dealer,Automatic,Second Owner,16.99 kmpl,1219 CC,115.5 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2011,1.97,188368,Petrol,Dealer,Automatic,First Owner,13.86 kmpl,2340 CC,152.4 bhp,7.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2021,4.89,27643,Petrol,Individual,Automatic,Second Owner,19.94 kmpl,1479 CC,104.8 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2026,13.1,4894,CNG,Dealer,Automatic,First Owner,26.3 km/kg,1500 CC,103.0 bhp,7.0
+Mahindra XUV300,Mahindra,XUV300,2025,10.7,11202,Diesel,Individual,Automatic,First Owner,22.02 kmpl,1513 CC,115.7 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2016,0.97,130905,Petrol,Individual,Manual,Third Owner,23.33 kmpl,1157 CC,90.2 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2020,7.18,92983,Petrol,Dealer,Automatic,First Owner,15.9 kmpl,2258 CC,185.7 bhp,7.0
+Toyota Fortuner,Toyota,Fortuner,2013,5.05,82493,Diesel,Individual,Automatic,Second Owner,11.55 kmpl,2864 CC,194.6 bhp,7.0
+Toyota Glanza,Toyota,Glanza,2018,2.16,29915,CNG,Dealer,Automatic,Third Owner,28.12 km/kg,1164 CC,87.3 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2012,2.14,133795,Petrol,Trustmark Dealer,Automatic,Second Owner,13.79 kmpl,2413 CC,153.0 bhp,7.0
+Volkswagen Polo,Volkswagen,Polo,2016,1.29,135355,Petrol,Dealer,Manual,First Owner,19.08 kmpl,1012 CC,109.9 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2023,5.88,29036,Petrol,Individual,Automatic,First Owner,22.82 kmpl,1190 CC,87.1 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2015,3.32,28686,Diesel,Individual,Manual,First Owner,,1445 CC,116.4 bhp,
+Toyota Innova Crysta,Toyota,Innova Crysta,2020,7.63,48806,Petrol,Individual,Manual,Second Owner,14.14 kmpl,2325 CC,150.4 bhp,7.0
+Mahindra XUV700,Mahindra,XUV700,2016,2.27,136298,Petrol,Dealer,Manual,Third Owner,16.95 kmpl,2133 CC,187.3 bhp,7.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2013,0.88,137954,CNG,Trustmark Dealer,Automatic,First Owner,30.01 km/kg,1205 CC,85.3 bhp,5.0
+Honda Amaze,Honda,Amaze,2015,0.89,189577,Diesel,Individual,Manual,Third Owner,21.17 kmpl,1156 CC,89.9 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2025,3.69,14871,Petrol,Individual,Manual,First Owner,21.28 kmpl,785 CC,45.3 bhp,5.0
+Tata Altroz,Tata,Altroz,2019,2.35,99311,CNG,Dealer,Automatic,First Owner,25.16 km/kg,1155 CC,86.6 bhp,5.0
+Tata Altroz,Tata,Altroz,2023,4.49,49999,Petrol,Individual,Manual,First Owner,19.14 kmpl,1216 CC,91.8 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2024,4.26,24910,CNG,Dealer,Manual,First Owner,32.92 km/kg,1153 CC,92.6 bhp,5.0
+MG Hector,MG,Hector,2016,3.43,77708,Petrol,Individual,Automatic,First Owner,14.24 kmpl,1462 CC,142.7 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2013,1.56,81065,Petrol,Individual,Automatic,First Owner,17.22 kmpl,1162 CC,86.1 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2017,5.9,54421,Petrol,Dealer,Manual,First Owner,14.0 kmpl,2448 CC,145.2 bhp,7.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2025,7.22,8725,Petrol,Individual,Manual,First Owner,21.96 kmpl,1193 CC,89.3 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2019,3.13,58864,Diesel,Trustmark Dealer,Manual,Third Owner,21.76 kmpl,1547 CC,120.5 bhp,5.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2021,9.78,35458,Diesel,Dealer,Automatic,First Owner,17.52 kmpl,2170 CC,179.8 bhp,7.0
+Mahindra XUV700,Mahindra,XUV700,2026,19.72,5802,Diesel,Individual,Manual,First Owner,17.47 kmpl,2180 CC,186.9 bhp,7.0
+Tata Tiago,Tata,Tiago,2023,4.04,28121,CNG,Individual,Automatic,First Owner,25.18 km/kg,1167 CC,86.4 bhp,5.0
+Tata Harrier,Tata,Harrier,2014,2.37,91948,Diesel,Individual,Manual,Second Owner,18.44 kmpl,1931 CC,163.4 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2013,1.53,160553,Diesel,Individual,Automatic,First Owner,17.03 kmpl,2188 CC,132.4 bhp,4.0
+Hyundai Verna,Hyundai,Verna,2014,1.6,153989,Diesel,Dealer,Manual,Second Owner,22.1 kmpl,,112.9 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2013,3.85,147838,Petrol,Individual,Automatic,First Owner,10.52 kmpl,2658 CC,,7.0
+Tata Nexon,Tata,Nexon,2014,1.17,164832,Petrol,Dealer,Manual,First Owner,17.36 kmpl,1167 CC,121.6 bhp,5.0
+Kia Seltos,Kia,Seltos,2014,1.43,117873,Diesel,Individual,Manual,Third Owner,18.6 kmpl,1493 CC,116.3 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2017,5.46,58345,Petrol,Individual,Automatic,Third Owner,15.37 kmpl,2038 CC,182.4 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2018,1.5,81817,Petrol,Dealer,Manual,Third Owner,20.47 kmpl,1237 CC,78.5 bhp,5.0
+Maruti Suzuki Dzire, Maruti Suzuki ,Dzire,2013,0.98,83771,CNG,Individual,Automatic,Second Owner,27.64 km/kg,1189 CC,91.1 bhp,
+Tata Nexon,Tata,Nexon,2021,5.17,54092,Diesel,Individual,Manual,First Owner,19.79 kmpl,1162 CC,115.2 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2021,3.56,37165,Petrol,Individual,Automatic,Second Owner,22.93 kmpl,1191 CC,84.1 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2023,4.62,47207,Petrol,Dealer,Manual,First Owner,17.86 kmpl,964 CC,103.2 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2024,21.27,11814,Petrol,Individual,Automatic,First Owner,16.42 kmpl,,196.1 bhp,5.0
+Tata Tiago,Tata,Tiago,2022,3.24,65168,Petrol,Individual,Automatic,First Owner,20.82 kmpl,1185 CC,87.5 bhp,5.0
+Tata Tiago,Tata,Tiago,2020,2.21,68919,CNG,Trustmark Dealer,Manual,First Owner,24.49 km/kg,1155 CC,88.1 bhp,5.0
+Renault Kwid,Renault,Kwid,2024,4.05,21409,Petrol,Dealer,Manual,First Owner,21.45 kmpl,1030 CC,71.0 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2019,2.39,61231,Diesel,Individual,Manual,Third Owner,17.27 kmpl,1499 CC,76.1 bhp,7.0
+Tata Punch,Tata,Punch,2024,5.92,11174,Petrol,Individual,Manual,First Owner,19.51 kmpl,1226 CC,90.3 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2025,6.78,9936,Petrol,Individual,Automatic,Second Owner,19.25 kmpl,968 CC,111.8 bhp,5.0
+Tata Harrier,Tata,Harrier,2016,1.89,181302,Diesel,Individual,Manual,Third Owner,18.7 kmpl,1898 CC,167.3 bhp,5.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2011,1.2,240000,Petrol,Individual,Automatic,Second Owner,15.41 kmpl,2175 CC,167.0 bhp,7.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2012,0.85,84377,CNG,Trustmark Dealer,Manual,First Owner,27.8 km/kg,,47.1 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2014,1.08,92048,CNG,Trustmark Dealer,Automatic,Second Owner,25.18 km/kg,,85.3 bhp,5.0
+Kia Seltos,Kia,Seltos,2017,2.6,109989,Diesel,Dealer,Manual,Second Owner,18.98 kmpl,1481 CC,108.4 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2021,6.19,61024,Petrol,Trustmark Dealer,Manual,First Owner,18.9 kmpl,1009 CC,114.1 bhp,5.0
+Renault Kwid,Renault,Kwid,2020,1.82,78307,Petrol,Dealer,Automatic,First Owner,21.19 kmpl,983 CC,70.1 bhp,5.0
+Honda City,Honda,City,2015,2.14,133751,Diesel,Individual,Automatic,Second Owner,19.57 kmpl,1528 CC,125.9 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2015,1.64,149825,Petrol,Individual,Automatic,Second Owner,19.5 kmpl,1013 CC,114.5 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2017,2.53,111608,Diesel,Dealer,Manual,Third Owner,17.75 kmpl,2170 CC,130.5 bhp,4.0
+Tata Nexon,Tata,Nexon,2014,0.93,126659,Petrol,Individual,Manual,Third Owner,17.47 kmpl,1208 CC,112.7 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2025,14.47,11938,Petrol,Trustmark Dealer,Automatic,First Owner,18.19 kmpl,971 CC,118.3 bhp,5.0
+MG Hector,MG,Hector,2017,2.87,177845,Petrol,Individual,Manual,First Owner,13.26 kmpl,1418 CC,143.5 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2011,2.58,186277,Diesel,Individual,Manual,Second Owner,11.37 kmpl,2768 CC,199.3 bhp,7.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2015,0.85,220410,CNG,Individual,Manual,First Owner,28.64 km/kg,794 CC,46.8 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2012,1.71,240000,Diesel,Individual,Automatic,Third Owner,15.01 kmpl,2311 CC,152.2 bhp,7.0
+Renault Kwid,Renault,Kwid,2019,1.31,56965,Petrol,Individual,Manual,Second Owner,22.99 kmpl,966 CC,71.0 bhp,5.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2015,2.3,88269,Petrol,Individual,Manual,Second Owner,15.42 kmpl,2231 CC,176.1 bhp,7.0
+Tata Harrier,Tata,Harrier,2018,3.48,140736,Diesel,Individual,Automatic,Second Owner,18.13 kmpl,1907 CC,175.0 bhp,
+Kia Sonet,Kia,Sonet,2019,3.95,27619,Diesel,Individual,Manual,First Owner,21.89 kmpl,1207 CC,84.4 bhp,5.0
+Kia Seltos,Kia,Seltos,2024,12.72,4915,Diesel,Dealer,Manual,First Owner,20.34 kmpl,1550 CC,118.3 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2024,6.54,16931,Petrol,Trustmark Dealer,Manual,Second Owner,23.55 kmpl,1206 CC,93.7 bhp,5.0
+Honda Amaze,Honda,Amaze,2020,3.27,71612,Petrol,Individual,Manual,First Owner,18.13 kmpl,1243 CC,92.5 bhp,5.0
+Tata Nexon, Tata ,Nexon,2013,0.91,121663,Petrol,Individual,Manual,Second Owner,17.76 kmpl,1210 CC,117.2 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2012,0.85,203078,CNG,Individual,Automatic,Third Owner,25.91 km/kg,1178 CC,78.1 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2025,7.48,17939,Petrol,Individual,Automatic,First Owner,21.71 kmpl,1180 CC,85.1 bhp,5.0
+Tata Nexon,Tata,Nexon,2015,1.52,114694,Diesel,Trustmark Dealer,Automatic,Third Owner,19.91 kmpl,1247 CC,121.1 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2021,3.46,60116,Petrol,Dealer,Automatic,Second Owner,18.22 kmpl,974 CC,103.8 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2017,1.71,48617,Diesel,Individual,Manual,Fourth & Above Owner,19.3 kmpl,1502 CC,78.5 bhp,7.0
+Hyundai Verna,Hyundai,Verna,2019,4.33,94847,Diesel,Dealer,Automatic,Second Owner,22.25 kmpl,1544 CC,110.8 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2016,1.28,218953,Diesel,Dealer,Manual,Second Owner,17.84 kmpl,1499 CC,77.6 bhp,7.0
+Honda Amaze, Honda ,Amaze,2017,2.99,22388,Diesel,Individual,Automatic,First Owner,20.11 kmpl,1221 CC,86.8 bhp,5.0
+MG Hector,MG,Hector,2017,2.7,146313,Petrol,Individual,Automatic,Second Owner,14.32 kmpl,1469 CC,139.0 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2016,1.31,120559,CNG,Dealer,Manual,Second Owner,28.21 km/kg,1163 CC,,
+Mahindra XUV700,Mahindra,XUV700,2015,3.7,71852,Diesel,Individual,Manual,First Owner,18.99 kmpl,2172 CC,173.8 bhp,7.0
+Tata Nexon,Tata,Nexon,2016,2.01,120989,Diesel,Individual,Automatic,First Owner,20.82 kmpl,1191 CC,118.2 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2013,1.08,59025,Petrol,Trustmark Dealer,Automatic,First Owner,24.8 kmpl,1203 CC,85.3 bhp,5.0
+Tata Tiago,Tata,Tiago,2016,1.17,59774,Petrol,Individual,Manual,Second Owner,19.05 kmpl,1175 CC,87.1 bhp,5.0
+Honda Amaze,Honda,Amaze,2022,5.09,32338,Diesel,Individual,Manual,First Owner,20.41 kmpl,1182 CC,85.8 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2026,24.83,7818,Petrol,Individual,Automatic,Second Owner,15.94 kmpl,1917 CC,194.5 bhp,5.0
+Honda Amaze,Honda,Amaze,2020,4.23,50730,Diesel,Trustmark Dealer,Automatic,First Owner,21.28 kmpl,1241 CC,86.1 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2011,1.06,151523,Diesel,Dealer,Manual,Second Owner,20.29 kmpl,1521 CC,114.0 bhp,5.0
+Honda City,Honda,City,2015,1.46,192009,Diesel,Individual,Manual,Third Owner,20.9 kmpl,1439 CC,117.1 bhp,5.0
+Tata Punch,Tata,Punch,2021,3.34,68646,CNG,Individual,Automatic,First Owner,26.56 km/kg,1234 CC,89.4 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2014,1.31,113588,Petrol,Individual,Automatic,Second Owner,19.92 kmpl,1441 CC,105.3 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2026,9.21,8100,CNG,Individual,Automatic,First Owner,27.6 km/kg,1166 CC,85.1 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2020,3.93,64732,Diesel,Individual,Automatic,Second Owner,21.87 kmpl,1545 CC,118.6 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2012,0.89,180456,CNG,Individual,Automatic,Second Owner,24.93 km/kg,1432 CC,105.9 bhp,7.0
+Toyota Fortuner,Toyota,Fortuner,2021,18.18,72963,Diesel,Individual,Automatic,First Owner,10.93 kmpl,2749 CC,192.6 bhp,7.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2016,1.76,102570,Petrol,Individual,Manual,Second Owner,20.29 kmpl,1488 CC,105.9 bhp,7.0
+Hyundai Creta,Hyundai,Creta,2013,1.25,164256,Petrol,Individual,Automatic,Third Owner,17.13 kmpl,1515 CC,111.1 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2023,3.84,43906,Petrol,Individual,Automatic,Second Owner,23.4 kmpl,1170 CC,93.8 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2025,7.32,18244,Petrol,Individual,Automatic,First Owner,18.91 kmpl,991 CC,113.9 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2015,1.9,128637,Petrol,Individual,Automatic,First Owner,19.61 kmpl,987 CC,111.6 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2023,5.38,29172,Petrol,Dealer,Manual,First Owner,22.35 kmpl,1213 CC,91.2 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2012,0.85,84263,CNG,Individual,Automatic,Fourth & Above Owner,27.4 km/kg,1187 CC,89.8 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2023,5.02,46932,Petrol,Individual,Automatic,Second Owner,22.33 kmpl,1162 CC,84.8 bhp,5.0
+Tata Harrier,Tata,Harrier,2024,16.62,25595,Diesel,Dealer,Automatic,First Owner,19.79 kmpl,2018 CC,175.8 bhp,
+Tata Tiago,Tata,Tiago,2023,4.91,19756,Petrol,Dealer,Automatic,First Owner,20.09 kmpl,1185 CC,84.1 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2019,4.8,53526,Diesel,Individual,Manual,Second Owner,20.7 kmpl,1551 CC,113.9 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2015,2.34,51767,CNG,Individual,Automatic,First Owner,27.52 km/kg,1426 CC,100.0 bhp,7.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2015,1.93,109923,Petrol,Dealer,Automatic,First Owner,20.63 kmpl,1520 CC,102.2 bhp,7.0
+Hyundai i20,Hyundai,i20,2015,1.24,167490,Diesel,Individual,Automatic,Second Owner,24.1 kmpl,1231 CC,81.3 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2018,1.72,150829,Petrol,Individual,Manual,Second Owner,19.93 kmpl,1503 CC,106.2 bhp,5.0
+Volkswagen Virtus, Volkswagen ,Virtus,2019,5.25,61138,Petrol,Individual,Automatic,First Owner,18.71 kmpl,1023 CC,109.5 bhp,5.0
+Skoda Octavia, Skoda ,Octavia,2016,3.29,141476,Petrol,Individual,Automatic,Second Owner,15.02 kmpl,1974 CC,192.9 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2025,7.77,8893,Diesel,Dealer,Manual,First Owner,24.17 kmpl,1157 CC,86.7 bhp,5.0
+Honda City,Honda,City,2026,17.89,8579,Diesel,Dealer,Automatic,First Owner,19.9 kmpl,1542 CC,114.1 bhp,5.0
+Kia Sonet,Kia,Sonet,2022,4.76,59178,Petrol,Individual,Manual,First Owner,19.16 kmpl,1208 CC,82.4 bhp,5.0
+Tata Punch,Tata,Punch,2012,0.85,149338,Petrol,Individual,Manual,Third Owner,21.15 kmpl,1215 CC,88.3 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2014,2.76,83180,Petrol,Dealer,Manual,First Owner,15.97 kmpl,2138 CC,176.4 bhp,7.0
+Skoda Kushaq,Skoda,Kushaq,2014,1.85,114307,Petrol,Trustmark Dealer,Manual,First Owner,20.33 kmpl,966 CC,111.6 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2013,0.85,164056,Petrol,Dealer,Manual,Second Owner,18.25 kmpl,992 CC,106.2 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2013,0.85,94690,CNG,Dealer,Automatic,Third Owner,27.77 km/kg,1177 CC,89.1 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2014,1.1,240000,Petrol,Dealer,Automatic,Second Owner,17.3 kmpl,1490 CC,109.4 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2026,12.97,3627,Petrol,Individual,Automatic,Second Owner,18.9 kmpl,1024 CC,116.4 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2026,11.71,3620,Diesel,Individual,Manual,First Owner,20.24 kmpl,1158 CC,83.7 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2026,41.36,7090,Diesel,Individual,Automatic,Second Owner,11.68 kmpl,2813 CC,208.4 bhp,7.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2014,2.25,59140,Petrol,Trustmark Dealer,Automatic,First Owner,19.09 kmpl,1469 CC,104.4 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2016,1.13,149061,Petrol,Individual,Automatic,Second Owner,,1163 CC,88.1 bhp,5.0
+Tata Punch,Tata,Punch,2023,4.2,31805,Petrol,Individual,Manual,Second Owner,19.05 kmpl,1220 CC,87.8 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2017,1.91,80711,Diesel,Individual,Manual,Second Owner,18.94 kmpl,1526 CC,73.2 bhp,
+Hyundai Verna,Hyundai,Verna,2019,4.22,74877,Petrol,Individual,Automatic,Second Owner,19.54 kmpl,1544 CC,110.8 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2020,2.88,56973,Petrol,Dealer,Automatic,Second Owner,23.01 kmpl,1171 CC,86.2 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2020,2.35,96179,Petrol,Individual,Manual,First Owner,18.61 kmpl,963 CC,114.9 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2014,1.16,75440,Petrol,Individual,Manual,Second Owner,21.65 kmpl,1230 CC,89.3 bhp,5.0
+Mahindra Bolero, Mahindra ,Bolero,2016,1.58,138777,Diesel,Trustmark Dealer,Manual,Second Owner,17.29 kmpl,1518 CC,77.1 bhp,7.0
+Mahindra XUV700,Mahindra,XUV700,2020,5.97,115168,Petrol,Dealer,Manual,First Owner,15.31 kmpl,2280 CC,190.0 bhp,7.0
+Volkswagen Polo,Volkswagen,Polo,2020,3.14,48155,Petrol,Individual,Manual,First Owner,19.32 kmpl,997 CC,112.0 bhp,5.0
+Tata Harrier,Tata,Harrier,2018,5.53,19935,Diesel,Individual,Automatic,Third Owner,20.11 kmpl,1998 CC,175.3 bhp,5.0
+Tata Tiago,Tata,Tiago,2018,1.43,92626,CNG,Trustmark Dealer,Manual,Second Owner,25.07 km/kg,1179 CC,88.7 bhp,5.0
+Honda Amaze,Honda,Amaze,2021,4.13,42205,Petrol,Individual,Manual,First Owner,17.69 kmpl,1211 CC,88.2 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2023,9.35,35822,Petrol,Individual,Automatic,First Owner,19.2 kmpl,967 CC,111.2 bhp,5.0
+Kia Sonet,Kia,Sonet,2011,0.92,127916,Diesel,Dealer,Automatic,Second Owner,21.8 kmpl,1159 CC,79.5 bhp,5.0
+Honda Amaze,Honda,Amaze,2018,2.17,76060,Petrol,Dealer,Manual,Second Owner,17.62 kmpl,1222 CC,91.6 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2020,2.5,84974,CNG,Dealer,Manual,First Owner,27.84 km/kg,1221 CC,86.5 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2012,0.85,110771,Petrol,Individual,Manual,Third Owner,22.42 kmpl,1244 CC,90.6 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2026,6.24,8171,Petrol,Individual,Manual,First Owner,25.58 kmpl,1187 CC,87.0 bhp,5.0
+Kia Seltos,Kia,Seltos,2025,14.47,6513,Petrol,Individual,Automatic,First Owner,17.01 kmpl,1492 CC,120.1 bhp,5.0
+Kia Seltos,Kia,Seltos,2018,3.75,71562,Diesel,Individual,Manual,Second Owner,19.17 kmpl,1464 CC,112.1 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2011,0.88,93146,Diesel,Individual,Manual,Second Owner,17.31 kmpl,1513 CC,,7.0
+MG Hector,MG,Hector,2018,3.25,97935,Diesel,Individual,Automatic,Fourth & Above Owner,16.29 kmpl,1403 CC,142.6 bhp,5.0
+Tata Harrier,Tata,Harrier,2017,3.87,137841,Diesel,Individual,Automatic,First Owner,19.75 kmpl,1924 CC,175.6 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2017,4.73,61230,Petrol,Dealer,Automatic,Second Owner,15.11 kmpl,2214 CC,179.5 bhp,7.0
+Tata Nexon,Tata,Nexon,2023,7.14,18105,Petrol,Individual,Automatic,Second Owner,16.72 kmpl,1247 CC,114.9 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2026,8.0,3500,Petrol,Dealer,Automatic,First Owner,21.56 kmpl,1216 CC,86.4 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2025,11.13,12329,Petrol,Individual,Manual,First Owner,18.5 kmpl,1030 CC,116.5 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2025,11.04,6730,Petrol,Dealer,Automatic,First Owner,17.15 kmpl,1241 CC,81.3 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2016,1.79,132643,Petrol,Individual,Manual,Third Owner,18.07 kmpl,1458 CC,109.9 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2014,2.37,75958,Diesel,Individual,Manual,Second Owner,19.63 kmpl,1453 CC,112.7 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2021,6.15,44605,Diesel,Individual,Manual,Second Owner,20.11 kmpl,1441 CC,113.3 bhp,5.0
+Tata Punch,Tata,Punch,2020,2.8,58526,Petrol,Dealer,Manual,First Owner,20.16 kmpl,1215 CC,91.3 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2012,0.85,100129,CNG,Dealer,Manual,Fourth & Above Owner,29.57 km/kg,1169 CC,84.3 bhp,5.0
+MG Hector,MG,Hector,2013,1.59,162353,Petrol,Trustmark Dealer,Manual,Second Owner,13.32 kmpl,1400 CC,146.7 bhp,
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2020,4.18,91763,CNG,Dealer,Automatic,First Owner,27.72 km/kg,,98.5 bhp,7.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2025,10.08,13263,CNG,Individual,Manual,First Owner,25.91 km/kg,1453 CC,103.8 bhp,7.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2011,0.85,218724,Petrol,Trustmark Dealer,Automatic,Second Owner,22.4 kmpl,1230 CC,87.3 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2015,1.3,170446,Diesel,Trustmark Dealer,Manual,First Owner,18.99 kmpl,1532 CC,79.2 bhp,7.0
+MG Hector,MG,Hector,2015,2.75,26594,Diesel,Individual,Manual,Third Owner,15.88 kmpl,1437 CC,144.1 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2026,4.18,1849,Petrol,Individual,Manual,First Owner,23.18 kmpl,821 CC,45.5 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2026,27.78,1747,Petrol,Individual,Automatic,First Owner,16.02 kmpl,2023 CC,192.0 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2018,2.47,139508,Petrol,Dealer,Manual,Second Owner,18.76 kmpl,979 CC,119.2 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2017,0.94,125680,CNG,Individual,Automatic,Third Owner,31.14 km/kg,1240 CC,89.5 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2017,1.7,23632,CNG,Individual,Automatic,Second Owner,30.89 km/kg,1191 CC,91.7 bhp,5.0
+Kia Seltos,Kia,Seltos,2014,2.51,81766,Petrol,Trustmark Dealer,Automatic,First Owner,17.35 kmpl,1544 CC,115.5 bhp,5.0
+Kia Sonet,Kia,Sonet,2018,2.41,109917,Diesel,Individual,Manual,First Owner,20.74 kmpl,1237 CC,81.4 bhp,5.0
+Tata Nexon,Tata,Nexon,2021,5.05,60485,Petrol,Individual,Automatic,First Owner,18.0 kmpl,1179 CC,119.0 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2022,10.25,33951,Diesel,Dealer,Manual,First Owner,20.63 kmpl,1464 CC,113.2 bhp,5.0
+Tata Punch,Tata,Punch,2024,5.26,17195,CNG,Individual,Manual,First Owner,27.07 km/kg,1175 CC,88.1 bhp,5.0
+Hyundai i20,Hyundai,i20,2023,6.33,27419,Petrol,Dealer,Automatic,First Owner,20.32 kmpl,1181 CC,85.5 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2017,1.11,102329,CNG,Individual,Automatic,Second Owner,31.23 km/kg,1163 CC,87.0 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2013,1.11,130523,CNG,Individual,Manual,First Owner,26.83 km/kg,1514 CC,98.8 bhp,7.0
+Tata Harrier,Tata,Harrier,2020,6.95,57774,Diesel,Individual,Manual,First Owner,19.49 kmpl,2030 CC,167.6 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2017,6.67,40376,Petrol,Individual,Automatic,Second Owner,16.0 kmpl,2057 CC,189.7 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2017,1.75,61590,Petrol,Individual,Manual,Second Owner,17.95 kmpl,1017 CC,105.2 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2012,0.85,156663,CNG,Individual,Automatic,Second Owner,31.14 km/kg,1163 CC,91.9 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2025,12.99,7160,Petrol,Trustmark Dealer,Manual,Second Owner,17.8 kmpl,1511 CC,115.7 bhp,5.0
+MG Hector,MG,Hector,2016,3.87,65646,Diesel,Dealer,Automatic,Second Owner,15.52 kmpl,1424 CC,135.4 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2016,1.41,129088,CNG,Individual,Manual,Second Owner,26.05 km/kg,1456 CC,103.5 bhp,5.0
+MG Hector,MG,Hector,2012,1.59,107371,Diesel,Individual,Manual,Second Owner,15.68 kmpl,1443 CC,137.5 bhp,5.0
+Tata Punch,Tata,Punch,2013,0.85,167334,CNG,Dealer,Manual,First Owner,25.12 km/kg,1158 CC,89.6 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2026,12.18,1200,CNG,Individual,Automatic,First Owner,25.59 km/kg,1487 CC,98.5 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2026,27.24,4953,Petrol,Individual,Automatic,First Owner,,1982 CC,193.4 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2026,18.14,2213,Diesel,Trustmark Dealer,Manual,First Owner,19.73 kmpl,1501 CC,116.1 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2015,2.4,100443,Petrol,Dealer,Automatic,Second Owner,19.95 kmpl,,109.4 bhp,5.0
+Hyundai i20,Hyundai,i20,2015,1.69,100322,Diesel,Individual,Automatic,First Owner,24.4 kmpl,1174 CC,79.3 bhp,5.0
+Renault Kwid,Renault,Kwid,2022,3.35,21103,Petrol,Dealer,Automatic,First Owner,22.96 kmpl,1014 CC,65.9 bhp,5.0
+Kia Seltos,Kia,Seltos,2018,3.34,105313,Diesel,Individual,Manual,First Owner,19.63 kmpl,1475 CC,114.2 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2014,3.48,164669,Petrol,Trustmark Dealer,Manual,Third Owner,10.31 kmpl,2695 CC,199.7 bhp,7.0
+Volkswagen Polo,Volkswagen,Polo,2023,5.22,21449,Petrol,Dealer,Manual,First Owner,18.23 kmpl,962 CC,107.1 bhp,5.0
+Tata Tiago,Tata,Tiago,2021,2.72,16297,CNG,Dealer,Manual,Second Owner,25.23 km/kg,1219 CC,89.8 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2019,1.19,65839,CNG,Individual,Manual,Second Owner,29.74 km/kg,776 CC,46.0 bhp,5.0
+MG Hector,MG,Hector,2014,2.25,165160,Diesel,Individual,Automatic,First Owner,15.84 kmpl,1494 CC,138.3 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2016,2.61,97907,Diesel,Individual,Manual,Second Owner,17.24 kmpl,2104 CC,136.0 bhp,4.0
+Honda Amaze,Honda,Amaze,2011,0.85,170224,Diesel,Individual,Manual,Second Owner,21.01 kmpl,1154 CC,87.0 bhp,
+Volkswagen Polo,Volkswagen,Polo,2018,1.48,138342,Petrol,Individual,Manual,First Owner,17.91 kmpl,1014 CC,106.1 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2022,4.29,27805,CNG,Individual,Manual,First Owner,29.83 km/kg,1167 CC,92.7 bhp,5.0
+Tata Harrier,Tata,Harrier,2011,1.33,154211,Diesel,Individual,Automatic,Second Owner,19.51 kmpl,1974 CC,160.3 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2021,3.99,21085,Petrol,Trustmark Dealer,Manual,Second Owner,21.44 kmpl,1154 CC,84.4 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2011,0.85,166224,Petrol,Individual,Automatic,Second Owner,17.45 kmpl,1518 CC,117.8 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2024,13.0,36506,Petrol,Dealer,Automatic,First Owner,17.88 kmpl,1539 CC,118.1 bhp,
+Volkswagen Virtus,Volkswagen,Virtus,2014,2.45,86877,Petrol,Dealer,Automatic,First Owner,18.52 kmpl,976 CC,115.9 bhp,5.0
+Tata Nexon,Tata,Nexon,2013,0.85,240000,Diesel,Individual,Manual,Third Owner,20.1 kmpl,1223 CC,113.3 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2014,1.76,139163,Petrol,Individual,Automatic,First Owner,19.48 kmpl,1028 CC,109.6 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2022,10.31,30840,Petrol,Individual,Automatic,Second Owner,16.66 kmpl,2237 CC,188.4 bhp,7.0
+Toyota Fortuner,Toyota,Fortuner,2017,8.43,181766,Diesel,Dealer,Automatic,First Owner,10.8 kmpl,2754 CC,196.3 bhp,7.0
+Mahindra Thar,Mahindra,Thar,2014,1.65,68031,Diesel,Individual,Manual,Fourth & Above Owner,16.43 kmpl,2098 CC,124.3 bhp,4.0
+Hyundai Creta,Hyundai,Creta,2024,13.42,10195,Diesel,Individual,Manual,First Owner,18.86 kmpl,1532 CC,109.8 bhp,5.0
+Tata Nexon,Tata,Nexon,2026,12.61,2036,Petrol,Dealer,Automatic,First Owner,18.37 kmpl,1158 CC,123.8 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2023,3.78,33574,Petrol,Individual,Manual,First Owner,23.64 kmpl,1165 CC,87.4 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2014,1.13,100019,Petrol,Individual,Manual,First Owner,23.57 kmpl,1184 CC,93.7 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2024,29.05,31376,Petrol,Individual,Automatic,First Owner,10.3 kmpl,2790 CC,212.7 bhp,7.0
+Skoda Kushaq,Skoda,Kushaq,2024,11.27,21423,Petrol,Individual,Manual,First Owner,19.71 kmpl,1024 CC,117.4 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2024,8.11,17684,Diesel,Individual,Manual,First Owner,17.74 kmpl,1538 CC,74.3 bhp,7.0
+Mahindra Thar,Mahindra,Thar,2026,16.61,3061,Petrol,Individual,Automatic,First Owner,15.1 kmpl,2137 CC,133.9 bhp,4.0
+Mahindra Thar,Mahindra,Thar,2017,2.83,97311,Diesel,Individual,Manual,Second Owner,16.3 kmpl,2267 CC,135.8 bhp,4.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2018,1.74,134604,Petrol,Dealer,Manual,First Owner,22.95 kmpl,1217 CC,85.3 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2016,1.52,137050,Diesel,Individual,Automatic,First Owner,24.88 kmpl,1208 CC,82.5 bhp,5.0
+Kia Sonet,Kia,Sonet,2013,1.17,187328,Diesel,Individual,Automatic,First Owner,20.28 kmpl,1244 CC,80.4 bhp,5.0
+Honda Amaze,Honda,Amaze,2018,2.17,76060,Petrol,Dealer,Manual,Second Owner,17.62 kmpl,1222 CC,91.6 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2022,8.1,32340,Petrol,Individual,Automatic,First Owner,20.49 kmpl,1024 CC,114.8 bhp,5.0
+Hyundai i20,Hyundai,i20,2026,9.73,3906,Petrol,Trustmark Dealer,Manual,First Owner,21.52 kmpl,1188 CC,81.5 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2024,9.11,19649,Petrol,Individual,Manual,First Owner,21.56 kmpl,1516 CC,106.2 bhp,7.0
+Renault Kwid,Renault,Kwid,2021,2.79,38983,Petrol,Dealer,Automatic,First Owner,22.5 kmpl,1014 CC,70.3 bhp,5.0
+MG Hector,MG,Hector,2017,4.23,106094,Petrol,Trustmark Dealer,Automatic,First Owner,14.43 kmpl,1473 CC,143.2 bhp,5.0
+Kia Sonet,Kia,Sonet,2024,8.45,16083,Petrol,Dealer,Automatic,First Owner,19.2 kmpl,1238 CC,83.5 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2012,0.92,175817,Petrol,Individual,Automatic,Second Owner,18.89 kmpl,1514 CC,97.2 bhp,5.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2021,7.95,61052,Diesel,Dealer,Manual,First Owner,18.49 kmpl,2148 CC,169.4 bhp,
+MG Hector, MG ,Hector,2024,15.16,15489,Diesel,Individual,Manual,First Owner,16.11 kmpl,1420 CC,149.2 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2011,0.85,162113,Petrol,Individual,Automatic,First Owner,22.26 kmpl,1223 CC,84.7 bhp,5.0
+Honda City,Honda,City,2021,5.16,69543,Petrol,Individual,Manual,Second Owner,17.64 kmpl,1506 CC,120.1 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2020,6.22,78305,Diesel,Trustmark Dealer,Manual,First Owner,20.0 kmpl,1504 CC,108.9 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2012,3.85,56893,Petrol,Trustmark Dealer,Automatic,First Owner,15.71 kmpl,1936 CC,178.4 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2021,12.22,44136,Diesel,Dealer,Manual,First Owner,15.38 kmpl,2365 CC,148.1 bhp,7.0
+Skoda Kushaq,Skoda,Kushaq,2019,3.06,138503,Petrol,Trustmark Dealer,Manual,Second Owner,19.6 kmpl,970 CC,117.5 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2017,1.48,115914,CNG,Individual,Manual,First Owner,29.73 km/kg,1195 CC,86.0 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2023,10.4,22809,Diesel,Dealer,Manual,First Owner,22.33 kmpl,1482 CC,113.1 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2019,7.95,58018,Diesel,Individual,Automatic,Second Owner,16.35 kmpl,2312 CC,155.5 bhp,7.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2019,4.06,132475,Petrol,Individual,Manual,First Owner,15.1 kmpl,2184 CC,167.3 bhp,7.0
+Toyota Fortuner,Toyota,Fortuner,2022,17.43,84311,Petrol,Individual,Manual,First Owner,9.71 kmpl,2707 CC,200.5 bhp,7.0
+Tata Altroz,Tata,Altroz,2025,7.88,11744,Diesel,Dealer,Automatic,First Owner,22.75 kmpl,1204 CC,82.9 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2016,0.85,162125,Petrol,Individual,Manual,Fourth & Above Owner,,1217 CC,85.6 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2014,1.77,136403,Petrol,Dealer,Manual,First Owner,20.11 kmpl,961 CC,113.2 bhp,5.0
+MG Hector,MG,Hector,2019,4.84,22556,Diesel,Individual,Manual,Third Owner,16.18 kmpl,1497 CC,134.0 bhp,5.0
+MG Hector,MG,Hector,2026,16.57,6705,Petrol,Individual,Manual,First Owner,14.59 kmpl,1405 CC,140.2 bhp,5.0
+Kia Sonet,Kia,Sonet,2026,10.03,1200,Petrol,Individual,Manual,First Owner,17.5 kmpl,1156 CC,82.0 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2026,48.0,5218,Diesel,Individual,Automatic,First Owner,11.72 kmpl,2816 CC,200.0 bhp,7.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2023,6.5,14035,Petrol,Trustmark Dealer,Automatic,First Owner,23.02 kmpl,1229 CC,86.2 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2019,3.17,69537,CNG,Dealer,Automatic,Second Owner,25.05 km/kg,1405 CC,99.1 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2021,5.55,62197,Diesel,Dealer,Automatic,First Owner,21.58 kmpl,1524 CC,120.2 bhp,5.0
+Tata Tiago,Tata,Tiago,2024,4.98,33058,Petrol,Individual,Automatic,First Owner,21.09 kmpl,1191 CC,87.3 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2021,7.3,33827,Petrol,Individual,Manual,First Owner,17.37 kmpl,1494 CC,116.2 bhp,5.0
+Hyundai i20,Hyundai,i20,2024,6.76,25854,Petrol,Individual,Automatic,Second Owner,,1223 CC,81.0 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2020,3.64,81442,Diesel,Individual,Manual,First Owner,17.79 kmpl,1526 CC,72.6 bhp,7.0
+Toyota Fortuner,Toyota,Fortuner,2020,13.9,108468,Diesel,Trustmark Dealer,Automatic,Second Owner,12.05 kmpl,2789 CC,211.7 bhp,7.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2021,3.37,58780,Diesel,Individual,Manual,First Owner,24.78 kmpl,1222 CC,86.0 bhp,
+Hyundai i20,Hyundai,i20,2025,8.15,14945,Petrol,Individual,Automatic,First Owner,19.87 kmpl,1214 CC,84.2 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2021,9.56,64753,Diesel,Dealer,Automatic,First Owner,17.58 kmpl,2207 CC,180.5 bhp,7.0
+Tata Tiago,Tata,Tiago,2022,2.94,35555,CNG,Individual,Automatic,Second Owner,26.5 km/kg,1163 CC,83.4 bhp,5.0
+Tata Harrier,Tata,Harrier,2020,7.93,65972,Diesel,Dealer,Automatic,First Owner,18.13 kmpl,1960 CC,177.2 bhp,5.0
+Kia Sonet, Kia ,Sonet,2011,0.85,226299,Diesel,Individual,Manual,First Owner,20.44 kmpl,1211 CC,86.3 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2019,3.04,25852,Petrol,Individual,Manual,First Owner,21.74 kmpl,1233 CC,84.3 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2023,6.46,49865,Diesel,Trustmark Dealer,Manual,First Owner,17.22 kmpl,1444 CC,76.6 bhp,7.0
+Hyundai Creta, Hyundai ,Creta,2021,6.73,72090,Diesel,Dealer,Manual,First Owner,18.99 kmpl,1492 CC,113.3 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2024,13.68,19683,Petrol,Individual,Manual,First Owner,15.13 kmpl,2202 CC,180.3 bhp,7.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2012,1.1,187184,Petrol,Dealer,Automatic,First Owner,19.92 kmpl,1465 CC,101.8 bhp,7.0
+Honda City, Honda ,City,2021,5.98,99519,Diesel,Individual,Automatic,First Owner,20.55 kmpl,1447 CC,115.4 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2018,6.81,55455,Diesel,Individual,Manual,First Owner,16.35 kmpl,2319 CC,144.1 bhp,7.0
+Tata Nexon,Tata,Nexon,2014,1.4,127619,Petrol,Individual,Automatic,First Owner,18.4 kmpl,1193 CC,120.2 bhp,5.0
+Hyundai i20,Hyundai,i20,2014,1.01,122308,Diesel,Individual,Automatic,Third Owner,22.93 kmpl,1173 CC,,5.0
+Kia Seltos,Kia,Seltos,2011,1.28,154059,Petrol,Dealer,Automatic,First Owner,16.1 kmpl,1494 CC,119.4 bhp,5.0
+Honda Amaze, Honda ,Amaze,2017,2.24,66081,Petrol,Individual,Manual,First Owner,18.33 kmpl,1193 CC,92.8 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2013,1.61,109840,Petrol,Individual,Automatic,Second Owner,18.63 kmpl,989 CC,108.7 bhp,5.0
+Hyundai Venue, Hyundai ,Venue,2026,12.19,6900,Diesel,Individual,Manual,First Owner,20.5 kmpl,1231 CC,82.2 bhp,5.0
+Renault Kwid,Renault,Kwid,2020,1.57,103460,Petrol,Individual,Manual,First Owner,22.53 kmpl,972 CC,65.3 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2012,0.87,126088,CNG,Individual,Automatic,Third Owner,26.45 km/kg,1495 CC,104.2 bhp,7.0
+Renault Kwid,Renault,Kwid,2016,0.85,164446,Petrol,Dealer,Automatic,First Owner,22.33 kmpl,1012 CC,68.6 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2011,0.85,165831,CNG,Dealer,Manual,Second Owner,28.73 km/kg,,89.4 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2025,14.86,11359,Petrol,Trustmark Dealer,Manual,First Owner,17.8 kmpl,1446 CC,109.1 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2020,4.48,61046,CNG,Individual,Automatic,First Owner,,1445 CC,99.0 bhp,7.0
+Tata Punch,Tata,Punch,2022,3.77,60518,CNG,Individual,Automatic,First Owner,24.7 km/kg,1161 CC,87.1 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2017,2.99,78503,Petrol,Individual,Manual,Second Owner,18.04 kmpl,1527 CC,114.9 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2024,19.88,18744,Petrol,Individual,Automatic,First Owner,13.55 kmpl,2343 CC,145.7 bhp,7.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2019,2.36,58988,CNG,Dealer,Manual,Second Owner,28.11 km/kg,1187 CC,86.7 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2014,1.05,115874,Diesel,Individual,Automatic,First Owner,23.81 kmpl,1234 CC,78.7 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2022,6.52,8905,Diesel,Individual,Manual,First Owner,19.95 kmpl,1453 CC,121.0 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2018,1.5,81817,Petrol,Dealer,Manual,Third Owner,20.47 kmpl,1237 CC,78.5 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2016,0.85,162125,Petrol,Individual,Manual,Fourth & Above Owner,,1217 CC,85.6 bhp,5.0
+Maruti Suzuki Dzire, Maruti Suzuki ,Dzire,2014,1.3,67228,CNG,Trustmark Dealer,Manual,First Owner,28.21 km/kg,1181 CC,89.9 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2022,3.51,66815,CNG,Dealer,Manual,Second Owner,27.93 km/kg,1231 CC,93.5 bhp,
+Honda City,Honda,City,2017,2.32,87589,Diesel,Individual,Manual,Fourth & Above Owner,21.39 kmpl,1528 CC,125.2 bhp,
+Renault Kwid,Renault,Kwid,2024,3.82,31930,Petrol,Dealer,Manual,First Owner,22.88 kmpl,972 CC,69.9 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2018,3.45,93935,Petrol,Individual,Manual,First Owner,20.43 kmpl,996 CC,119.3 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2011,0.91,127288,CNG,Trustmark Dealer,Manual,First Owner,25.81 km/kg,1486 CC,97.2 bhp,7.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2024,6.16,36417,Petrol,Dealer,Manual,First Owner,22.83 kmpl,1206 CC,92.9 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2011,1.77,240000,Diesel,Individual,Automatic,Second Owner,15.31 kmpl,2405 CC,149.4 bhp,7.0
+Skoda Kushaq,Skoda,Kushaq,2014,1.76,232948,Petrol,Dealer,Automatic,First Owner,18.47 kmpl,968 CC,111.4 bhp,5.0
+MG Hector,MG,Hector,2015,2.51,90092,Petrol,Individual,Manual,First Owner,14.48 kmpl,1454 CC,136.2 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2013,1.29,189123,Petrol,Individual,Automatic,Second Owner,19.92 kmpl,1022 CC,113.2 bhp,5.0
+MG Hector,MG,Hector,2020,6.14,69809,Petrol,Individual,Automatic,First Owner,13.54 kmpl,1405 CC,143.8 bhp,5.0
+Mahindra XUV700, Mahindra ,XUV700,2024,13.94,21479,Petrol,Individual,Manual,First Owner,15.97 kmpl,2137 CC,190.0 bhp,7.0
+Mahindra XUV300,Mahindra,XUV300,2011,0.94,123212,Petrol,Individual,Automatic,First Owner,18.5 kmpl,1533 CC,109.8 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2011,3.48,115773,Diesel,Dealer,Automatic,Third Owner,11.27 kmpl,2835 CC,192.3 bhp,7.0
+Skoda Octavia,Skoda,Octavia,2017,4.2,108376,Petrol,Dealer,Automatic,Third Owner,15.51 kmpl,2048 CC,191.5 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2016,1.46,81508,Petrol,Individual,Manual,Second Owner,22.36 kmpl,1243 CC,91.8 bhp,5.0
+Kia Sonet,Kia,Sonet,2011,0.85,194746,Diesel,Dealer,Manual,Second Owner,21.02 kmpl,1194 CC,86.5 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2019,4.69,63422,Petrol,Dealer,Manual,First Owner,17.92 kmpl,1470 CC,116.1 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2021,3.33,60223,CNG,Individual,Manual,First Owner,28.67 km/kg,1177 CC,87.9 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2020,2.0,92385,CNG,Individual,Manual,Second Owner,29.27 km/kg,1236 CC,91.3 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2014,0.85,138821,CNG,Individual,Automatic,Third Owner,30.65 km/kg,1208 CC,92.5 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2024,10.97,5752,Petrol,Individual,Manual,First Owner,15.71 kmpl,2261 CC,136.2 bhp,4.0
+Honda City,Honda,City,2022,7.96,54932,Diesel,Dealer,Manual,First Owner,20.05 kmpl,1496 CC,120.0 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2016,2.75,58657,Petrol,Dealer,Manual,Second Owner,20.11 kmpl,996 CC,118.9 bhp,5.0
+Hyundai i20,Hyundai,i20,2024,6.83,34807,Petrol,Individual,Manual,First Owner,20.0 kmpl,1166 CC,84.2 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2017,0.85,111047,CNG,Individual,Manual,Second Owner,29.91 km/kg,823 CC,45.7 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2017,0.99,68167,Petrol,Individual,Manual,Fourth & Above Owner,24.97 kmpl,1210 CC,91.2 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2025,23.45,15534,Petrol,Individual,Automatic,First Owner,15.75 kmpl,1913 CC,198.6 bhp,5.0
+Kia Seltos,Kia,Seltos,2017,4.22,53114,Diesel,Dealer,Automatic,Second Owner,18.7 kmpl,1479 CC,119.2 bhp,5.0
+Kia Seltos,Kia,Seltos,2020,6.83,11530,Diesel,Dealer,Manual,Second Owner,18.48 kmpl,1531 CC,118.5 bhp,5.0
+Renault Kwid,Renault,Kwid,2017,1.23,32380,Petrol,Individual,Manual,First Owner,21.39 kmpl,970 CC,64.3 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2024,7.16,16682,Diesel,Individual,Manual,Second Owner,17.67 kmpl,1434 CC,79.4 bhp,7.0
+Hyundai Verna,Hyundai,Verna,2020,5.53,67363,Petrol,Individual,Automatic,First Owner,17.49 kmpl,1552 CC,116.5 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2023,1.82,43976,Petrol,Individual,Manual,Third Owner,,787 CC,45.5 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2018,3.79,82088,Diesel,Individual,Manual,Second Owner,,1491 CC,115.3 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2020,1.96,89195,Petrol,Individual,Manual,Third Owner,23.45 kmpl,1224 CC,91.0 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2015,2.39,116462,Petrol,Trustmark Dealer,Manual,Second Owner,18.41 kmpl,1438 CC,117.0 bhp,5.0
+Tata Tiago,Tata,Tiago,2012,0.85,185667,Petrol,Individual,Manual,First Owner,19.12 kmpl,1170 CC,87.7 bhp,5.0
+Tata Tiago,Tata,Tiago,2016,0.85,137229,Petrol,Individual,Manual,First Owner,19.13 kmpl,1236 CC,89.2 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2024,3.28,28099,Petrol,Individual,Manual,First Owner,22.8 kmpl,789 CC,45.6 bhp,5.0
+Kia Sonet,Kia,Sonet,2013,0.96,91110,Petrol,Trustmark Dealer,Manual,Third Owner,17.94 kmpl,1202 CC,83.0 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2012,0.85,93536,Petrol,Individual,Manual,Second Owner,20.76 kmpl,815 CC,49.6 bhp,5.0
+Honda Amaze,Honda,Amaze,2011,0.85,200232,Diesel,Individual,Automatic,First Owner,21.54 kmpl,1158 CC,85.2 bhp,5.0
+Tata Harrier,Tata,Harrier,2018,3.41,120178,Diesel,Individual,Automatic,Third Owner,18.29 kmpl,,165.5 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2024,9.0,39557,Diesel,Individual,Automatic,First Owner,18.91 kmpl,1198 CC,79.5 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2014,3.48,98655,Petrol,Individual,Manual,Fourth & Above Owner,9.83 kmpl,2761 CC,206.8 bhp,7.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2022,3.81,35986,CNG,Individual,Manual,Second Owner,27.68 km/kg,1163 CC,84.2 bhp,5.0
+Tata Nexon,Tata,Nexon,2018,2.85,47196,Petrol,Individual,Manual,Second Owner,17.11 kmpl,1213 CC,113.1 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2012,0.85,217752,Petrol,Individual,Automatic,Second Owner,21.65 kmpl,1152 CC,90.2 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2021,15.22,65100,Petrol,Individual,Manual,First Owner,9.64 kmpl,2745 CC,195.3 bhp,7.0
+Hyundai Venue,Hyundai,Venue,2016,2.01,124765,Diesel,Individual,Automatic,First Owner,19.36 kmpl,1219 CC,82.2 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2021,3.29,45520,Petrol,Dealer,Automatic,First Owner,25.65 kmpl,1155 CC,90.3 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2011,0.85,138027,Diesel,Individual,Manual,Third Owner,17.89 kmpl,1551 CC,75.3 bhp,7.0
+Hyundai Creta,Hyundai,Creta,2022,9.31,49800,Diesel,Individual,Automatic,First Owner,18.78 kmpl,1537 CC,112.7 bhp,5.0
+Tata Nexon,Tata,Nexon,2023,9.45,15617,Diesel,Trustmark Dealer,Automatic,First Owner,,1210 CC,114.6 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2026,7.87,5136,Petrol,Individual,Manual,First Owner,19.13 kmpl,979 CC,107.9 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2012,1.33,205904,Petrol,Individual,Automatic,First Owner,19.17 kmpl,1019 CC,114.1 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2018,3.87,69296,Petrol,Dealer,Automatic,Second Owner,19.0 kmpl,1506 CC,114.2 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2024,10.2,24742,Petrol,Individual,Manual,First Owner,16.05 kmpl,2220 CC,137.4 bhp,4.0
+Hyundai Verna,Hyundai,Verna,2021,6.16,43102,Petrol,Individual,Automatic,Second Owner,19.17 kmpl,1466 CC,116.6 bhp,5.0
+Honda Amaze, Honda ,Amaze,2012,0.85,127799,Petrol,Individual,Manual,Second Owner,19.35 kmpl,1157 CC,92.5 bhp,5.0
+Kia Seltos,Kia,Seltos,2011,0.89,200812,Petrol,Dealer,Automatic,Third Owner,16.06 kmpl,1455 CC,117.9 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2021,3.99,62348,Diesel,Individual,Automatic,Third Owner,21.48 kmpl,1467 CC,118.6 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2011,1.69,240000,Petrol,Individual,Automatic,Second Owner,16.26 kmpl,2032 CC,183.2 bhp,5.0
+Kia Sonet,Kia,Sonet,2016,1.49,115358,Diesel,Individual,Automatic,Third Owner,20.84 kmpl,1163 CC,80.5 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2022,23.7,32837,Petrol,Individual,Automatic,First Owner,9.69 kmpl,2839 CC,205.3 bhp,7.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2014,3.19,110504,Petrol,Trustmark Dealer,Automatic,Second Owner,13.16 kmpl,2412 CC,149.5 bhp,7.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2026,11.03,10403,Petrol,Individual,Manual,First Owner,19.62 kmpl,1462 CC,97.5 bhp,5.0
+Tata Punch,Tata,Punch,2021,4.05,35701,Petrol,Dealer,Automatic,First Owner,19.44 kmpl,1159 CC,87.2 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2013,2.13,195893,Diesel,Individual,Manual,Second Owner,14.95 kmpl,2304 CC,145.5 bhp,7.0
+Honda Amaze,Honda,Amaze,2019,2.71,67146,Diesel,Individual,Manual,Second Owner,21.96 kmpl,1176 CC,91.1 bhp,5.0
+MG Hector, MG ,Hector,2023,13.47,21715,Diesel,Trustmark Dealer,Manual,First Owner,15.63 kmpl,1493 CC,,5.0
+Skoda Kushaq, Skoda ,Kushaq,2022,6.19,37442,Petrol,Dealer,Manual,Second Owner,19.36 kmpl,976 CC,108.3 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2018,2.22,63722,Petrol,Individual,Automatic,Second Owner,21.12 kmpl,1180 CC,90.8 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2017,2.04,65061,Petrol,Individual,Automatic,First Owner,21.63 kmpl,1166 CC,92.7 bhp,5.0
+Tata Tiago,Tata,Tiago,2026,5.77,1200,CNG,Individual,Manual,First Owner,25.85 km/kg,1232 CC,86.3 bhp,5.0
+Honda City,Honda,City,2018,3.71,89217,Diesel,Individual,Manual,Second Owner,21.51 kmpl,1497 CC,120.8 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2024,13.32,20894,Diesel,Dealer,Manual,First Owner,19.06 kmpl,1501 CC,108.5 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2022,5.97,55054,CNG,Dealer,Manual,First Owner,26.37 km/kg,1423 CC,98.4 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2020,4.84,41871,CNG,Individual,Automatic,First Owner,26.42 km/kg,1454 CC,102.7 bhp,7.0
+Hyundai Verna,Hyundai,Verna,2017,3.66,19973,Petrol,Individual,Manual,Second Owner,17.84 kmpl,1460 CC,,5.0
+Hyundai Verna,Hyundai,Verna,2023,7.98,55410,Petrol,Dealer,Automatic,Second Owner,19.69 kmpl,1514 CC,113.6 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2022,13.39,40951,Petrol,Individual,Automatic,First Owner,13.1 kmpl,,152.4 bhp,7.0
+Honda City,Honda,City,2012,1.12,240000,Petrol,Individual,Automatic,Second Owner,17.5 kmpl,1465 CC,119.5 bhp,5.0
+Honda Amaze,Honda,Amaze,2016,1.75,115553,Petrol,Dealer,Automatic,First Owner,18.44 kmpl,1236 CC,93.3 bhp,5.0
+Honda City,Honda,City,2013,2.24,61137,Petrol,Dealer,Automatic,First Owner,18.28 kmpl,1475 CC,119.5 bhp,
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2011,0.85,165442,Petrol,Individual,Manual,Second Owner,21.13 kmpl,1472 CC,104.9 bhp,7.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2016,4.29,87719,Diesel,Trustmark Dealer,Automatic,First Owner,17.36 kmpl,2134 CC,166.2 bhp,7.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2019,3.29,63058,CNG,Individual,Manual,First Owner,25.68 km/kg,1446 CC,104.0 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2017,8.43,181766,Diesel,Dealer,Automatic,First Owner,10.8 kmpl,2754 CC,196.3 bhp,7.0
+Toyota Glanza,Toyota,Glanza,2023,4.47,41624,CNG,Individual,Automatic,Third Owner,28.35 km/kg,1153 CC,91.8 bhp,5.0
+Kia Sonet,Kia,Sonet,2012,0.95,117302,Petrol,Individual,Automatic,Second Owner,17.46 kmpl,1164 CC,84.4 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2020,9.98,34260,Petrol,Dealer,Manual,First Owner,12.86 kmpl,2414 CC,151.8 bhp,7.0
+Skoda Octavia,Skoda,Octavia,2023,15.59,14249,Petrol,Individual,Automatic,Second Owner,16.62 kmpl,1993 CC,189.3 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2021,12.82,38523,Diesel,Individual,Automatic,First Owner,15.13 kmpl,2361 CC,146.3 bhp,
+Mahindra XUV700,Mahindra,XUV700,2017,3.08,140596,Petrol,Dealer,Manual,Second Owner,15.05 kmpl,2194 CC,178.3 bhp,7.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2012,1.07,36690,CNG,Dealer,Automatic,Second Owner,27.74 km/kg,1229 CC,92.0 bhp,5.0
+Mahindra Bolero, Mahindra ,Bolero,2016,1.26,102043,Diesel,Individual,Manual,Fourth & Above Owner,18.42 kmpl,1496 CC,73.0 bhp,7.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2020,2.92,88908,Petrol,Individual,Automatic,First Owner,22.82 kmpl,1162 CC,88.9 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2020,9.8,55226,Petrol,Individual,Automatic,First Owner,16.75 kmpl,2049 CC,198.4 bhp,5.0
+Kia Seltos,Kia,Seltos,2024,11.56,26888,Diesel,Individual,Manual,First Owner,18.85 kmpl,1478 CC,118.6 bhp,5.0
+Renault Kwid,Renault,Kwid,2026,4.98,5659,Petrol,Individual,Manual,First Owner,21.37 kmpl,1022 CC,69.6 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2020,8.54,95152,Diesel,Individual,Manual,First Owner,15.59 kmpl,2299 CC,142.0 bhp,7.0
+Tata Tiago,Tata,Tiago,2019,2.37,47562,CNG,Trustmark Dealer,Automatic,First Owner,24.24 km/kg,1172 CC,83.6 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2013,0.97,103674,Petrol,Dealer,Automatic,Second Owner,18.77 kmpl,1010 CC,107.8 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2022,6.85,52289,Petrol,Individual,Manual,First Owner,18.91 kmpl,,109.8 bhp,5.0
+Renault Kwid,Renault,Kwid,2021,2.06,74093,Petrol,Dealer,Manual,First Owner,21.99 kmpl,964 CC,70.3 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2020,9.31,58254,Diesel,Dealer,Manual,First Owner,15.11 kmpl,2401 CC,148.0 bhp,7.0
+Toyota Glanza,Toyota,Glanza,2020,2.99,105640,Petrol,Dealer,Automatic,First Owner,21.85 kmpl,1190 CC,85.6 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2012,1.3,200605,Petrol,Individual,Automatic,Second Owner,17.18 kmpl,1538 CC,112.7 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2016,1.58,131371,Diesel,Individual,Manual,First Owner,17.43 kmpl,1475 CC,72.1 bhp,7.0
+Mahindra XUV300,Mahindra,XUV300,2019,4.16,29149,Diesel,Individual,Automatic,First Owner,21.69 kmpl,1444 CC,120.0 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2019,5.49,53658,Diesel,Trustmark Dealer,Automatic,Second Owner,20.48 kmpl,1516 CC,114.8 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2021,5.17,20429,Diesel,Individual,Manual,First Owner,20.93 kmpl,1551 CC,117.4 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2016,9.22,48179,Diesel,Dealer,Manual,First Owner,10.74 kmpl,2862 CC,207.0 bhp,7.0
+Honda City,Honda,City,2017,2.96,117043,Petrol,Dealer,Manual,First Owner,16.75 kmpl,1499 CC,118.9 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2013,1.13,124311,Diesel,Individual,Manual,Second Owner,20.13 kmpl,,86.0 bhp,5.0
+Tata Altroz,Tata,Altroz,2016,1.52,78613,Diesel,Trustmark Dealer,Manual,Second Owner,21.49 kmpl,1230 CC,90.6 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2014,0.85,104007,Petrol,Individual,Manual,Third Owner,22.4 kmpl,1221 CC,91.6 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2014,0.86,92711,CNG,Individual,Automatic,Third Owner,29.27 km/kg,1238 CC,,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2024,3.28,15019,CNG,Trustmark Dealer,Manual,First Owner,29.07 km/kg,807 CC,48.8 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2018,2.85,86761,Diesel,Trustmark Dealer,Automatic,Second Owner,21.59 kmpl,1535 CC,120.1 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2018,3.9,53366,Petrol,Individual,Manual,First Owner,16.0 kmpl,2167 CC,131.4 bhp,4.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2012,2.1,125408,Petrol,Dealer,Automatic,Second Owner,13.53 kmpl,2365 CC,150.7 bhp,
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2014,1.3,84192,Petrol,Individual,Manual,Third Owner,20.65 kmpl,1439 CC,97.8 bhp,7.0
+Tata Tiago,Tata,Tiago,2018,1.68,85250,Petrol,Individual,Manual,First Owner,21.18 kmpl,1180 CC,80.7 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2013,1.0,69958,Petrol,Individual,Manual,First Owner,21.89 kmpl,1229 CC,79.1 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2021,8.12,85011,Petrol,Individual,Automatic,First Owner,15.71 kmpl,,185.0 bhp,7.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2016,1.36,93105,Petrol,Individual,Manual,Fourth & Above Owner,20.81 kmpl,1418 CC,105.0 bhp,5.0
+Tata Punch,Tata,Punch,2026,6.94,5132,CNG,Individual,Manual,First Owner,25.49 km/kg,1221 CC,88.2 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2024,7.34,19801,Petrol,Individual,Manual,First Owner,17.76 kmpl,1228 CC,85.0 bhp,5.0
+Renault Kwid,Renault,Kwid,2018,1.12,111516,Petrol,Individual,Automatic,Second Owner,22.58 kmpl,963 CC,70.5 bhp,5.0
+Tata Tiago,Tata,Tiago,2014,0.85,173942,CNG,Individual,Automatic,Third Owner,26.18 km/kg,1210 CC,83.2 bhp,5.0
+Hyundai i20,Hyundai,i20,2016,2.04,26704,Diesel,Individual,Manual,Second Owner,22.54 kmpl,1211 CC,84.2 bhp,5.0
+Renault Kwid,Renault,Kwid,2015,0.85,73900,Petrol,Individual,Automatic,Fourth & Above Owner,22.13 kmpl,979 CC,64.7 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2020,2.83,38022,CNG,Individual,Manual,First Owner,28.4 km/kg,1229 CC,87.4 bhp,5.0
+Maruti Suzuki Wagon R, Maruti Suzuki ,Wagon R,2022,3.45,41052,Petrol,Dealer,Manual,First Owner,23.79 kmpl,1217 CC,90.0 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2013,0.85,168127,Petrol,Dealer,Manual,Second Owner,21.98 kmpl,1228 CC,86.4 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2021,15.4,64387,Diesel,Individual,Manual,Second Owner,11.76 kmpl,2823 CC,206.3 bhp,7.0
+Tata Harrier,Tata,Harrier,2015,1.99,172964,Diesel,Individual,Manual,Second Owner,19.19 kmpl,1983 CC,170.5 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2015,2.38,60748,Petrol,Individual,Manual,First Owner,19.95 kmpl,979 CC,110.8 bhp,5.0
+Kia Sonet,Kia,Sonet,2020,2.8,108963,Petrol,Individual,Automatic,Second Owner,19.06 kmpl,1216 CC,,5.0
+Renault Kwid,Renault,Kwid,2021,2.47,43152,Petrol,Individual,Automatic,First Owner,22.12 kmpl,983 CC,70.9 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2017,1.56,89343,CNG,Dealer,Automatic,First Owner,30.94 km/kg,1160 CC,93.3 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2011,0.85,174950,Petrol,Dealer,Automatic,Second Owner,18.64 kmpl,1453 CC,116.3 bhp,5.0
+Honda City,Honda,City,2023,8.25,22606,Diesel,Individual,Manual,Second Owner,19.68 kmpl,1505 CC,124.6 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2020,2.77,93814,Petrol,Dealer,Manual,First Owner,18.34 kmpl,966 CC,107.6 bhp,5.0
+MG Hector,MG,Hector,2018,4.61,89444,Diesel,Individual,Manual,First Owner,16.13 kmpl,1492 CC,145.7 bhp,5.0
+Maruti Suzuki Swift, Maruti Suzuki ,Swift,2025,6.69,14679,CNG,Individual,Automatic,First Owner,28.17 km/kg,1220 CC,90.7 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2012,0.85,197821,Petrol,Dealer,Automatic,Third Owner,21.74 kmpl,1193 CC,82.6 bhp,5.0
+Kia Seltos,Kia,Seltos,2013,1.13,175870,Petrol,Individual,Manual,Second Owner,16.03 kmpl,1472 CC,110.2 bhp,5.0
+Hyundai i20,Hyundai,i20,2021,4.05,24178,Petrol,Dealer,Manual,Second Owner,19.28 kmpl,1181 CC,85.1 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2025,7.68,7241,Petrol,Individual,Automatic,First Owner,,981 CC,114.7 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2023,16.47,39240,Petrol,Individual,Automatic,First Owner,15.73 kmpl,2017 CC,188.3 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2018,0.85,125900,Petrol,Dealer,Manual,Third Owner,23.08 kmpl,774 CC,46.5 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2015,3.35,122699,Petrol,Individual,Automatic,Second Owner,15.67 kmpl,2008 CC,187.2 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2020,3.18,40660,CNG,Individual,Automatic,First Owner,27.74 km/kg,1189 CC,78.7 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2024,3.17,16523,CNG,Dealer,Manual,First Owner,27.19 km/kg,796 CC,44.9 bhp,5.0
+Honda City,Honda,City,2024,10.12,13504,Petrol,Dealer,Manual,Second Owner,18.5 kmpl,1461 CC,121.5 bhp,5.0
+Honda City, Honda ,City,2026,15.04,5244,Petrol,Individual,Manual,First Owner,17.08 kmpl,1505 CC,124.0 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2019,1.47,118113,Petrol,Dealer,Manual,Third Owner,23.08 kmpl,1223 CC,86.5 bhp,5.0
+Tata Nexon,Tata,Nexon,2015,1.38,124455,Diesel,Individual,Automatic,Third Owner,20.33 kmpl,1169 CC,125.0 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2017,1.57,85044,Petrol,Individual,Manual,Second Owner,17.62 kmpl,1019 CC,113.8 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2023,6.08,28896,CNG,Dealer,Automatic,First Owner,29.7 km/kg,1201 CC,93.2 bhp,5.0
+Honda Amaze,Honda,Amaze,2023,6.48,12071,Petrol,Dealer,Manual,First Owner,19.46 kmpl,1193 CC,85.9 bhp,5.0
+Renault Kwid,Renault,Kwid,2015,0.85,155962,Petrol,Individual,Automatic,First Owner,21.0 kmpl,959 CC,67.8 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2016,1.76,123362,CNG,Individual,Manual,First Owner,26.05 km/kg,1502 CC,106.5 bhp,7.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2018,1.72,62995,Petrol,Individual,Manual,Second Owner,21.73 kmpl,1243 CC,84.7 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2013,0.85,136785,CNG,Dealer,Manual,First Owner,30.05 km/kg,1161 CC,93.6 bhp,5.0
+Hyundai i20,Hyundai,i20,2013,0.85,161796,Petrol,Individual,Automatic,Second Owner,20.0 kmpl,1159 CC,80.2 bhp,5.0
+MG Hector, MG ,Hector,2019,5.82,74445,Diesel,Trustmark Dealer,Automatic,Second Owner,15.53 kmpl,1430 CC,149.1 bhp,5.0
+Honda City, Honda ,City,2019,4.31,68539,Petrol,Individual,Manual,First Owner,17.43 kmpl,1554 CC,119.4 bhp,5.0
+Renault Kwid,Renault,Kwid,2011,0.85,78469,Petrol,Individual,Automatic,Second Owner,22.48 kmpl,1028 CC,66.2 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2025,20.75,4832,Diesel,Dealer,Manual,First Owner,17.88 kmpl,2163 CC,188.6 bhp,7.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2019,3.16,73148,CNG,Trustmark Dealer,Manual,Second Owner,,1462 CC,104.7 bhp,7.0
+Mahindra XUV700,Mahindra,XUV700,2022,10.76,27067,Diesel,Individual,Manual,Second Owner,18.26 kmpl,2225 CC,175.4 bhp,7.0
+Hyundai Verna,Hyundai,Verna,2017,3.18,89082,Diesel,Individual,Manual,First Owner,20.18 kmpl,1449 CC,114.7 bhp,5.0
+Tata Tiago,Tata,Tiago,2012,0.85,124960,Petrol,Individual,Manual,Third Owner,21.02 kmpl,1235 CC,,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2017,1.79,95448,Petrol,Dealer,Manual,First Owner,22.73 kmpl,1207 CC,85.7 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2017,2.7,102704,Diesel,Individual,Manual,Second Owner,17.93 kmpl,2099 CC,136.3 bhp,4.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2016,1.88,129620,Petrol,Individual,Automatic,First Owner,20.72 kmpl,1429 CC,102.2 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2020,5.61,72653,Diesel,Individual,Manual,First Owner,22.18 kmpl,1512 CC,119.5 bhp,5.0
+Tata Nexon,Tata,Nexon,2014,1.43,73159,Diesel,Individual,Automatic,Third Owner,20.85 kmpl,1224 CC,125.0 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2024,7.47,12116,Diesel,Dealer,Manual,First Owner,18.03 kmpl,1459 CC,71.5 bhp,7.0
+Mahindra XUV300,Mahindra,XUV300,2024,9.18,21282,Diesel,Individual,Automatic,First Owner,21.41 kmpl,1498 CC,115.2 bhp,5.0
+Tata Altroz,Tata,Altroz,2021,3.92,37307,CNG,Trustmark Dealer,Automatic,First Owner,23.47 km/kg,1172 CC,84.1 bhp,5.0
+Honda Amaze,Honda,Amaze,2015,1.81,89517,Diesel,Individual,Automatic,First Owner,20.96 kmpl,1189 CC,84.9 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2021,8.67,90973,Diesel,Individual,Automatic,Second Owner,16.32 kmpl,2404 CC,155.7 bhp,7.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2022,2.23,32175,CNG,Individual,Manual,First Owner,29.54 km/kg,816 CC,48.1 bhp,5.0
+Kia Sonet,Kia,Sonet,2015,1.15,179488,Diesel,Individual,Manual,Second Owner,21.71 kmpl,1206 CC,83.8 bhp,5.0
+Honda City,Honda,City,2022,9.08,20781,Diesel,Dealer,Automatic,Second Owner,19.35 kmpl,1518 CC,116.4 bhp,5.0
+Tata Nexon,Tata,Nexon,2023,6.93,22244,Diesel,Individual,Automatic,Second Owner,,1215 CC,116.1 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2013,1.31,200900,Petrol,Individual,Manual,First Owner,17.78 kmpl,1489 CC,112.1 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2019,5.4,59047,Petrol,Individual,Automatic,First Owner,19.22 kmpl,962 CC,118.2 bhp,5.0
+Tata Tiago,Tata,Tiago,2024,4.38,20867,CNG,Dealer,Manual,Second Owner,25.33 km/kg,1165 CC,85.9 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2015,1.31,115872,CNG,Dealer,Manual,First Owner,28.71 km/kg,1174 CC,93.1 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2015,0.85,99989,Petrol,Individual,Manual,First Owner,22.57 kmpl,816 CC,48.9 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2019,2.47,38193,CNG,Individual,Manual,Second Owner,28.78 km/kg,1234 CC,91.6 bhp,5.0
+Honda Amaze,Honda,Amaze,2022,4.4,71243,Petrol,Individual,Automatic,First Owner,19.57 kmpl,1193 CC,90.4 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2015,1.02,154023,CNG,Individual,Manual,Third Owner,25.44 km/kg,1458 CC,101.0 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2023,4.37,30328,Petrol,Individual,Manual,Second Owner,21.82 kmpl,1163 CC,93.3 bhp,5.0
+Honda Amaze,Honda,Amaze,2026,9.22,6319,Diesel,Individual,Manual,First Owner,22.03 kmpl,1158 CC,91.8 bhp,5.0
+Kia Seltos,Kia,Seltos,2014,1.25,178951,Petrol,Trustmark Dealer,Automatic,Fourth & Above Owner,16.38 kmpl,1456 CC,108.5 bhp,5.0
+Tata Punch,Tata,Punch,2018,1.91,114883,Petrol,Dealer,Automatic,First Owner,19.39 kmpl,1178 CC,86.3 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2019,2.56,33744,CNG,Individual,Manual,Second Owner,26.96 km/kg,1154 CC,88.5 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2011,0.85,97541,Petrol,Trustmark Dealer,Automatic,Second Owner,22.0 kmpl,1168 CC,91.2 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2015,2.09,106647,Petrol,Individual,Manual,First Owner,,992 CC,111.7 bhp,5.0
+Honda City,Honda,City,2021,7.55,69776,Diesel,Individual,Automatic,First Owner,20.92 kmpl,1492 CC,121.8 bhp,5.0
+Honda Amaze,Honda,Amaze,2025,7.1,18019,Petrol,Individual,Manual,First Owner,17.79 kmpl,1210 CC,90.1 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2022,6.33,57031,CNG,Dealer,Automatic,First Owner,27.63 km/kg,1404 CC,102.2 bhp,7.0
+Mahindra XUV300,Mahindra,XUV300,2013,0.89,152770,Petrol,Dealer,Manual,Second Owner,17.57 kmpl,1489 CC,120.8 bhp,5.0
+Renault Kwid,Renault,Kwid,2020,1.94,77007,Petrol,Individual,Automatic,First Owner,22.2 kmpl,1013 CC,69.4 bhp,5.0
+Tata Nexon,Tata,Nexon,2021,5.1,69510,Diesel,Trustmark Dealer,Automatic,Second Owner,19.72 kmpl,1205 CC,113.2 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2016,1.32,76396,Petrol,Individual,Automatic,Third Owner,19.16 kmpl,988 CC,114.1 bhp,5.0
+Honda Amaze,Honda,Amaze,2020,3.27,71612,Petrol,Individual,Manual,First Owner,18.13 kmpl,1243 CC,92.5 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2012,0.85,205629,CNG,Individual,Manual,Second Owner,29.66 km/kg,1241 CC,86.9 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2013,3.67,240000,Petrol,Individual,Automatic,Second Owner,9.54 kmpl,2742 CC,204.5 bhp,7.0
+Renault Kwid,Renault,Kwid,2021,1.9,61531,Petrol,Dealer,Automatic,Third Owner,22.7 kmpl,987 CC,68.9 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2021,4.04,22450,Petrol,Individual,Manual,First Owner,23.24 kmpl,1204 CC,85.6 bhp,5.0
+Toyota Fortuner, Toyota ,Fortuner,2019,9.57,90482,Petrol,Individual,Manual,Second Owner,9.71 kmpl,2703 CC,205.1 bhp,7.0
+Mahindra XUV700,Mahindra,XUV700,2024,17.07,10122,Diesel,Individual,Manual,First Owner,18.21 kmpl,2161 CC,183.3 bhp,7.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2018,1.94,136886,Petrol,Individual,Manual,Second Owner,21.32 kmpl,1464 CC,100.1 bhp,7.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2021,4.37,66476,Petrol,Dealer,Automatic,First Owner,21.67 kmpl,1183 CC,87.9 bhp,5.0
+Tata Altroz,Tata,Altroz,2020,3.12,45493,CNG,Individual,Automatic,First Owner,25.95 km/kg,1176 CC,84.7 bhp,
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2019,1.89,70833,Petrol,Dealer,Automatic,Second Owner,22.99 kmpl,1195 CC,90.3 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2026,10.67,7712,CNG,Individual,Manual,First Owner,25.91 km/kg,1440 CC,97.7 bhp,5.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2015,2.08,141581,Petrol,Individual,Automatic,Second Owner,14.54 kmpl,2215 CC,178.5 bhp,7.0
+Mahindra Thar,Mahindra,Thar,2026,15.52,1947,Diesel,Dealer,Manual,First Owner,18.09 kmpl,2175 CC,134.9 bhp,4.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2020,7.06,60761,Diesel,Trustmark Dealer,Manual,Third Owner,15.93 kmpl,2331 CC,149.7 bhp,7.0
+Hyundai Venue,Hyundai,Venue,2016,1.98,109960,Petrol,Individual,Automatic,First Owner,17.59 kmpl,1205 CC,84.0 bhp,5.0
+Renault Kwid,Renault,Kwid,2017,1.09,110059,Petrol,Dealer,Manual,First Owner,20.51 kmpl,1023 CC,64.3 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2012,1.27,123821,Petrol,Individual,Manual,First Owner,19.94 kmpl,986 CC,111.2 bhp,5.0
+Tata Nexon,Tata,Nexon,2025,10.22,9949,Petrol,Individual,Automatic,First Owner,17.96 kmpl,1205 CC,121.5 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2013,2.65,69157,Diesel,Dealer,Automatic,First Owner,20.41 kmpl,1482 CC,116.1 bhp,5.0
+Honda City, Honda ,City,2026,15.04,5244,Petrol,Individual,Manual,First Owner,17.08 kmpl,1505 CC,124.0 bhp,5.0
+Honda City,Honda,City,2018,3.43,112942,Diesel,Individual,Automatic,Second Owner,19.31 kmpl,1460 CC,116.2 bhp,5.0
+Honda Amaze,Honda,Amaze,2015,1.56,101798,Diesel,Individual,Automatic,Second Owner,20.14 kmpl,1197 CC,91.7 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2018,5.17,79357,Petrol,Trustmark Dealer,Automatic,Fourth & Above Owner,15.9 kmpl,1947 CC,184.9 bhp,5.0
+Tata Nexon,Tata,Nexon,2017,2.25,114835,Petrol,Individual,Automatic,First Owner,17.18 kmpl,1157 CC,122.4 bhp,5.0
+Maruti Suzuki Wagon R, Maruti Suzuki ,Wagon R,2023,3.88,29652,CNG,Individual,Automatic,First Owner,32.54 km/kg,1186 CC,85.2 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2025,12.46,5119,Petrol,Trustmark Dealer,Automatic,First Owner,20.56 kmpl,1516 CC,107.3 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2016,2.04,143354,Petrol,Dealer,Manual,First Owner,15.5 kmpl,2240 CC,127.8 bhp,4.0
+Tata Tiago,Tata,Tiago,2016,0.9,180276,CNG,Dealer,Manual,First Owner,25.07 km/kg,1166 CC,82.4 bhp,5.0
+MG Hector, MG ,Hector,2020,8.36,60419,Diesel,Individual,Automatic,First Owner,,1484 CC,147.2 bhp,5.0
+Tata Harrier,Tata,Harrier,2019,6.17,18088,Diesel,Individual,Manual,Second Owner,19.36 kmpl,1965 CC,167.2 bhp,5.0
+Hyundai i20,Hyundai,i20,2022,6.22,45633,Diesel,Dealer,Automatic,First Owner,22.43 kmpl,1153 CC,82.8 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2024,6.65,28115,Petrol,Individual,Automatic,First Owner,18.87 kmpl,978 CC,111.8 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2024,8.21,26211,Diesel,Trustmark Dealer,Manual,Second Owner,19.69 kmpl,1207 CC,78.7 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2022,20.71,22115,Petrol,Individual,Manual,First Owner,9.56 kmpl,2705 CC,197.9 bhp,7.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2011,0.85,167475,Petrol,Individual,Manual,First Owner,20.78 kmpl,1235 CC,82.4 bhp,5.0
+Honda Amaze,Honda,Amaze,2022,4.49,31469,Petrol,Trustmark Dealer,Manual,Second Owner,18.01 kmpl,1208 CC,89.5 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2020,2.73,67318,Petrol,Dealer,Automatic,Second Owner,18.47 kmpl,1009 CC,,5.0
+Hyundai Creta,Hyundai,Creta,2012,1.56,137894,Petrol,Dealer,Automatic,First Owner,18.23 kmpl,1494 CC,117.3 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2016,1.82,47080,CNG,Dealer,Automatic,Fourth & Above Owner,26.45 km/kg,1496 CC,99.2 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2015,2.31,26831,Petrol,Individual,Manual,Third Owner,19.5 kmpl,1522 CC,114.0 bhp,5.0
+Maruti Suzuki Brezza, Maruti Suzuki ,Brezza,2024,7.75,22128,Petrol,Individual,Manual,First Owner,20.75 kmpl,1421 CC,98.4 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2013,1.48,185868,Diesel,Individual,Automatic,Second Owner,21.29 kmpl,1535 CC,113.8 bhp,5.0
+Tata Punch,Tata,Punch,2020,2.41,53932,CNG,Dealer,Manual,Second Owner,,1224 CC,82.5 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2011,0.85,224332,Diesel,Dealer,Manual,Third Owner,18.0 kmpl,1498 CC,78.6 bhp,7.0
+Tata Tiago,Tata,Tiago,2024,4.98,33058,Petrol,Individual,Automatic,First Owner,21.09 kmpl,1191 CC,87.3 bhp,5.0
+Tata Tiago,Tata,Tiago,2020,2.32,48878,CNG,Individual,Manual,First Owner,24.58 km/kg,1171 CC,87.3 bhp,5.0
+Maruti Suzuki Dzire, Maruti Suzuki ,Dzire,2024,6.27,24445,CNG,Individual,Automatic,First Owner,27.79 km/kg,1153 CC,85.1 bhp,5.0
+Tata Nexon,Tata,Nexon,2017,2.05,87986,Petrol,Dealer,Manual,Second Owner,17.2 kmpl,1232 CC,119.5 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2011,0.85,141572,CNG,Individual,Manual,Second Owner,25.82 km/kg,1489 CC,98.9 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2019,13.7,72201,Diesel,Individual,Automatic,First Owner,11.54 kmpl,2733 CC,208.4 bhp,7.0
+Renault Kwid,Renault,Kwid,2020,1.82,87473,Petrol,Trustmark Dealer,Manual,First Owner,20.56 kmpl,1015 CC,68.6 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2021,4.45,31608,Petrol,Individual,Automatic,First Owner,22.6 kmpl,1168 CC,89.6 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2025,9.5,6803,Diesel,Dealer,Manual,First Owner,18.38 kmpl,1542 CC,77.1 bhp,7.0
+Skoda Kushaq,Skoda,Kushaq,2016,2.69,70600,Petrol,Individual,Manual,First Owner,19.97 kmpl,1013 CC,113.7 bhp,5.0
+Tata Punch,Tata,Punch,2017,1.42,82132,CNG,Individual,Manual,Second Owner,26.23 km/kg,1234 CC,89.7 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2018,1.77,71446,Diesel,Individual,Manual,Second Owner,24.83 kmpl,1208 CC,84.5 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2026,11.82,5844,Diesel,Trustmark Dealer,Automatic,Second Owner,20.9 kmpl,1510 CC,111.4 bhp,5.0
+Tata Harrier,Tata,Harrier,2022,9.79,42302,Diesel,Individual,Manual,First Owner,19.3 kmpl,1982 CC,167.9 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2012,0.85,134809,Petrol,Dealer,Automatic,Third Owner,22.88 kmpl,1205 CC,87.2 bhp,5.0
+Tata Altroz,Tata,Altroz,2025,7.78,18494,Diesel,Dealer,Manual,First Owner,23.23 kmpl,1155 CC,86.1 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2016,1.74,84667,Petrol,Individual,Automatic,First Owner,18.7 kmpl,996 CC,110.1 bhp,
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2012,0.85,110125,CNG,Dealer,Automatic,First Owner,29.88 km/kg,1209 CC,92.4 bhp,5.0
+Tata Harrier,Tata,Harrier,2013,1.81,118013,Diesel,Dealer,Automatic,Third Owner,18.58 kmpl,1917 CC,164.9 bhp,5.0
+Honda Amaze,Honda,Amaze,2015,1.22,130306,Diesel,Dealer,Manual,Second Owner,21.0 kmpl,1232 CC,93.7 bhp,5.0
+Tata Punch,Tata,Punch,2022,3.69,63958,Petrol,Dealer,Automatic,Second Owner,19.72 kmpl,1233 CC,88.3 bhp,5.0
+Tata Altroz,Tata,Altroz,2019,1.8,121338,CNG,Individual,Automatic,Second Owner,24.38 km/kg,1218 CC,89.1 bhp,5.0
+Kia Sonet,Kia,Sonet,2014,1.04,136260,Petrol,Dealer,Manual,Second Owner,18.11 kmpl,1236 CC,78.7 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2022,3.3,47586,CNG,Individual,Automatic,First Owner,32.72 km/kg,1215 CC,91.7 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2014,1.26,82056,Petrol,Individual,Manual,First Owner,23.15 kmpl,1167 CC,86.7 bhp,5.0
+Honda Amaze,Honda,Amaze,2022,4.87,53575,Diesel,Individual,Automatic,Second Owner,21.95 kmpl,1178 CC,86.3 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2014,0.85,153455,Petrol,Dealer,Manual,Second Owner,22.17 kmpl,1157 CC,89.4 bhp,5.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2013,1.8,96776,Petrol,Individual,Manual,Second Owner,16.31 kmpl,2136 CC,173.7 bhp,7.0
+Volkswagen Polo,Volkswagen,Polo,2014,0.85,105659,Petrol,Dealer,Manual,Third Owner,19.04 kmpl,995 CC,103.5 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2024,7.29,15629,Petrol,Dealer,Automatic,First Owner,21.56 kmpl,1183 CC,88.3 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2026,9.17,8276,Petrol,Trustmark Dealer,Automatic,First Owner,18.86 kmpl,994 CC,104.5 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2020,14.4,85127,Petrol,Individual,Automatic,First Owner,10.25 kmpl,2770 CC,197.5 bhp,7.0
+Skoda Kushaq,Skoda,Kushaq,2019,2.68,121852,Petrol,Individual,Automatic,Third Owner,18.57 kmpl,1008 CC,115.2 bhp,5.0
+Renault Kwid,Renault,Kwid,2021,2.42,60435,Petrol,Dealer,Manual,First Owner,21.26 kmpl,987 CC,71.0 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2016,3.05,43723,Petrol,Individual,Automatic,Second Owner,,998 CC,120.1 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2022,5.6,34371,Petrol,Individual,Manual,First Owner,18.71 kmpl,1434 CC,98.6 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2012,1.07,143225,Petrol,Individual,Manual,First Owner,19.16 kmpl,981 CC,113.6 bhp,5.0
+Kia Sonet,Kia,Sonet,2014,1.97,23932,Diesel,Individual,Manual,First Owner,21.52 kmpl,1161 CC,85.1 bhp,5.0
+Maruti Suzuki Baleno, Maruti Suzuki ,Baleno,2014,0.9,138630,Petrol,Individual,Automatic,Second Owner,21.58 kmpl,1233 CC,90.0 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2013,0.85,81505,CNG,Trustmark Dealer,Manual,Second Owner,29.09 km/kg,827 CC,45.6 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2013,1.13,126881,Diesel,Dealer,Manual,Second Owner,20.3 kmpl,1239 CC,78.8 bhp,5.0
+MG Hector,MG,Hector,2016,2.93,121967,Petrol,Dealer,Automatic,Second Owner,13.3 kmpl,1496 CC,143.6 bhp,
+Hyundai Venue,Hyundai,Venue,2026,11.9,5116,Petrol,Individual,Automatic,First Owner,16.92 kmpl,1244 CC,86.2 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2012,1.11,189224,Diesel,Individual,Manual,Second Owner,16.37 kmpl,2136 CC,123.9 bhp,4.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2016,1.39,74800,Petrol,Dealer,Automatic,Third Owner,22.58 kmpl,1154 CC,89.8 bhp,5.0
+Hyundai i20,Hyundai,i20,2017,1.73,101270,Diesel,Individual,Automatic,Third Owner,22.15 kmpl,1210 CC,82.6 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2019,2.75,38647,Diesel,Dealer,Automatic,Second Owner,23.16 kmpl,1170 CC,79.9 bhp,5.0
+Tata Punch,Tata,Punch,2018,2.18,35776,Petrol,Individual,Manual,First Owner,20.01 kmpl,1204 CC,85.9 bhp,5.0
+MG Hector,MG,Hector,2016,3.12,63866,Diesel,Individual,Manual,Third Owner,16.14 kmpl,1403 CC,143.5 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2018,7.29,63085,Petrol,Individual,Automatic,First Owner,16.27 kmpl,1918 CC,186.0 bhp,5.0
+Tata Altroz,Tata,Altroz,2019,2.26,46720,CNG,Individual,Manual,First Owner,23.59 km/kg,1225 CC,90.1 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2020,4.87,35701,Petrol,Trustmark Dealer,Manual,First Owner,18.49 kmpl,1176 CC,79.2 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2026,10.48,4755,Petrol,Individual,Manual,First Owner,17.23 kmpl,1443 CC,114.2 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2014,0.92,29400,CNG,Dealer,Automatic,Third Owner,33.01 km/kg,1205 CC,88.2 bhp,5.0
+Honda Amaze,Honda,Amaze,2022,3.98,51557,Diesel,Individual,Manual,Second Owner,20.41 kmpl,1239 CC,88.9 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2011,0.85,99138,CNG,Individual,Manual,First Owner,30.86 km/kg,1178 CC,87.9 bhp,5.0
+Hyundai i20,Hyundai,i20,2022,5.29,44797,Petrol,Individual,Automatic,First Owner,20.66 kmpl,1182 CC,86.2 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2019,3.81,79794,Diesel,Dealer,Manual,Third Owner,17.61 kmpl,2176 CC,127.6 bhp,4.0
+Kia Seltos,Kia,Seltos,2013,1.66,124036,Petrol,Individual,Automatic,First Owner,17.37 kmpl,1444 CC,115.1 bhp,5.0
+Kia Sonet,Kia,Sonet,2019,3.19,15145,Diesel,Individual,Manual,Third Owner,20.6 kmpl,1186 CC,79.3 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2026,14.03,4651,Petrol,Individual,Manual,First Owner,20.23 kmpl,996 CC,110.3 bhp,5.0
+Honda Amaze,Honda,Amaze,2023,4.87,51214,Petrol,Individual,Manual,First Owner,18.6 kmpl,1199 CC,85.6 bhp,5.0
+Renault Kwid,Renault,Kwid,2018,1.53,30371,Petrol,Individual,Automatic,Second Owner,22.26 kmpl,986 CC,69.7 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2019,11.03,59492,Diesel,Individual,Automatic,Third Owner,11.98 kmpl,2662 CC,191.7 bhp,7.0
+Toyota Innova Crysta, Toyota ,Innova Crysta,2012,2.08,129235,Petrol,Individual,Automatic,Second Owner,14.42 kmpl,2345 CC,152.7 bhp,7.0
+Tata Punch,Tata,Punch,2012,0.92,87488,Petrol,Individual,Automatic,First Owner,19.48 kmpl,1191 CC,86.6 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2021,5.64,74024,Petrol,Trustmark Dealer,Manual,First Owner,18.82 kmpl,991 CC,116.3 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2015,2.46,100891,Petrol,Dealer,Automatic,Second Owner,14.8 kmpl,2250 CC,132.3 bhp,4.0
+Kia Sonet,Kia,Sonet,2012,0.9,146774,Petrol,Trustmark Dealer,Automatic,Second Owner,17.89 kmpl,1238 CC,82.0 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2013,1.07,109046,CNG,Individual,Automatic,Third Owner,26.86 km/kg,1480 CC,105.4 bhp,7.0
+Kia Seltos,Kia,Seltos,2016,2.14,135891,Diesel,Individual,Automatic,Second Owner,19.32 kmpl,1548 CC,111.7 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2022,6.28,47269,Petrol,Individual,Automatic,First Owner,17.2 kmpl,1209 CC,86.7 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2025,7.02,13687,Petrol,Individual,Automatic,Second Owner,18.19 kmpl,1015 CC,107.0 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2015,1.79,29586,Petrol,Individual,Manual,Second Owner,17.27 kmpl,1210 CC,80.7 bhp,5.0
+Renault Kwid,Renault,Kwid,2013,0.85,154367,Petrol,Individual,Manual,Third Owner,21.12 kmpl,1003 CC,64.5 bhp,5.0
+Honda Amaze,Honda,Amaze,2012,0.85,121238,Petrol,Individual,Automatic,First Owner,18.92 kmpl,1209 CC,90.0 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2011,1.15,194367,Petrol,Individual,Automatic,First Owner,18.64 kmpl,1478 CC,118.2 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2014,1.49,93749,Diesel,Individual,Manual,First Owner,18.94 kmpl,1506 CC,77.7 bhp,7.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2015,1.05,193613,Diesel,Individual,Automatic,First Owner,23.75 kmpl,1217 CC,83.2 bhp,5.0
+Tata Punch,Tata,Punch,2016,1.88,55111,Petrol,Dealer,Automatic,First Owner,19.93 kmpl,1199 CC,83.8 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2023,5.22,24796,Petrol,Individual,Automatic,First Owner,17.56 kmpl,974 CC,110.7 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2026,8.67,8609,Petrol,Dealer,Automatic,First Owner,23.04 kmpl,1164 CC,90.7 bhp,5.0
+Kia Sonet,Kia,Sonet,2020,3.88,55032,Diesel,Individual,Manual,First Owner,20.31 kmpl,1188 CC,85.4 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2019,2.19,54791,CNG,Trustmark Dealer,Manual,Third Owner,27.24 km/kg,1173 CC,89.0 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2025,6.95,10262,Petrol,Individual,Manual,First Owner,22.68 kmpl,,89.0 bhp,5.0
+Tata Altroz,Tata,Altroz,2018,2.07,68707,Petrol,Individual,Manual,First Owner,18.23 kmpl,1167 CC,88.9 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2020,4.55,58338,Petrol,Dealer,Automatic,First Owner,18.89 kmpl,1549 CC,120.8 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2011,0.85,188471,Diesel,Individual,Manual,First Owner,21.99 kmpl,1556 CC,121.9 bhp,5.0
+Honda Amaze,Honda,Amaze,2020,4.74,16900,Diesel,Dealer,Automatic,First Owner,20.77 kmpl,1206 CC,87.5 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2011,0.99,177073,Petrol,Individual,Automatic,Second Owner,20.33 kmpl,998 CC,114.5 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2018,5.27,114720,Petrol,Trustmark Dealer,Automatic,Third Owner,16.18 kmpl,1940 CC,186.3 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2013,2.79,31789,Petrol,Individual,Automatic,Third Owner,13.09 kmpl,2420 CC,144.9 bhp,7.0
+Kia Seltos,Kia,Seltos,2014,2.6,89983,Diesel,Trustmark Dealer,Automatic,First Owner,19.95 kmpl,1451 CC,113.5 bhp,5.0
+MG Hector,MG,Hector,2017,3.09,111989,Petrol,Dealer,Manual,Second Owner,14.15 kmpl,,137.7 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2026,41.32,2939,Diesel,Individual,Manual,First Owner,11.5 kmpl,2751 CC,203.8 bhp,7.0
+Tata Tiago,Tata,Tiago,2015,1.15,82517,Petrol,Individual,Automatic,First Owner,19.75 kmpl,1218 CC,,5.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2026,19.48,4780,Diesel,Individual,Automatic,First Owner,18.41 kmpl,2133 CC,168.7 bhp,7.0
+Mahindra Bolero,Mahindra,Bolero,2022,5.4,49757,Diesel,Individual,Manual,First Owner,17.69 kmpl,1475 CC,78.9 bhp,7.0
+Mahindra Bolero,Mahindra,Bolero,2016,1.28,154994,Diesel,Individual,Manual,Third Owner,,1438 CC,,7.0
+Hyundai Creta,Hyundai,Creta,2025,13.58,11974,Petrol,Trustmark Dealer,Automatic,Second Owner,16.37 kmpl,1446 CC,112.2 bhp,5.0
+Tata Tiago,Tata,Tiago,2023,4.04,28121,CNG,Individual,Automatic,First Owner,25.18 km/kg,1167 CC,86.4 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2020,7.76,55708,Petrol,Individual,Automatic,Third Owner,16.73 kmpl,1914 CC,191.5 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2012,1.39,130512,Petrol,Individual,Automatic,Second Owner,16.88 kmpl,1512 CC,111.0 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2024,7.93,29020,Petrol,Dealer,Automatic,Second Owner,17.68 kmpl,1508 CC,110.8 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2026,11.42,12357,CNG,Dealer,Automatic,First Owner,23.97 km/kg,1470 CC,101.2 bhp,5.0
+Honda City,Honda,City,2011,1.17,240000,Petrol,Dealer,Automatic,First Owner,17.1 kmpl,1444 CC,123.0 bhp,5.0
+MG Hector, MG ,Hector,2018,4.61,86330,Diesel,Dealer,Manual,First Owner,14.92 kmpl,1446 CC,147.0 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2024,6.56,1200,Petrol,Individual,Manual,First Owner,23.08 kmpl,1241 CC,93.8 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2024,10.0,23611,Diesel,Dealer,Automatic,First Owner,19.98 kmpl,1174 CC,84.7 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2015,0.96,117128,Petrol,Dealer,Automatic,Third Owner,22.5 kmpl,1152 CC,91.1 bhp,5.0
+Honda Amaze,Honda,Amaze,2019,2.04,85588,Diesel,Trustmark Dealer,Automatic,Fourth & Above Owner,20.25 kmpl,1223 CC,87.4 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2013,0.85,196387,CNG,Individual,Manual,First Owner,32.89 km/kg,1157 CC,92.7 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2020,2.94,89023,Petrol,Individual,Manual,First Owner,23.4 kmpl,1190 CC,,5.0
+MG Hector,MG,Hector,2013,1.75,144892,Diesel,Individual,Manual,First Owner,15.84 kmpl,,139.7 bhp,5.0
+Honda City,Honda,City,2013,1.63,87535,Petrol,Dealer,Manual,Second Owner,18.73 kmpl,1464 CC,116.7 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2022,22.57,25243,Diesel,Individual,Manual,First Owner,11.79 kmpl,2827 CC,213.1 bhp,7.0
+Tata Altroz,Tata,Altroz,2011,0.85,240000,CNG,Dealer,Manual,Second Owner,,1236 CC,88.1 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2015,2.56,91361,Petrol,Individual,Automatic,First Owner,15.72 kmpl,2125 CC,129.8 bhp,4.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2014,1.3,114280,CNG,Dealer,Automatic,Third Owner,27.72 km/kg,1459 CC,106.0 bhp,7.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2017,1.32,83683,Petrol,Individual,Manual,First Owner,24.34 kmpl,1214 CC,92.5 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2016,1.5,126899,Diesel,Dealer,Automatic,Third Owner,20.33 kmpl,1499 CC,119.4 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2020,17.56,22711,Diesel,Individual,Manual,First Owner,10.93 kmpl,2713 CC,194.4 bhp,7.0
+Renault Kwid,Renault,Kwid,2012,0.85,134052,Petrol,Individual,Automatic,First Owner,21.24 kmpl,1029 CC,68.4 bhp,5.0
+Tata Punch,Tata,Punch,2024,5.54,23479,Petrol,Individual,Automatic,First Owner,19.97 kmpl,1228 CC,90.7 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2019,2.46,68466,Petrol,Dealer,Automatic,Second Owner,21.96 kmpl,1172 CC,85.6 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2013,4.37,32104,Diesel,Individual,Automatic,First Owner,15.71 kmpl,2414 CC,152.2 bhp,7.0
+Mahindra XUV300,Mahindra,XUV300,2020,5.12,21220,Petrol,Dealer,Automatic,First Owner,18.32 kmpl,1512 CC,115.9 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2014,2.59,162649,Diesel,Dealer,Automatic,Second Owner,14.84 kmpl,2422 CC,149.5 bhp,7.0
+Maruti Suzuki Baleno, Maruti Suzuki ,Baleno,2025,8.36,5449,CNG,Dealer,Automatic,First Owner,27.21 km/kg,1157 CC,88.2 bhp,5.0
+Hyundai i20,Hyundai,i20,2026,9.23,12345,Petrol,Dealer,Manual,First Owner,20.88 kmpl,1160 CC,77.8 bhp,5.0
+Renault Kwid,Renault,Kwid,2024,3.96,14560,Petrol,Individual,Automatic,First Owner,22.37 kmpl,982 CC,66.7 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2024,9.54,8283,Petrol,Dealer,Manual,First Owner,20.78 kmpl,1432 CC,102.9 bhp,7.0
+Hyundai Venue,Hyundai,Venue,2024,9.25,27582,Petrol,Trustmark Dealer,Automatic,First Owner,17.1 kmpl,1182 CC,78.3 bhp,5.0
+Tata Tiago,Tata,Tiago,2025,4.97,16067,CNG,Individual,Manual,First Owner,25.38 km/kg,1234 CC,81.1 bhp,5.0
+Kia Seltos,Kia,Seltos,2013,1.53,212477,Diesel,Individual,Automatic,First Owner,20.46 kmpl,1515 CC,114.8 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2012,1.23,195046,Petrol,Dealer,Manual,First Owner,18.59 kmpl,995 CC,110.2 bhp,5.0
+Tata Tiago,Tata,Tiago,2018,1.57,73319,CNG,Trustmark Dealer,Manual,First Owner,26.34 km/kg,1206 CC,89.9 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2016,1.2,176743,Petrol,Dealer,Manual,Second Owner,23.22 kmpl,1244 CC,84.6 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2016,1.4,124802,Diesel,Dealer,Manual,Third Owner,22.02 kmpl,1544 CC,118.7 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2013,1.08,131414,Petrol,Individual,Manual,Third Owner,18.42 kmpl,1038 CC,116.8 bhp,5.0
+Kia Sonet,Kia,Sonet,2020,3.21,50468,Diesel,Dealer,Manual,Second Owner,21.33 kmpl,1186 CC,81.3 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2016,2.45,22254,Petrol,Individual,Manual,Second Owner,19.78 kmpl,1414 CC,96.8 bhp,7.0
+Skoda Kushaq,Skoda,Kushaq,2014,2.0,130478,Petrol,Individual,Automatic,First Owner,18.47 kmpl,995 CC,113.3 bhp,5.0
+Tata Altroz,Tata,Altroz,2016,1.27,122725,CNG,Dealer,Automatic,Second Owner,24.13 km/kg,1190 CC,90.2 bhp,5.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2022,8.97,20718,Petrol,Trustmark Dealer,Manual,First Owner,14.96 kmpl,2116 CC,173.2 bhp,7.0
+Mahindra XUV700, Mahindra ,XUV700,2025,16.92,21990,Petrol,Individual,Manual,First Owner,16.16 kmpl,2176 CC,176.7 bhp,7.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2026,7.97,8438,Petrol,Individual,Manual,First Owner,21.61 kmpl,1177 CC,91.8 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2019,7.63,107532,Petrol,Trustmark Dealer,Automatic,Fourth & Above Owner,9.47 kmpl,2787 CC,196.3 bhp,7.0
+Tata Nexon,Tata,Nexon,2012,1.06,240000,Diesel,Individual,Automatic,First Owner,20.71 kmpl,1178 CC,116.7 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2025,22.26,12105,Petrol,Individual,Automatic,First Owner,16.26 kmpl,1985 CC,180.7 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2024,9.25,32265,Petrol,Dealer,Automatic,First Owner,18.67 kmpl,1418 CC,107.5 bhp,5.0
+Mahindra Scorpio-N, Mahindra ,Scorpio-N,2015,1.97,132059,Petrol,Individual,Manual,Second Owner,15.73 kmpl,2165 CC,174.5 bhp,7.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2019,4.76,98615,Diesel,Trustmark Dealer,Manual,Second Owner,17.08 kmpl,2190 CC,173.6 bhp,7.0
+Renault Kwid,Renault,Kwid,2015,0.91,111064,Petrol,Trustmark Dealer,Automatic,First Owner,20.75 kmpl,997 CC,64.5 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2014,1.23,115773,Petrol,Individual,Manual,Second Owner,21.65 kmpl,1427 CC,100.9 bhp,7.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2014,0.85,240000,CNG,Individual,Manual,Second Owner,29.43 km/kg,1190 CC,88.3 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2016,1.37,38912,CNG,Individual,Automatic,Fourth & Above Owner,,1162 CC,87.2 bhp,5.0
+Kia Seltos,Kia,Seltos,2021,7.83,18761,Petrol,Individual,Automatic,First Owner,17.04 kmpl,1505 CC,110.9 bhp,5.0
+Tata Tiago,Tata,Tiago,2019,1.73,37730,Petrol,Individual,Automatic,Third Owner,20.41 kmpl,1189 CC,89.1 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2021,10.39,48675,Petrol,Dealer,Automatic,First Owner,13.15 kmpl,2419 CC,149.5 bhp,7.0
+Tata Tiago,Tata,Tiago,2017,1.54,31372,CNG,Individual,Manual,First Owner,26.56 km/kg,1218 CC,82.8 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2018,3.7,103905,Petrol,Individual,Automatic,First Owner,18.39 kmpl,996 CC,117.1 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2020,14.52,84077,Diesel,Dealer,Manual,First Owner,10.97 kmpl,2659 CC,198.8 bhp,7.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2014,0.88,40270,Petrol,Dealer,Automatic,Third Owner,25.53 kmpl,1213 CC,84.3 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2026,23.99,8045,Diesel,Individual,Automatic,First Owner,18.83 kmpl,2129 CC,190.4 bhp,7.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2019,5.29,131453,Petrol,Individual,Automatic,Second Owner,14.09 kmpl,2489 CC,151.0 bhp,7.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2018,1.76,87073,CNG,Dealer,Automatic,First Owner,31.87 km/kg,1163 CC,85.6 bhp,5.0
+Kia Seltos,Kia,Seltos,2025,15.39,6793,Diesel,Individual,Automatic,First Owner,19.95 kmpl,1492 CC,110.4 bhp,5.0
+Hyundai Verna, Hyundai ,Verna,2018,3.72,56748,Petrol,Individual,Manual,First Owner,19.24 kmpl,1523 CC,109.4 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2019,2.57,128107,Diesel,Individual,Automatic,Third Owner,18.99 kmpl,1240 CC,81.0 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2018,2.28,92510,Diesel,Individual,Manual,Second Owner,17.89 kmpl,1453 CC,76.8 bhp,7.0
+Kia Sonet,Kia,Sonet,2026,10.34,2089,Diesel,Individual,Manual,First Owner,19.91 kmpl,1208 CC,79.5 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2011,0.85,143505,Diesel,Individual,Manual,Second Owner,17.51 kmpl,1511 CC,77.9 bhp,7.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2013,2.47,188747,Diesel,Dealer,Manual,First Owner,15.54 kmpl,2446 CC,145.9 bhp,7.0
+Mahindra XUV700,Mahindra,XUV700,2015,3.38,47683,Petrol,Dealer,Automatic,Third Owner,16.47 kmpl,2192 CC,173.4 bhp,7.0
+Tata Tiago,Tata,Tiago,2017,1.65,63746,Petrol,Dealer,Automatic,First Owner,20.99 kmpl,1233 CC,89.0 bhp,5.0
+Tata Punch,Tata,Punch,2014,0.85,138256,CNG,Dealer,Manual,Second Owner,26.87 km/kg,1228 CC,89.4 bhp,5.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2021,7.58,31908,Petrol,Individual,Manual,First Owner,14.91 kmpl,2188 CC,177.9 bhp,7.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2021,7.81,59447,Petrol,Individual,Automatic,First Owner,16.31 kmpl,2150 CC,173.3 bhp,7.0
+Mahindra Thar,Mahindra,Thar,2025,15.17,10713,Diesel,Dealer,Automatic,First Owner,16.98 kmpl,2201 CC,128.0 bhp,4.0
+Skoda Kushaq,Skoda,Kushaq,2016,2.29,116016,Petrol,Individual,Automatic,Second Owner,19.65 kmpl,1027 CC,109.6 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2018,1.77,51417,Petrol,Individual,Manual,Third Owner,17.67 kmpl,1030 CC,112.9 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2026,6.09,9179,Petrol,Individual,Automatic,First Owner,23.06 kmpl,1189 CC,92.6 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2026,11.62,1716,CNG,Trustmark Dealer,Manual,First Owner,26.43 km/kg,1429 CC,103.9 bhp,
+Mahindra XUV700,Mahindra,XUV700,2011,1.24,123356,Diesel,Individual,Manual,Third Owner,19.04 kmpl,2124 CC,181.3 bhp,7.0
+Mahindra XUV300,Mahindra,XUV300,2017,2.01,124086,Diesel,Individual,Automatic,Second Owner,20.77 kmpl,1476 CC,116.1 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2017,5.41,54135,Diesel,Dealer,Automatic,Third Owner,15.97 kmpl,2417 CC,142.6 bhp,7.0
+Honda City,Honda,City,2011,1.44,82673,Diesel,Trustmark Dealer,Manual,Second Owner,19.68 kmpl,1450 CC,123.9 bhp,5.0
+Tata Nexon,Tata,Nexon,2026,10.73,8420,Petrol,Individual,Manual,First Owner,16.87 kmpl,1192 CC,119.3 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2016,1.53,69305,Petrol,Individual,Manual,First Owner,21.37 kmpl,1163 CC,90.7 bhp,5.0
+Renault Kwid,Renault,Kwid,2026,5.64,5873,Petrol,Individual,Automatic,First Owner,21.99 kmpl,1014 CC,67.5 bhp,5.0
+Tata Nexon,Tata,Nexon,2026,10.79,12200,Diesel,Individual,Automatic,Second Owner,19.46 kmpl,1216 CC,118.5 bhp,5.0
+Renault Kwid,Renault,Kwid,2013,0.85,176310,Petrol,Individual,Manual,Second Owner,21.74 kmpl,1038 CC,71.0 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2014,4.23,26868,Petrol,Individual,Automatic,Second Owner,16.74 kmpl,1991 CC,,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2020,4.03,75829,Petrol,Individual,Manual,First Owner,20.03 kmpl,1501 CC,96.7 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2013,1.22,155768,Petrol,Trustmark Dealer,Automatic,Second Owner,21.57 kmpl,1454 CC,97.5 bhp,7.0
+Toyota Glanza,Toyota,Glanza,2022,4.43,70258,Petrol,Individual,Automatic,First Owner,22.27 kmpl,1160 CC,87.0 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2020,1.53,46124,Petrol,Individual,Manual,Second Owner,21.92 kmpl,777 CC,48.3 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2023,7.48,21527,Diesel,Individual,Manual,First Owner,19.96 kmpl,1479 CC,121.2 bhp,5.0
+Tata Nexon,Tata,Nexon,2015,2.49,53428,Diesel,Dealer,Automatic,First Owner,20.92 kmpl,1209 CC,113.3 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2022,21.81,40430,Petrol,Dealer,Manual,First Owner,10.51 kmpl,2756 CC,191.9 bhp,7.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2013,0.85,146032,CNG,Individual,Manual,First Owner,27.88 km/kg,1220 CC,90.7 bhp,5.0
+Hyundai Venue, Hyundai ,Venue,2014,1.29,105583,Petrol,Individual,Automatic,Second Owner,17.96 kmpl,1202 CC,81.7 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2012,0.85,134041,Petrol,Dealer,Manual,Second Owner,25.79 kmpl,1227 CC,87.0 bhp,5.0
+Tata Tiago,Tata,Tiago,2012,0.85,204747,Petrol,Dealer,Manual,First Owner,20.12 kmpl,1185 CC,88.3 bhp,5.0
+Honda Amaze,Honda,Amaze,2014,0.94,226729,Diesel,Trustmark Dealer,Manual,Second Owner,22.38 kmpl,1188 CC,91.2 bhp,5.0
+Tata Harrier, Tata ,Harrier,2024,15.23,12568,Diesel,Individual,Manual,First Owner,19.95 kmpl,1907 CC,169.0 bhp,5.0
+Tata Harrier,Tata,Harrier,2018,6.25,66202,Diesel,Trustmark Dealer,Automatic,First Owner,19.43 kmpl,2007 CC,,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2024,5.43,19662,CNG,Dealer,Manual,First Owner,27.75 km/kg,1176 CC,85.2 bhp,5.0
+Hyundai i20,Hyundai,i20,2024,7.01,20914,Diesel,Dealer,Manual,Second Owner,23.45 kmpl,1214 CC,78.2 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2016,2.13,122395,Petrol,Dealer,Automatic,First Owner,19.53 kmpl,1500 CC,98.3 bhp,7.0
+Hyundai Creta,Hyundai,Creta,2020,5.5,22262,Petrol,Individual,Manual,Second Owner,18.43 kmpl,1503 CC,107.8 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2015,1.78,125946,Petrol,Individual,Manual,Second Owner,19.12 kmpl,985 CC,112.5 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2016,1.48,102204,Petrol,Individual,Automatic,Second Owner,22.91 kmpl,1220 CC,86.4 bhp,5.0
+Tata Altroz,Tata,Altroz,2013,0.85,86587,Petrol,Dealer,Automatic,Third Owner,20.08 kmpl,1232 CC,87.6 bhp,5.0
+Mahindra XUV300, Mahindra ,XUV300,2019,3.46,59973,Diesel,Individual,Automatic,Second Owner,20.53 kmpl,1531 CC,111.0 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2025,15.77,12843,Diesel,Individual,Manual,First Owner,19.03 kmpl,1538 CC,118.6 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2021,1.87,46517,Petrol,Individual,Manual,First Owner,22.49 kmpl,813 CC,45.5 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2016,1.0,125565,CNG,Individual,Automatic,Third Owner,27.2 km/kg,1189 CC,87.2 bhp,5.0
+Tata Punch,Tata,Punch,2016,1.09,119938,CNG,Individual,Manual,First Owner,24.23 km/kg,1214 CC,88.6 bhp,5.0
+Kia Seltos,Kia,Seltos,2019,3.11,93577,Petrol,Individual,Automatic,Third Owner,17.38 kmpl,1545 CC,110.0 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2023,17.6,34858,Petrol,Dealer,Automatic,First Owner,15.46 kmpl,1948 CC,,5.0
+Tata Tiago,Tata,Tiago,2023,4.23,25910,Petrol,Dealer,Manual,First Owner,19.85 kmpl,1221 CC,85.9 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2023,17.09,29529,Petrol,Individual,Automatic,First Owner,13.13 kmpl,2424 CC,154.5 bhp,7.0
+Tata Altroz,Tata,Altroz,2025,7.13,16907,Petrol,Dealer,Manual,First Owner,19.48 kmpl,1237 CC,86.5 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2021,4.51,27474,Petrol,Dealer,Automatic,Second Owner,16.92 kmpl,1161 CC,84.1 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2018,1.66,136435,Diesel,Individual,Automatic,First Owner,22.81 kmpl,1199 CC,82.7 bhp,5.0
+Mahindra Scorpio-N, Mahindra ,Scorpio-N,2021,6.82,60900,Petrol,Dealer,Manual,Second Owner,15.24 kmpl,2164 CC,169.9 bhp,7.0
+Hyundai Verna,Hyundai,Verna,2020,5.31,10411,Petrol,Individual,Manual,Second Owner,17.64 kmpl,1542 CC,111.1 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2025,15.31,12456,Petrol,Dealer,Manual,First Owner,17.32 kmpl,1514 CC,118.0 bhp,5.0
+Renault Kwid,Renault,Kwid,2021,2.58,11597,Petrol,Individual,Manual,First Owner,22.57 kmpl,967 CC,66.6 bhp,
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2023,4.88,5351,CNG,Dealer,Manual,Second Owner,27.33 km/kg,1222 CC,91.7 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2013,2.05,138133,Petrol,Dealer,Automatic,Second Owner,16.2 kmpl,2131 CC,189.7 bhp,7.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2011,0.85,125371,Petrol,Dealer,Manual,Fourth & Above Owner,21.3 kmpl,774 CC,48.2 bhp,5.0
+Kia Sonet,Kia,Sonet,2021,6.46,6914,Petrol,Trustmark Dealer,Automatic,First Owner,18.44 kmpl,1233 CC,81.1 bhp,5.0
+Tata Nexon,Tata,Nexon,2013,1.05,155549,Petrol,Individual,Automatic,Second Owner,18.01 kmpl,1190 CC,122.3 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2011,0.85,162113,Petrol,Individual,Automatic,First Owner,22.26 kmpl,1223 CC,84.7 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2026,9.63,5609,Petrol,Individual,Automatic,First Owner,23.43 kmpl,1222 CC,92.6 bhp,5.0
+Renault Kwid,Renault,Kwid,2016,0.85,113451,Petrol,Individual,Automatic,Second Owner,22.41 kmpl,963 CC,66.9 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2020,10.74,56470,Diesel,Individual,Automatic,First Owner,16.23 kmpl,2429 CC,149.4 bhp,7.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2020,2.1,75604,CNG,Individual,Manual,First Owner,32.89 km/kg,1201 CC,84.2 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2026,8.53,3085,CNG,Individual,Automatic,First Owner,27.49 km/kg,1178 CC,84.6 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2016,2.16,75796,Diesel,Trustmark Dealer,Manual,First Owner,19.04 kmpl,1449 CC,76.4 bhp,7.0
+Hyundai Venue,Hyundai,Venue,2017,2.64,70426,Diesel,Individual,Manual,First Owner,20.35 kmpl,1157 CC,80.4 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2013,1.21,67486,Petrol,Dealer,Manual,First Owner,23.38 kmpl,1150 CC,84.3 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2026,43.93,3095,Diesel,Dealer,Manual,First Owner,,2772 CC,204.9 bhp,7.0
+Renault Kwid,Renault,Kwid,2026,4.87,6666,Petrol,Individual,Manual,First Owner,21.92 kmpl,1028 CC,64.7 bhp,5.0
+Tata Punch,Tata,Punch,2014,1.1,98445,Petrol,Dealer,Automatic,First Owner,19.38 kmpl,1231 CC,87.0 bhp,5.0
+Tata Altroz,Tata,Altroz,2012,0.85,217295,Diesel,Individual,Manual,Fourth & Above Owner,21.42 kmpl,1241 CC,89.1 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2022,5.08,12192,CNG,Individual,Manual,First Owner,29.23 km/kg,1190 CC,92.6 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2018,-1.5,45000,Petrol,Individual,Manual,First Owner,22.0 kmpl,1197 CC,88.5 bhp,5.0
+Tata Punch,Tata,Punch,2015,0.85,122161,CNG,Individual,Manual,Second Owner,26.73 km/kg,1153 CC,84.2 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2019,1.87,34064,CNG,Individual,Manual,Second Owner,30.45 km/kg,1172 CC,84.4 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2020,3.21,43700,Petrol,Individual,Manual,First Owner,23.58 kmpl,1165 CC,89.1 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2011,0.85,124750,Diesel,Dealer,Manual,First Owner,17.73 kmpl,1503 CC,72.2 bhp,7.0
+Tata Altroz,Tata,Altroz,2014,0.85,93834,Petrol,Dealer,Automatic,Fourth & Above Owner,20.0 kmpl,1237 CC,86.7 bhp,5.0
+Tata Altroz,Tata,Altroz,2016,1.43,96169,Petrol,Dealer,Automatic,Second Owner,18.53 kmpl,1235 CC,83.4 bhp,5.0
+MG Hector,MG,Hector,2018,3.46,107537,Petrol,Dealer,Manual,Second Owner,13.19 kmpl,1443 CC,144.5 bhp,5.0
+Kia Seltos,Kia,Seltos,2016,2.16,142093,Petrol,Individual,Automatic,First Owner,17.87 kmpl,1499 CC,119.7 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2022,6.93,10171,Petrol,Trustmark Dealer,Manual,First Owner,19.52 kmpl,,107.1 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2024,14.81,16769,Diesel,Individual,Automatic,First Owner,19.7 kmpl,1492 CC,116.9 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2018,4.46,31873,Petrol,Trustmark Dealer,Manual,Second Owner,18.3 kmpl,1450 CC,109.5 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2026,6.21,8145,CNG,Dealer,Manual,First Owner,30.06 km/kg,1185 CC,89.3 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2021,5.48,70363,Petrol,Individual,Automatic,Second Owner,18.09 kmpl,1005 CC,113.2 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2025,9.35,8954,Diesel,Dealer,Manual,First Owner,19.14 kmpl,1461 CC,73.8 bhp,7.0
+Hyundai Verna,Hyundai,Verna,2011,1.59,68477,Diesel,Dealer,Automatic,Second Owner,21.48 kmpl,1478 CC,115.4 bhp,5.0
+Tata Harrier,Tata,Harrier,2014,2.47,146720,Diesel,Dealer,Automatic,First Owner,18.31 kmpl,1994 CC,164.4 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2015,1.44,123396,Petrol,Individual,Automatic,Fourth & Above Owner,18.71 kmpl,1548 CC,109.8 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2026,28.0,1999,Petrol,Dealer,Automatic,First Owner,16.44 kmpl,2023 CC,,5.0
+Tata Nexon,Tata,Nexon,2017,2.05,76905,Diesel,Individual,Automatic,Third Owner,20.28 kmpl,1210 CC,115.4 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2021,3.77,60933,Petrol,Dealer,Manual,Third Owner,20.69 kmpl,1467 CC,101.9 bhp,7.0
+Mahindra XUV700,Mahindra,XUV700,2015,3.54,90087,Diesel,Individual,Manual,First Owner,17.57 kmpl,2257 CC,186.8 bhp,7.0
+Mahindra Bolero,Mahindra,Bolero,2019,3.47,77607,Diesel,Dealer,Manual,First Owner,17.7 kmpl,1528 CC,79.3 bhp,7.0
+Honda Amaze,Honda,Amaze,2016,1.66,64789,Petrol,Individual,Manual,Second Owner,17.88 kmpl,1210 CC,84.8 bhp,5.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2018,4.16,111889,Petrol,Individual,Automatic,First Owner,14.68 kmpl,2264 CC,164.9 bhp,7.0
+Mahindra Bolero,Mahindra,Bolero,2022,5.65,35054,Diesel,Individual,Manual,First Owner,19.18 kmpl,1464 CC,78.0 bhp,7.0
+Honda City,Honda,City,2026,13.66,3634,Diesel,Individual,Manual,Second Owner,20.93 kmpl,1544 CC,115.2 bhp,5.0
+Tata Punch,Tata,Punch,2022,3.47,45890,CNG,Individual,Manual,First Owner,25.96 km/kg,1169 CC,91.2 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2015,1.14,135062,Petrol,Individual,Automatic,First Owner,22.55 kmpl,1200 CC,91.0 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2013,0.85,111304,CNG,Dealer,Manual,Second Owner,30.35 km/kg,1153 CC,90.9 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2025,8.79,12756,Petrol,Individual,Automatic,Second Owner,18.73 kmpl,1492 CC,107.3 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2017,3.35,57935,Petrol,Individual,Automatic,Second Owner,18.57 kmpl,1464 CC,109.5 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2016,1.94,94527,Petrol,Trustmark Dealer,Manual,Second Owner,19.68 kmpl,1495 CC,104.5 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2011,0.85,204389,Petrol,Individual,Automatic,Third Owner,19.68 kmpl,1451 CC,100.9 bhp,7.0
+Skoda Kushaq,Skoda,Kushaq,2015,2.35,83825,Petrol,Individual,Manual,First Owner,18.97 kmpl,1018 CC,109.4 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2022,7.27,34597,Diesel,Dealer,Automatic,First Owner,18.87 kmpl,1154 CC,81.7 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2011,0.85,125069,Petrol,Dealer,Automatic,First Owner,21.33 kmpl,1190 CC,92.9 bhp,5.0
+Honda Amaze,Honda,Amaze,2014,1.08,206167,Diesel,Trustmark Dealer,Automatic,Second Owner,22.09 kmpl,1222 CC,93.7 bhp,5.0
+Hyundai i20,Hyundai,i20,2025,9.54,2197,Diesel,Individual,Automatic,First Owner,22.26 kmpl,1230 CC,84.9 bhp,
+Tata Harrier,Tata,Harrier,2021,7.99,80341,Diesel,Dealer,Automatic,First Owner,18.86 kmpl,1947 CC,167.9 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2019,1.58,37033,Petrol,Trustmark Dealer,Manual,First Owner,22.54 kmpl,782 CC,49.2 bhp,5.0
+Tata Nexon,Tata,Nexon,2021,5.63,46511,Diesel,Individual,Manual,First Owner,19.15 kmpl,1182 CC,121.4 bhp,5.0
+Tata Punch,Tata,Punch,2012,0.85,61786,CNG,Individual,Manual,First Owner,24.54 km/kg,1161 CC,90.1 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2012,0.85,52086,Petrol,Individual,Automatic,Fourth & Above Owner,24.5 kmpl,1210 CC,85.4 bhp,5.0
+Tata Punch,Tata,Punch,2018,1.75,93010,Petrol,Dealer,Manual,First Owner,21.06 kmpl,1225 CC,89.0 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2018,1.57,136018,CNG,Individual,Manual,First Owner,30.21 km/kg,1150 CC,88.3 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2023,4.64,30173,Petrol,Dealer,Automatic,First Owner,23.21 kmpl,1168 CC,90.4 bhp,5.0
+Tata Harrier,Tata,Harrier,2016,4.35,46430,Diesel,Dealer,Automatic,Second Owner,19.29 kmpl,1968 CC,172.9 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2024,6.76,16319,Petrol,Individual,Automatic,First Owner,19.08 kmpl,1031 CC,105.4 bhp,5.0
+Tata Tiago,Tata,Tiago,2026,5.43,10422,CNG,Individual,Manual,First Owner,27.04 km/kg,1236 CC,81.0 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2015,1.55,149923,Diesel,Individual,Manual,Third Owner,20.51 kmpl,1549 CC,113.1 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2014,1.1,185806,Diesel,Individual,Manual,First Owner,18.81 kmpl,1483 CC,78.4 bhp,7.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2024,5.76,28094,CNG,Dealer,Automatic,First Owner,30.15 km/kg,1175 CC,90.0 bhp,5.0
+Tata Harrier,Tata,Harrier,2022,7.64,52299,Diesel,Dealer,Manual,Third Owner,19.46 kmpl,1979 CC,164.0 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2012,0.85,149347,Petrol,Trustmark Dealer,Automatic,First Owner,23.52 kmpl,1184 CC,92.7 bhp,5.0
+Mahindra Scorpio-N, Mahindra ,Scorpio-N,2022,9.34,46634,Petrol,Individual,Automatic,First Owner,16.08 kmpl,2136 CC,175.8 bhp,7.0
+Tata Tiago,Tata,Tiago,2020,1.97,58236,CNG,Individual,Manual,First Owner,25.03 km/kg,1219 CC,88.3 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2026,14.37,5673,Petrol,Individual,Manual,First Owner,18.15 kmpl,980 CC,120.6 bhp,5.0
+Kia Seltos,Kia,Seltos,2012,0.95,204954,Petrol,Trustmark Dealer,Automatic,Third Owner,17.0 kmpl,1450 CC,118.9 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2019,2.09,102316,Petrol,Trustmark Dealer,Automatic,Second Owner,21.47 kmpl,1206 CC,84.9 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2014,1.1,132345,CNG,Individual,Automatic,Third Owner,26.4 km/kg,1494 CC,104.4 bhp,7.0
+Hyundai Verna,Hyundai,Verna,2019,4.64,24733,Diesel,Individual,Automatic,Third Owner,22.05 kmpl,1500 CC,108.5 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2012,0.85,131082,CNG,Individual,Manual,First Owner,29.96 km/kg,1193 CC,88.1 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2018,2.05,47120,CNG,Individual,Automatic,Third Owner,28.01 km/kg,1177 CC,87.0 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2019,2.2,110082,Diesel,Dealer,Manual,Third Owner,19.22 kmpl,1434 CC,75.2 bhp,7.0
+Tata Punch,Tata,Punch,2015,1.36,97670,Petrol,Dealer,Automatic,First Owner,21.04 kmpl,1220 CC,89.8 bhp,
+MG Hector,MG,Hector,2019,5.65,14089,Petrol,Dealer,Automatic,Third Owner,13.71 kmpl,1410 CC,136.3 bhp,5.0
+Tata Punch, Tata ,Punch,2025,6.56,6015,CNG,Individual,Manual,First Owner,25.21 km/kg,1157 CC,86.2 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2024,7.69,22547,Diesel,Individual,Manual,First Owner,18.48 kmpl,1532 CC,79.1 bhp,7.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2020,3.3,39299,Petrol,Individual,Automatic,First Owner,23.22 kmpl,1208 CC,88.2 bhp,5.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2025,15.36,11949,Diesel,Individual,Manual,First Owner,16.55 kmpl,2253 CC,166.9 bhp,7.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2011,0.85,183126,Petrol,Individual,Automatic,Second Owner,19.0 kmpl,1508 CC,100.6 bhp,5.0
+Tata Tiago,Tata,Tiago,2014,0.85,105741,Petrol,Dealer,Automatic,Second Owner,19.19 kmpl,1158 CC,87.9 bhp,5.0
+Tata Harrier,Tata,Harrier,2023,12.55,10620,Diesel,Individual,Manual,First Owner,18.94 kmpl,1898 CC,172.8 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2019,5.19,54973,Diesel,Dealer,Manual,First Owner,22.06 kmpl,1506 CC,115.3 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2019,4.5,114104,Petrol,Dealer,Manual,Second Owner,15.78 kmpl,2194 CC,190.5 bhp,7.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2021,9.4,39489,Diesel,Individual,Automatic,First Owner,17.49 kmpl,2183 CC,173.4 bhp,7.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2014,0.88,164291,CNG,Individual,Manual,Third Owner,27.65 km/kg,1496 CC,103.5 bhp,7.0
+Mahindra Thar,Mahindra,Thar,2024,11.07,32020,Petrol,Trustmark Dealer,Manual,First Owner,15.01 kmpl,2193 CC,133.4 bhp,4.0
+Tata Harrier,Tata,Harrier,2022,11.81,48605,Diesel,Trustmark Dealer,Automatic,First Owner,20.15 kmpl,1956 CC,163.3 bhp,5.0
+Tata Harrier,Tata,Harrier,2025,14.93,5011,Diesel,Individual,Manual,Second Owner,19.05 kmpl,1916 CC,160.4 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2014,1.57,198579,Petrol,Dealer,Manual,First Owner,16.04 kmpl,2149 CC,133.2 bhp,4.0
+Mahindra Thar,Mahindra,Thar,2021,7.62,11899,Petrol,Trustmark Dealer,Manual,First Owner,14.63 kmpl,2223 CC,126.0 bhp,4.0
+Skoda Octavia,Skoda,Octavia,2014,2.93,132881,Petrol,Individual,Automatic,Second Owner,15.56 kmpl,1948 CC,195.2 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2026,23.9,4010,Petrol,Individual,Automatic,Second Owner,16.19 kmpl,1952 CC,195.4 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2012,1.21,105203,CNG,Dealer,Automatic,First Owner,24.49 km/kg,1490 CC,101.7 bhp,5.0
+Tata Harrier,Tata,Harrier,2019,6.34,78430,Diesel,Individual,Automatic,First Owner,19.62 kmpl,1886 CC,175.9 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2020,2.5,91890,Petrol,Individual,Automatic,Second Owner,22.38 kmpl,1199 CC,93.5 bhp,5.0
+MG Hector,MG,Hector,2023,10.1,34465,Petrol,Individual,Manual,First Owner,13.22 kmpl,1468 CC,142.9 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2024,29.84,23539,Diesel,Individual,Manual,First Owner,11.0 kmpl,2806 CC,204.0 bhp,7.0
+Tata Punch, Tata ,Punch,2021,4.12,22634,Petrol,Individual,Automatic,First Owner,19.77 kmpl,1234 CC,83.6 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2023,7.55,5642,Petrol,Individual,Automatic,First Owner,19.13 kmpl,1511 CC,120.5 bhp,5.0
+Skoda Kushaq, Skoda ,Kushaq,2011,0.92,187027,Petrol,Dealer,Automatic,Third Owner,20.28 kmpl,974 CC,120.2 bhp,5.0
+Toyota Innova Crysta, Toyota ,Innova Crysta,2011,1.84,138959,Diesel,Individual,Manual,First Owner,14.71 kmpl,2426 CC,150.9 bhp,7.0
+Skoda Kushaq,Skoda,Kushaq,2020,5.21,60714,Petrol,Individual,Manual,First Owner,18.62 kmpl,994 CC,112.5 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2011,0.85,89154,CNG,Individual,Automatic,Fourth & Above Owner,26.56 km/kg,1423 CC,98.6 bhp,7.0
+Tata Tiago,Tata,Tiago,2018,1.5,92422,Petrol,Dealer,Automatic,Second Owner,18.89 kmpl,1210 CC,88.6 bhp,5.0
+Honda City,Honda,City,2017,2.44,120145,Petrol,Individual,Manual,Second Owner,18.15 kmpl,1524 CC,116.9 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2025,11.11,8360,Diesel,Individual,Automatic,First Owner,20.85 kmpl,1518 CC,118.3 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2017,2.06,55451,Petrol,Dealer,Automatic,Fourth & Above Owner,,1235 CC,80.5 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2022,7.2,42382,Petrol,Dealer,Manual,Second Owner,18.69 kmpl,963 CC,110.0 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2021,6.46,71282,Petrol,Individual,Automatic,First Owner,15.28 kmpl,2232 CC,126.3 bhp,4.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2017,1.82,111119,Petrol,Trustmark Dealer,Manual,Third Owner,20.51 kmpl,1428 CC,105.7 bhp,7.0
+Skoda Octavia,Skoda,Octavia,2019,5.37,118512,Petrol,Individual,Automatic,Third Owner,15.08 kmpl,2035 CC,196.5 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2012,0.85,160494,CNG,Dealer,Automatic,First Owner,28.16 km/kg,1206 CC,93.2 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2023,5.37,20962,CNG,Trustmark Dealer,Manual,First Owner,30.28 km/kg,1157 CC,86.6 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2018,6.76,78286,Petrol,Individual,Automatic,Second Owner,14.87 kmpl,1951 CC,181.2 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2026,8.37,7695,Diesel,Dealer,Manual,First Owner,23.34 kmpl,1207 CC,82.9 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2014,1.12,115694,Diesel,Dealer,Automatic,First Owner,22.74 kmpl,1185 CC,79.4 bhp,5.0
+Hyundai i20,Hyundai,i20,2022,4.75,56186,Petrol,Individual,Manual,First Owner,20.35 kmpl,1172 CC,81.0 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2015,1.93,109923,Petrol,Dealer,Automatic,First Owner,20.63 kmpl,1520 CC,102.2 bhp,7.0
+Honda City,Honda,City,2014,1.68,207231,Petrol,Individual,Manual,First Owner,17.07 kmpl,1454 CC,113.8 bhp,5.0
+Renault Kwid,Renault,Kwid,2024,3.87,17326,Petrol,Individual,Manual,First Owner,21.63 kmpl,1001 CC,70.8 bhp,5.0
+Hyundai i20, Hyundai ,i20,2011,0.85,166639,Petrol,Individual,Manual,First Owner,20.93 kmpl,1223 CC,85.5 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2026,20.51,11393,Petrol,Dealer,Manual,First Owner,15.87 kmpl,2225 CC,186.7 bhp,7.0
+Honda City, Honda ,City,2017,3.57,71486,Petrol,Individual,Automatic,First Owner,17.93 kmpl,1506 CC,122.6 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2016,4.15,85545,Petrol,Trustmark Dealer,Automatic,Third Owner,13.62 kmpl,2433 CC,144.7 bhp,7.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2011,0.85,230019,Petrol,Individual,Manual,Second Owner,22.27 kmpl,1216 CC,84.4 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2012,0.85,130159,Petrol,Individual,Automatic,Fourth & Above Owner,,1421 CC,102.9 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2024,6.45,13828,Petrol,Dealer,Manual,First Owner,21.64 kmpl,1221 CC,93.3 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2021,4.09,49947,CNG,Dealer,Automatic,First Owner,27.58 km/kg,1169 CC,87.1 bhp,5.0
+Kia Seltos,Kia,Seltos,2014,1.9,141735,Diesel,Individual,Automatic,First Owner,19.92 kmpl,1554 CC,108.1 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2013,1.34,127651,Petrol,Individual,Manual,Second Owner,19.83 kmpl,969 CC,115.9 bhp,5.0
+Tata Nexon,Tata,Nexon,2023,5.87,28526,Petrol,Individual,Manual,First Owner,17.78 kmpl,1168 CC,119.1 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2019,2.18,107707,Diesel,Individual,Manual,Third Owner,19.24 kmpl,1195 CC,85.0 bhp,5.0
+Tata Altroz,Tata,Altroz,2011,0.85,201032,Petrol,Dealer,Manual,First Owner,19.16 kmpl,1165 CC,90.7 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2012,2.81,135962,Diesel,Dealer,Automatic,Fourth & Above Owner,11.08 kmpl,2811 CC,203.1 bhp,7.0
+Volkswagen Virtus,Volkswagen,Virtus,2019,4.21,71926,Petrol,Dealer,Automatic,Second Owner,19.21 kmpl,1029 CC,118.2 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2015,1.02,177336,Petrol,Individual,Automatic,Second Owner,18.73 kmpl,967 CC,113.3 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2021,6.72,41373,Diesel,Dealer,Manual,First Owner,17.22 kmpl,2130 CC,135.7 bhp,
+Honda City,Honda,City,2015,3.73,28300,Diesel,Individual,Automatic,First Owner,19.21 kmpl,1467 CC,124.5 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2025,11.2,13650,Petrol,Individual,Automatic,First Owner,19.61 kmpl,1514 CC,96.9 bhp,7.0
+Honda Amaze,Honda,Amaze,2023,6.76,30142,Diesel,Trustmark Dealer,Manual,First Owner,20.09 kmpl,1246 CC,86.8 bhp,5.0
+Kia Sonet,Kia,Sonet,2026,10.17,4930,Diesel,Individual,Manual,First Owner,21.56 kmpl,1205 CC,82.4 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2024,8.34,18528,CNG,Individual,Automatic,First Owner,25.09 km/kg,1418 CC,103.8 bhp,5.0
+Kia Sonet,Kia,Sonet,2019,3.24,64043,Petrol,Individual,Automatic,First Owner,18.19 kmpl,1208 CC,85.0 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2018,2.6,99199,Petrol,Individual,Automatic,First Owner,20.51 kmpl,1513 CC,99.7 bhp,7.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2026,8.6,9282,CNG,Trustmark Dealer,Automatic,First Owner,27.88 km/kg,1190 CC,88.0 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2020,3.8,104783,Diesel,Dealer,Manual,First Owner,20.55 kmpl,1160 CC,78.9 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2026,8.25,4661,Petrol,Individual,Manual,First Owner,21.42 kmpl,1215 CC,84.7 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2014,2.79,120044,Diesel,Individual,Manual,First Owner,19.15 kmpl,2162 CC,192.2 bhp,7.0
+Renault Kwid,Renault,Kwid,2016,0.85,103917,Petrol,Dealer,Manual,Second Owner,21.64 kmpl,1014 CC,65.4 bhp,5.0
+Honda City,Honda,City,2012,1.21,240000,Diesel,Dealer,Manual,Second Owner,,1502 CC,117.4 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2021,4.86,20712,CNG,Dealer,Manual,Second Owner,27.32 km/kg,1515 CC,100.9 bhp,7.0
+Hyundai Creta,Hyundai,Creta,2023,10.31,34834,Petrol,Trustmark Dealer,Manual,First Owner,16.96 kmpl,,110.5 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2022,5.48,47981,Petrol,Individual,Automatic,First Owner,18.48 kmpl,1555 CC,116.8 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2016,0.85,146046,CNG,Trustmark Dealer,Manual,First Owner,28.97 km/kg,808 CC,46.3 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2026,18.6,4717,Diesel,Individual,Manual,First Owner,19.32 kmpl,1438 CC,115.5 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2024,7.65,19656,Diesel,Individual,Manual,First Owner,18.55 kmpl,1538 CC,77.2 bhp,7.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2025,11.18,9591,Petrol,Individual,Manual,First Owner,20.79 kmpl,1455 CC,97.7 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2017,3.61,68906,Petrol,Dealer,Manual,Fourth & Above Owner,13.25 kmpl,2425 CC,150.5 bhp,7.0
+Toyota Glanza, Toyota ,Glanza,2022,3.16,43808,CNG,Dealer,Manual,Third Owner,28.18 km/kg,1217 CC,90.8 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2014,1.06,172490,Petrol,Individual,Manual,Second Owner,20.25 kmpl,1464 CC,103.3 bhp,7.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2020,3.94,94806,Petrol,Dealer,Automatic,First Owner,20.3 kmpl,1432 CC,105.1 bhp,5.0
+Honda City,Honda,City,2011,1.47,123147,Diesel,Dealer,Automatic,First Owner,19.74 kmpl,,124.5 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2022,3.84,42772,Diesel,Dealer,Manual,First Owner,24.19 kmpl,1216 CC,81.1 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2015,1.27,149882,Petrol,Dealer,Manual,Second Owner,18.02 kmpl,1220 CC,84.4 bhp,5.0
+Tata Altroz,Tata,Altroz,2016,1.31,117983,Diesel,Dealer,Manual,Second Owner,22.3 kmpl,1205 CC,84.5 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2013,0.85,140985,Petrol,Individual,Automatic,Second Owner,17.63 kmpl,1029 CC,105.5 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2016,4.0,111317,Diesel,Individual,Automatic,First Owner,17.51 kmpl,2237 CC,179.7 bhp,
+Honda City,Honda,City,2015,2.97,71981,Petrol,Dealer,Automatic,First Owner,17.04 kmpl,1464 CC,120.8 bhp,5.0
+Tata Harrier,Tata,Harrier,2023,12.43,49118,Diesel,Individual,Automatic,First Owner,19.52 kmpl,1906 CC,170.7 bhp,5.0
+Kia Seltos,Kia,Seltos,2025,14.48,8623,Diesel,Individual,Manual,First Owner,19.23 kmpl,1463 CC,117.6 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2021,18.62,30760,Petrol,Individual,Manual,First Owner,9.46 kmpl,2733 CC,198.6 bhp,7.0
+Tata Punch,Tata,Punch,2013,0.85,172294,CNG,Individual,Manual,Fourth & Above Owner,25.53 km/kg,1215 CC,91.6 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2026,6.55,1760,CNG,Dealer,Manual,First Owner,29.71 km/kg,1200 CC,88.0 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2011,0.85,119257,CNG,Individual,Automatic,Second Owner,29.29 km/kg,1204 CC,88.1 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2014,1.24,109057,Diesel,Individual,Manual,First Owner,17.95 kmpl,1445 CC,77.6 bhp,7.0
+Toyota Glanza,Toyota,Glanza,2016,2.33,24428,Petrol,Individual,Automatic,First Owner,23.25 kmpl,1196 CC,84.9 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2015,0.85,151316,Petrol,Individual,Manual,First Owner,22.01 kmpl,818 CC,48.0 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2011,1.07,115532,Petrol,Individual,Manual,First Owner,19.43 kmpl,1446 CC,111.7 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2016,1.52,104999,Petrol,Trustmark Dealer,Manual,First Owner,20.97 kmpl,1243 CC,83.3 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2015,1.01,135215,Petrol,Individual,Automatic,Second Owner,19.3 kmpl,1004 CC,112.2 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2021,3.43,50446,CNG,Individual,Manual,First Owner,27.29 km/kg,1223 CC,90.5 bhp,5.0
+Honda City,Honda,City,2011,1.08,240000,Diesel,Individual,Manual,First Owner,21.36 kmpl,1548 CC,114.7 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2014,2.29,124602,Petrol,Individual,Manual,Second Owner,14.13 kmpl,2421 CC,150.5 bhp,7.0
+Tata Nexon,Tata,Nexon,2013,1.04,130038,Petrol,Dealer,Automatic,Second Owner,17.81 kmpl,1210 CC,117.8 bhp,5.0
+Tata Harrier,Tata,Harrier,2018,4.36,69770,Diesel,Individual,Manual,Second Owner,19.89 kmpl,1999 CC,160.2 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2015,0.85,144877,CNG,Individual,Automatic,First Owner,32.22 km/kg,1157 CC,92.5 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2026,10.87,5364,CNG,Individual,Manual,First Owner,27.61 km/kg,1439 CC,105.6 bhp,7.0
+Kia Sonet, Kia ,Sonet,2013,0.94,237038,Petrol,Individual,Automatic,Second Owner,19.44 kmpl,1169 CC,80.4 bhp,5.0
+Kia Seltos,Kia,Seltos,2018,4.13,52208,Diesel,Individual,Manual,Second Owner,19.69 kmpl,1439 CC,113.4 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2011,1.83,39892,Petrol,Individual,Manual,Third Owner,15.21 kmpl,2152 CC,187.4 bhp,7.0
+Kia Seltos,Kia,Seltos,2012,1.75,70535,Diesel,Individual,Automatic,Second Owner,19.31 kmpl,1457 CC,118.3 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2014,1.11,191552,Petrol,Individual,Manual,Third Owner,18.12 kmpl,1024 CC,120.5 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2015,2.48,121433,Diesel,Individual,Automatic,Third Owner,18.15 kmpl,2242 CC,192.7 bhp,7.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2026,7.28,2691,Petrol,Individual,Manual,Second Owner,21.83 kmpl,1245 CC,92.6 bhp,5.0
+Toyota Glanza, Toyota ,Glanza,2026,9.54,7393,Petrol,Individual,Automatic,First Owner,22.65 kmpl,1198 CC,92.4 bhp,5.0
+Kia Seltos,Kia,Seltos,2014,1.82,97159,Petrol,Individual,Manual,First Owner,17.26 kmpl,1492 CC,,5.0
+Mahindra XUV300,Mahindra,XUV300,2024,8.01,22948,Diesel,Individual,Manual,First Owner,21.62 kmpl,1449 CC,118.2 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2024,6.86,20160,CNG,Trustmark Dealer,Manual,First Owner,27.27 km/kg,1171 CC,91.6 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2018,1.6,37275,CNG,Individual,Manual,Fourth & Above Owner,28.87 km/kg,1208 CC,84.8 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2018,1.57,99443,Petrol,Dealer,Automatic,Second Owner,24.33 kmpl,1182 CC,84.5 bhp,5.0
+Kia Seltos,Kia,Seltos,2017,3.47,99665,Diesel,Individual,Automatic,First Owner,19.34 kmpl,1553 CC,118.8 bhp,5.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2014,2.95,72389,Diesel,Individual,Automatic,First Owner,,2173 CC,175.1 bhp,7.0
+MG Hector,MG,Hector,2023,10.74,23905,Petrol,Individual,Manual,First Owner,14.45 kmpl,1479 CC,147.2 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2016,1.1,117363,CNG,Individual,Manual,Second Owner,29.87 km/kg,1155 CC,93.2 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2012,1.36,171957,Diesel,Individual,Automatic,First Owner,21.77 kmpl,1469 CC,109.7 bhp,5.0
+Tata Tiago,Tata,Tiago,2021,2.81,52310,CNG,Individual,Automatic,First Owner,26.58 km/kg,1201 CC,80.7 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2012,4.2,60971,Diesel,Individual,Automatic,Third Owner,11.14 kmpl,2711 CC,200.6 bhp,7.0
+Honda City,Honda,City,2026,15.96,10038,Petrol,Dealer,Manual,First Owner,17.98 kmpl,1558 CC,125.3 bhp,5.0
+Renault Kwid,Renault,Kwid,2024,4.22,10957,Petrol,Individual,Automatic,First Owner,22.79 kmpl,965 CC,66.1 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2026,8.3,1200,Petrol,Individual,Manual,First Owner,23.09 kmpl,1151 CC,86.7 bhp,5.0
+Tata Harrier,Tata,Harrier,2020,5.86,93657,Diesel,Dealer,Manual,Second Owner,18.93 kmpl,2034 CC,160.0 bhp,5.0
+Honda City,Honda,City,2025,14.3,12777,Diesel,Dealer,Manual,First Owner,21.21 kmpl,1507 CC,117.3 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2017,1.82,109325,Petrol,Individual,Manual,Second Owner,16.81 kmpl,1174 CC,78.8 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2018,3.46,84296,Petrol,Dealer,Manual,Second Owner,18.31 kmpl,1451 CC,112.4 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2013,0.92,211182,Petrol,Individual,Manual,Second Owner,19.26 kmpl,1435 CC,105.6 bhp,5.0
+Kia Sonet,Kia,Sonet,2014,1.33,87281,Petrol,Individual,Automatic,Second Owner,18.96 kmpl,1191 CC,84.6 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2024,7.06,21141,CNG,Individual,Automatic,First Owner,29.7 km/kg,1154 CC,87.4 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2025,6.63,12498,CNG,Individual,Manual,First Owner,30.15 km/kg,1179 CC,93.1 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2023,5.09,25410,CNG,Individual,Automatic,First Owner,29.46 km/kg,1156 CC,86.1 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2013,0.85,188870,Diesel,Trustmark Dealer,Manual,Fourth & Above Owner,20.84 kmpl,1150 CC,82.7 bhp,5.0
+Honda Amaze,Honda,Amaze,2023,5.18,23666,Petrol,Trustmark Dealer,Automatic,Third Owner,17.65 kmpl,1167 CC,85.6 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2015,3.44,85603,Petrol,Dealer,Manual,Second Owner,14.09 kmpl,2298 CC,150.0 bhp,7.0
+Tata Nexon,Tata,Nexon,2013,0.91,151445,Diesel,Individual,Manual,Second Owner,18.94 kmpl,1183 CC,114.3 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2024,2.83,22323,CNG,Individual,Manual,First Owner,28.46 km/kg,772 CC,45.6 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2016,1.74,109998,Petrol,Individual,Automatic,Fourth & Above Owner,15.11 kmpl,2221 CC,132.9 bhp,4.0
+Honda City,Honda,City,2013,1.41,147924,Petrol,Dealer,Automatic,Second Owner,18.23 kmpl,1525 CC,121.9 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2025,14.72,7543,Diesel,Individual,Manual,First Owner,19.69 kmpl,1472 CC,109.2 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2011,3.08,176282,Petrol,Individual,Automatic,First Owner,9.58 kmpl,2717 CC,191.5 bhp,7.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2013,0.98,201311,Petrol,Individual,Manual,First Owner,,1476 CC,105.0 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2018,3.85,121435,Diesel,Individual,Automatic,First Owner,20.69 kmpl,1543 CC,116.1 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2017,2.68,46959,Petrol,Dealer,Automatic,Third Owner,19.22 kmpl,1430 CC,102.8 bhp,5.0
+MG Hector,MG,Hector,2023,8.83,26299,Petrol,Individual,Automatic,Third Owner,13.75 kmpl,1479 CC,142.2 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2021,2.91,41322,Petrol,Individual,Manual,First Owner,23.02 kmpl,1161 CC,84.4 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2015,2.44,81769,Petrol,Individual,Manual,First Owner,20.35 kmpl,1034 CC,120.4 bhp,5.0
+Honda City,Honda,City,2023,9.56,20681,Petrol,Individual,Automatic,Second Owner,17.34 kmpl,1441 CC,120.7 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2018,2.66,146693,Diesel,Individual,Manual,Second Owner,19.5 kmpl,1483 CC,114.9 bhp,
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2023,7.24,26717,CNG,Dealer,Automatic,Second Owner,24.83 km/kg,1463 CC,100.7 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2013,0.86,179153,Diesel,Dealer,Manual,Second Owner,19.25 kmpl,1485 CC,,7.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2013,2.76,100044,Petrol,Individual,Manual,First Owner,13.78 kmpl,2433 CC,,7.0
+Kia Seltos,Kia,Seltos,2014,1.36,235086,Petrol,Individual,Manual,Second Owner,16.85 kmpl,1499 CC,109.1 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2019,3.23,43839,CNG,Dealer,Automatic,First Owner,28.61 km/kg,1214 CC,90.8 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2020,4.11,53888,Petrol,Individual,Manual,Third Owner,18.49 kmpl,1033 CC,116.8 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2011,1.23,110327,Petrol,Dealer,Automatic,Second Owner,18.73 kmpl,965 CC,115.5 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2015,0.85,164519,CNG,Individual,Manual,Third Owner,28.94 km/kg,1200 CC,90.0 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2017,1.54,113099,CNG,Individual,Manual,Second Owner,27.02 km/kg,1208 CC,86.2 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2025,13.61,11957,Petrol,Individual,Automatic,First Owner,15.04 kmpl,2229 CC,131.2 bhp,4.0
+Tata Punch,Tata,Punch,2015,1.11,90738,CNG,Individual,Manual,Second Owner,25.57 km/kg,1214 CC,90.5 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2025,7.71,11334,Petrol,Individual,Automatic,First Owner,18.69 kmpl,970 CC,112.8 bhp,5.0
+Kia Sonet,Kia,Sonet,2026,10.24,8276,Diesel,Individual,Manual,First Owner,19.86 kmpl,1172 CC,78.9 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2020,8.83,60999,Diesel,Individual,Manual,Second Owner,15.13 kmpl,2450 CC,156.3 bhp,7.0
+Tata Punch,Tata,Punch,2020,2.95,60931,Petrol,Individual,Automatic,First Owner,19.7 kmpl,1210 CC,82.9 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2021,3.54,71115,Petrol,Individual,Automatic,First Owner,18.3 kmpl,959 CC,109.2 bhp,5.0
+Tata Punch,Tata,Punch,2016,0.98,117976,CNG,Individual,Manual,Second Owner,,1209 CC,83.5 bhp,5.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2011,1.44,132222,Diesel,Dealer,Manual,First Owner,17.21 kmpl,2127 CC,182.4 bhp,7.0
+Kia Sonet,Kia,Sonet,2023,6.68,28804,Diesel,Dealer,Automatic,Second Owner,21.48 kmpl,1209 CC,85.3 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2020,4.56,46187,Petrol,Individual,Manual,First Owner,17.28 kmpl,1190 CC,81.7 bhp,5.0
+MG Hector,MG,Hector,2026,18.95,6859,Diesel,Individual,Manual,First Owner,15.37 kmpl,1443 CC,145.9 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2015,1.7,111971,Petrol,Individual,Automatic,Second Owner,21.51 kmpl,1488 CC,102.2 bhp,7.0
+Tata Tiago,Tata,Tiago,2018,1.44,110863,Petrol,Individual,Automatic,First Owner,20.13 kmpl,1234 CC,89.1 bhp,5.0
+Honda Amaze,Honda,Amaze,2023,5.2,36904,Diesel,Individual,Manual,First Owner,21.59 kmpl,1159 CC,88.6 bhp,5.0
+Honda Amaze,Honda,Amaze,2017,1.79,88922,Diesel,Individual,Manual,Second Owner,22.46 kmpl,1194 CC,84.9 bhp,5.0
+MG Hector,MG,Hector,2024,14.75,19610,Diesel,Dealer,Manual,First Owner,16.48 kmpl,1399 CC,148.6 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2014,1.26,114419,Petrol,Trustmark Dealer,Automatic,First Owner,23.49 kmpl,1190 CC,93.5 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2016,1.77,115239,Petrol,Individual,Manual,First Owner,17.68 kmpl,1485 CC,115.3 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2026,12.69,1422,Petrol,Individual,Automatic,First Owner,19.3 kmpl,1499 CC,104.9 bhp,5.0
+Tata Tiago,Tata,Tiago,2018,1.53,29505,CNG,Individual,Manual,Second Owner,25.75 km/kg,1197 CC,83.8 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2019,1.73,109709,Petrol,Individual,Automatic,First Owner,23.48 kmpl,1243 CC,85.3 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2013,1.07,109046,CNG,Individual,Automatic,Third Owner,26.86 km/kg,1480 CC,105.4 bhp,7.0
+Toyota Innova Crysta, Toyota ,Innova Crysta,2024,16.36,27117,Petrol,Individual,Manual,First Owner,13.5 kmpl,2389 CC,144.8 bhp,7.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2019,2.91,72350,Petrol,Dealer,Automatic,Third Owner,19.39 kmpl,1436 CC,102.1 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2017,1.01,70970,Petrol,Individual,Manual,First Owner,22.12 kmpl,801 CC,45.8 bhp,5.0
+Tata Altroz,Tata,Altroz,2011,0.85,199641,Petrol,Individual,Automatic,Second Owner,19.81 kmpl,,83.1 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2013,1.59,54226,Diesel,Trustmark Dealer,Automatic,Second Owner,19.95 kmpl,1526 CC,112.4 bhp,
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2017,3.13,139128,Diesel,Individual,Automatic,First Owner,17.95 kmpl,2120 CC,170.7 bhp,7.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2026,7.85,7455,CNG,Dealer,Automatic,First Owner,25.59 km/kg,1191 CC,,5.0
+Skoda Octavia,Skoda,Octavia,2026,27.35,13293,Petrol,Dealer,Automatic,First Owner,15.93 kmpl,2035 CC,196.1 bhp,5.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2014,2.1,167338,Diesel,Individual,Automatic,First Owner,18.58 kmpl,2184 CC,178.9 bhp,7.0
+Mahindra Bolero,Mahindra,Bolero,2018,2.59,73531,Diesel,Individual,Manual,First Owner,17.27 kmpl,1499 CC,75.7 bhp,7.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2015,1.0,151278,Petrol,Individual,Automatic,Second Owner,23.44 kmpl,1211 CC,91.0 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2011,1.81,105508,Petrol,Individual,Automatic,First Owner,15.51 kmpl,2177 CC,178.8 bhp,7.0
+Tata Altroz,Tata,Altroz,2025,8.07,6026,CNG,Dealer,Automatic,First Owner,24.22 km/kg,1214 CC,88.4 bhp,5.0
+Honda City,Honda,City,2026,14.72,1425,Petrol,Individual,Manual,First Owner,17.81 kmpl,1445 CC,119.5 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2013,1.51,84633,Diesel,Trustmark Dealer,Manual,First Owner,17.69 kmpl,1479 CC,76.8 bhp,7.0
+Kia Seltos,Kia,Seltos,2026,15.32,8223,Petrol,Individual,Automatic,First Owner,17.88 kmpl,1513 CC,119.3 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2024,9.21,6894,CNG,Trustmark Dealer,Manual,First Owner,24.76 km/kg,1488 CC,104.3 bhp,7.0
+Tata Harrier,Tata,Harrier,2011,1.24,182714,Diesel,Dealer,Manual,Second Owner,18.57 kmpl,1951 CC,162.6 bhp,5.0
+Tata Nexon,Tata,Nexon,2022,5.73,58599,Diesel,Individual,Manual,First Owner,,1171 CC,112.7 bhp,5.0
+Renault Kwid,Renault,Kwid,2011,0.85,122024,Petrol,Individual,Automatic,Third Owner,21.86 kmpl,962 CC,68.7 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2017,1.74,82554,Petrol,Individual,Manual,First Owner,18.59 kmpl,985 CC,105.1 bhp,5.0
+Tata Nexon,Tata,Nexon,2020,3.91,53980,Petrol,Individual,Automatic,Second Owner,17.75 kmpl,1206 CC,124.3 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2026,8.64,8276,CNG,Individual,Automatic,First Owner,28.14 km/kg,1177 CC,89.4 bhp,5.0
+Honda City,Honda,City,2024,13.41,20458,Diesel,Dealer,Automatic,First Owner,19.71 kmpl,1549 CC,119.6 bhp,5.0
+Tata Harrier,Tata,Harrier,2016,2.6,163307,Diesel,Individual,Manual,First Owner,18.74 kmpl,1982 CC,167.9 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2019,3.83,45951,Petrol,Dealer,Automatic,Second Owner,21.55 kmpl,1417 CC,107.4 bhp,7.0
+Toyota Glanza,Toyota,Glanza,2012,0.85,137801,Petrol,Dealer,Manual,First Owner,21.48 kmpl,1173 CC,92.1 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2013,1.2,162420,Petrol,Individual,Automatic,Second Owner,19.53 kmpl,996 CC,120.4 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2014,0.85,153928,Diesel,Dealer,Manual,Second Owner,22.42 kmpl,1158 CC,77.9 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2012,0.85,133133,Petrol,Dealer,Manual,First Owner,25.06 kmpl,1166 CC,87.1 bhp,5.0
+Tata Harrier,Tata,Harrier,2025,18.3,13943,Diesel,Individual,Automatic,First Owner,18.03 kmpl,1938 CC,166.5 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2013,1.56,100719,Petrol,Individual,Automatic,Third Owner,17.3 kmpl,1533 CC,114.0 bhp,5.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2012,1.85,105542,Petrol,Dealer,Automatic,First Owner,16.0 kmpl,2121 CC,168.0 bhp,7.0
+Honda City,Honda,City,2015,1.85,124420,Diesel,Individual,Automatic,Third Owner,20.3 kmpl,1539 CC,121.9 bhp,5.0
+Hyundai i20,Hyundai,i20,2019,6.8,950000,Petrol,Dealer,Manual,Second Owner,20.3 kmpl,1197 CC,81.8 bhp,5.0
+Tata Harrier,Tata,Harrier,2023,13.79,36607,Diesel,Dealer,Automatic,First Owner,18.02 kmpl,1900 CC,162.9 bhp,5.0
+Kia Sonet,Kia,Sonet,2025,9.11,16973,Diesel,Individual,Manual,First Owner,20.57 kmpl,1200 CC,82.9 bhp,5.0
+Kia Sonet,Kia,Sonet,2019,3.46,38496,Petrol,Individual,Automatic,Second Owner,17.46 kmpl,1207 CC,80.7 bhp,5.0
+Tata Punch,Tata,Punch,2025,7.5,8493,Petrol,Individual,Automatic,First Owner,20.21 kmpl,1167 CC,83.2 bhp,5.0
+Tata Altroz,Tata,Altroz,2025,8.15,7023,Diesel,Individual,Automatic,First Owner,23.36 kmpl,1235 CC,83.4 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2022,6.56,52065,Petrol,Individual,Automatic,Second Owner,20.16 kmpl,992 CC,109.1 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2012,0.85,240000,CNG,Individual,Manual,Third Owner,26.82 km/kg,815 CC,45.6 bhp,5.0
+MG Hector,MG,Hector,2014,2.35,123498,Diesel,Dealer,Automatic,Second Owner,15.54 kmpl,1503 CC,143.3 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2016,1.45,120627,CNG,Trustmark Dealer,Manual,First Owner,,1216 CC,90.3 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2026,12.49,1200,CNG,Trustmark Dealer,Manual,First Owner,27.41 km/kg,1451 CC,100.2 bhp,7.0
+Tata Harrier,Tata,Harrier,2019,5.92,51774,Diesel,Dealer,Manual,Second Owner,19.39 kmpl,1931 CC,176.5 bhp,5.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2020,6.29,57764,Diesel,Individual,Automatic,Second Owner,16.56 kmpl,2276 CC,169.0 bhp,7.0
+Toyota Fortuner,Toyota,Fortuner,2017,8.76,80694,Petrol,Individual,Manual,First Owner,9.44 kmpl,2767 CC,204.2 bhp,7.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2012,0.85,151715,Petrol,Individual,Manual,First Owner,24.52 kmpl,1228 CC,89.6 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2024,17.41,25401,Petrol,Dealer,Automatic,Second Owner,14.06 kmpl,2474 CC,144.6 bhp,7.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2022,4.03,17910,CNG,Individual,Manual,First Owner,28.37 km/kg,1183 CC,86.0 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2021,3.98,38411,Petrol,Dealer,Manual,First Owner,23.4 kmpl,1178 CC,90.1 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2015,0.85,146205,CNG,Individual,Manual,Third Owner,29.95 km/kg,1242 CC,87.3 bhp,5.0
+Hyundai i20,Hyundai,i20,2025,8.39,11896,Diesel,Individual,Manual,First Owner,22.49 kmpl,1196 CC,78.5 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2016,2.03,155350,Petrol,Dealer,Automatic,Second Owner,19.65 kmpl,1035 CC,113.2 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2013,1.13,145927,Petrol,Individual,Automatic,First Owner,18.75 kmpl,1475 CC,106.4 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2021,6.73,68112,Diesel,Individual,Manual,First Owner,,1456 CC,114.8 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2019,1.15,68872,Petrol,Individual,Manual,Second Owner,23.13 kmpl,812 CC,48.2 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2025,9.76,12314,Diesel,Dealer,Manual,First Owner,18.38 kmpl,1482 CC,77.9 bhp,7.0
+Volkswagen Polo,Volkswagen,Polo,2014,0.91,93860,Petrol,Dealer,Manual,Second Owner,19.11 kmpl,,113.1 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2018,2.37,38024,CNG,Individual,Automatic,Second Owner,28.98 km/kg,1155 CC,92.4 bhp,5.0
+Tata Tiago,Tata,Tiago,2022,3.66,15302,Petrol,Individual,Automatic,Second Owner,20.95 kmpl,1229 CC,87.5 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2023,10.78,44148,Diesel,Individual,Manual,First Owner,19.05 kmpl,1457 CC,115.1 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2018,2.89,100483,Petrol,Individual,Automatic,Third Owner,15.96 kmpl,2196 CC,132.6 bhp,4.0
+Tata Punch,Tata,Punch,2024,5.29,23316,CNG,Individual,Manual,First Owner,26.67 km/kg,1205 CC,87.0 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2026,11.67,3295,Petrol,Dealer,Manual,First Owner,19.6 kmpl,1487 CC,104.8 bhp,7.0
+Tata Punch, Tata ,Punch,2013,0.85,99575,Petrol,Trustmark Dealer,Manual,Third Owner,20.1 kmpl,1222 CC,85.4 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2026,7.68,6544,Petrol,Dealer,Manual,First Owner,18.14 kmpl,1014 CC,103.3 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2022,4.14,34901,Petrol,Individual,Automatic,Second Owner,21.55 kmpl,1212 CC,86.5 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2012,0.85,168998,Petrol,Individual,Manual,Fourth & Above Owner,22.81 kmpl,801 CC,49.7 bhp,5.0
+Hyundai i20,Hyundai,i20,2011,0.85,220705,Diesel,Individual,Manual,Third Owner,24.46 kmpl,1238 CC,78.5 bhp,5.0
+Tata Harrier,Tata,Harrier,2014,2.73,76906,Diesel,Individual,Manual,Second Owner,18.75 kmpl,1944 CC,166.9 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2020,4.02,29099,Diesel,Individual,Automatic,Third Owner,19.52 kmpl,1199 CC,86.1 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2021,8.42,59719,Petrol,Individual,Manual,First Owner,16.41 kmpl,2217 CC,176.7 bhp,7.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2018,2.48,88845,CNG,Dealer,Automatic,First Owner,27.64 km/kg,1217 CC,87.9 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2018,1.88,139012,Petrol,Individual,Automatic,First Owner,22.82 kmpl,1182 CC,88.9 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2016,2.58,67193,Petrol,Individual,Automatic,First Owner,20.11 kmpl,1514 CC,102.5 bhp,5.0
+Kia Seltos,Kia,Seltos,2014,1.99,92734,Diesel,Dealer,Manual,Second Owner,19.57 kmpl,1539 CC,109.6 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2014,1.33,77541,Petrol,Individual,Automatic,First Owner,17.81 kmpl,1010 CC,111.4 bhp,5.0
+Tata Nexon,Tata,Nexon,2026,11.51,8950,Petrol,Individual,Automatic,First Owner,17.51 kmpl,1207 CC,117.1 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2022,19.67,41917,Diesel,Individual,Automatic,Second Owner,12.0 kmpl,2788 CC,211.1 bhp,7.0
+Hyundai Creta,Hyundai,Creta,2019,5.32,53516,Diesel,Individual,Automatic,Second Owner,20.26 kmpl,1467 CC,116.9 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2019,2.08,60388,Petrol,Individual,Automatic,Second Owner,24.63 kmpl,1155 CC,90.4 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2019,15.13,28788,Diesel,Individual,Automatic,First Owner,11.63 kmpl,2728 CC,204.6 bhp,7.0
+Mahindra XUV700,Mahindra,XUV700,2019,4.91,68653,Petrol,Individual,Manual,Second Owner,16.95 kmpl,,192.3 bhp,7.0
+MG Hector,MG,Hector,2012,1.73,124562,Diesel,Individual,Automatic,Second Owner,15.95 kmpl,1505 CC,147.1 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2024,7.42,8217,Petrol,Individual,Manual,First Owner,17.92 kmpl,1535 CC,112.1 bhp,5.0
+Honda City,Honda,City,2024,10.68,13412,Diesel,Individual,Manual,Second Owner,20.81 kmpl,1439 CC,120.6 bhp,5.0
+Tata Nexon,Tata,Nexon,2017,3.09,48518,Petrol,Dealer,Automatic,First Owner,16.71 kmpl,1163 CC,123.2 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2013,2.37,115467,Petrol,Individual,Automatic,Third Owner,16.7 kmpl,1975 CC,179.6 bhp,5.0
+Tata Harrier,Tata,Harrier,2012,1.65,105954,Diesel,Dealer,Manual,Second Owner,18.75 kmpl,1974 CC,163.8 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2017,1.7,71382,CNG,Individual,Automatic,Second Owner,,1154 CC,88.1 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2013,0.85,76130,Petrol,Individual,Manual,First Owner,22.78 kmpl,810 CC,48.1 bhp,5.0
+Honda Amaze, Honda ,Amaze,2026,10.51,9290,Diesel,Individual,Automatic,First Owner,20.23 kmpl,1155 CC,86.1 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2022,5.83,37958,Petrol,Individual,Manual,First Owner,17.22 kmpl,1214 CC,80.3 bhp,5.0
+Kia Seltos,Kia,Seltos,2020,6.02,38164,Petrol,Individual,Manual,First Owner,16.22 kmpl,1530 CC,111.3 bhp,5.0
+Kia Seltos,Kia,Seltos,2014,1.62,168336,Diesel,Individual,Automatic,Second Owner,19.99 kmpl,1496 CC,112.6 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2012,1.17,221489,Diesel,Individual,Manual,Second Owner,22.34 kmpl,1452 CC,115.5 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2014,2.02,147231,Petrol,Individual,Manual,First Owner,16.8 kmpl,2142 CC,185.2 bhp,7.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2023,3.49,40354,CNG,Individual,Manual,Second Owner,25.56 km/kg,1151 CC,,5.0
+Mahindra XUV300,Mahindra,XUV300,2018,2.2,55675,Diesel,Individual,Automatic,Fourth & Above Owner,20.7 kmpl,1458 CC,112.0 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2022,10.02,63946,Petrol,Individual,Automatic,First Owner,15.09 kmpl,2197 CC,182.8 bhp,7.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2011,0.85,114322,CNG,Dealer,Manual,Fourth & Above Owner,28.03 km/kg,802 CC,46.8 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2015,1.55,111558,Petrol,Individual,Manual,Third Owner,14.79 kmpl,2205 CC,133.2 bhp,4.0
+Skoda Kushaq,Skoda,Kushaq,2011,0.9,181963,Petrol,Individual,Manual,Second Owner,18.22 kmpl,975 CC,118.3 bhp,5.0
+Hyundai i20,Hyundai,i20,2026,10.96,8351,Diesel,Dealer,Automatic,First Owner,21.87 kmpl,1153 CC,78.5 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2016,1.28,136775,Petrol,Individual,Manual,Third Owner,19.32 kmpl,1491 CC,101.2 bhp,7.0
+Honda City,Honda,City,2014,1.6,145599,Petrol,Individual,Automatic,First Owner,18.48 kmpl,1526 CC,120.3 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2018,3.79,109506,Petrol,Individual,Manual,First Owner,16.87 kmpl,,113.4 bhp,5.0
+Skoda Octavia, Skoda ,Octavia,2024,20.44,11593,Petrol,Individual,Automatic,First Owner,15.52 kmpl,1983 CC,179.5 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2014,1.36,240000,Diesel,Dealer,Automatic,Second Owner,20.26 kmpl,1228 CC,81.0 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2011,0.85,190092,Petrol,Dealer,Automatic,First Owner,22.39 kmpl,1151 CC,92.5 bhp,5.0
+Tata Tiago,Tata,Tiago,2019,1.29,115983,Petrol,Trustmark Dealer,Manual,Third Owner,19.65 kmpl,1237 CC,85.4 bhp,5.0
+Tata Tiago,Tata,Tiago,2014,0.85,149667,Petrol,Individual,Manual,Second Owner,19.79 kmpl,1168 CC,88.6 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2013,3.41,55018,Petrol,Individual,Manual,First Owner,14.3 kmpl,2379 CC,143.0 bhp,7.0
+Hyundai Creta,Hyundai,Creta,2020,6.93,20665,Diesel,Individual,Manual,First Owner,19.47 kmpl,1464 CC,117.2 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2019,2.76,68043,Diesel,Individual,Manual,Second Owner,18.27 kmpl,1454 CC,76.3 bhp,7.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2024,5.98,24746,CNG,Dealer,Automatic,First Owner,29.03 km/kg,1223 CC,84.9 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2019,3.42,77017,CNG,Individual,Automatic,First Owner,26.49 km/kg,1408 CC,106.6 bhp,5.0
+Toyota Fortuner, Toyota ,Fortuner,2016,6.83,71457,Petrol,Dealer,Manual,Second Owner,9.71 kmpl,2664 CC,208.0 bhp,7.0
+Hyundai Venue,Hyundai,Venue,2026,12.04,5658,Petrol,Individual,Automatic,First Owner,17.19 kmpl,1235 CC,85.7 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2020,5.36,45805,Petrol,Individual,Manual,First Owner,18.87 kmpl,1513 CC,118.7 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2018,1.71,86609,CNG,Individual,Manual,Second Owner,29.58 km/kg,1168 CC,93.4 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2011,0.85,125131,Petrol,Individual,Manual,Second Owner,23.02 kmpl,1196 CC,91.2 bhp,5.0
+Tata Altroz,Tata,Altroz,2021,4.24,43384,Diesel,Trustmark Dealer,Manual,First Owner,21.0 kmpl,1172 CC,86.7 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2024,11.59,27866,Petrol,Dealer,Automatic,First Owner,15.37 kmpl,2225 CC,135.3 bhp,4.0
+Volkswagen Virtus,Volkswagen,Virtus,2012,1.23,197702,Petrol,Trustmark Dealer,Manual,First Owner,20.05 kmpl,1037 CC,118.3 bhp,5.0
+Skoda Octavia, Skoda ,Octavia,2025,21.47,15179,Petrol,Individual,Automatic,Second Owner,16.16 kmpl,2024 CC,181.1 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2021,2.55,49663,CNG,Individual,Manual,Second Owner,27.37 km/kg,1233 CC,84.3 bhp,5.0
+Kia Sonet,Kia,Sonet,2026,10.56,5051,Petrol,Individual,Automatic,First Owner,18.32 kmpl,1200 CC,83.5 bhp,5.0
+Tata Nexon,Tata,Nexon,2021,5.38,58445,Diesel,Dealer,Manual,First Owner,20.54 kmpl,,114.2 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2019,3.29,62086,CNG,Individual,Automatic,Second Owner,25.63 km/kg,1518 CC,99.4 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2013,0.85,172585,Petrol,Dealer,Manual,Second Owner,23.29 kmpl,1172 CC,91.4 bhp,5.0
+Maruti Suzuki Dzire, Maruti Suzuki ,Dzire,2014,1.04,157797,CNG,Trustmark Dealer,Automatic,First Owner,28.68 km/kg,1195 CC,92.6 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2024,10.98,23843,Petrol,Individual,Manual,First Owner,19.67 kmpl,1478 CC,116.0 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2020,3.26,77333,CNG,Individual,Automatic,First Owner,26.91 km/kg,1205 CC,92.9 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2011,0.85,194932,Petrol,Individual,Automatic,First Owner,21.34 kmpl,1186 CC,85.8 bhp,5.0
+Renault Kwid,Renault,Kwid,2015,0.85,182253,Petrol,Individual,Manual,Third Owner,22.11 kmpl,1038 CC,64.2 bhp,5.0
+Honda Amaze,Honda,Amaze,2013,1.25,31051,Diesel,Individual,Automatic,Third Owner,21.28 kmpl,1238 CC,89.9 bhp,5.0
+Tata Tiago,Tata,Tiago,2022,2.99,16906,Petrol,Individual,Manual,Second Owner,20.83 kmpl,1237 CC,89.5 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2017,2.43,100788,CNG,Individual,Automatic,First Owner,26.59 km/kg,1481 CC,103.1 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2022,9.23,32652,Diesel,Dealer,Manual,First Owner,16.67 kmpl,2203 CC,127.9 bhp,4.0
+Hyundai Creta, Hyundai ,Creta,2014,2.07,192500,Diesel,Dealer,Automatic,First Owner,20.21 kmpl,1502 CC,119.8 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2019,5.71,87295,Petrol,Individual,Manual,First Owner,15.07 kmpl,2226 CC,187.9 bhp,7.0
+Mahindra Thar,Mahindra,Thar,2018,3.55,86904,Diesel,Individual,Manual,Second Owner,18.16 kmpl,2218 CC,135.9 bhp,4.0
+Kia Sonet,Kia,Sonet,2011,0.85,136479,Diesel,Dealer,Automatic,Second Owner,20.4 kmpl,1162 CC,79.9 bhp,5.0
+Hyundai i20,Hyundai,i20,2015,1.18,141953,Petrol,Dealer,Manual,First Owner,21.38 kmpl,1242 CC,85.8 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2019,2.45,26010,Petrol,Individual,Manual,Second Owner,17.69 kmpl,960 CC,111.6 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2011,0.85,177054,Petrol,Dealer,Manual,Third Owner,21.41 kmpl,,88.9 bhp,5.0
+Kia Sonet,Kia,Sonet,2019,3.52,23647,Diesel,Dealer,Automatic,Third Owner,19.8 kmpl,1176 CC,86.5 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2023,13.54,29259,Petrol,Individual,Automatic,Third Owner,16.27 kmpl,2036 CC,188.2 bhp,
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2011,0.85,208706,Petrol,Dealer,Manual,First Owner,19.78 kmpl,1510 CC,103.6 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2024,7.75,27992,Diesel,Individual,Manual,First Owner,17.92 kmpl,1477 CC,72.3 bhp,7.0
+Tata Altroz,Tata,Altroz,2025,8.33,15158,Diesel,Dealer,Automatic,First Owner,22.72 kmpl,1180 CC,88.4 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2022,4.49,62685,CNG,Individual,Automatic,First Owner,29.09 km/kg,1213 CC,88.3 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2021,7.19,60091,Petrol,Individual,Manual,Second Owner,15.67 kmpl,2198 CC,190.5 bhp,7.0
+Toyota Innova Crysta, Toyota ,Innova Crysta,2025,22.12,8365,Petrol,Individual,Automatic,First Owner,12.88 kmpl,2354 CC,148.5 bhp,
+Tata Harrier,Tata,Harrier,2019,5.73,70449,Diesel,Dealer,Automatic,Second Owner,19.27 kmpl,1910 CC,162.8 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2019,2.16,50615,Petrol,Individual,Automatic,Third Owner,18.24 kmpl,1028 CC,113.8 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2026,7.65,9223,Petrol,Individual,Manual,First Owner,23.3 kmpl,1183 CC,91.7 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2019,3.69,70485,CNG,Individual,Automatic,First Owner,26.79 km/kg,1443 CC,102.4 bhp,7.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2024,3.15,6230,Petrol,Individual,Manual,First Owner,,807 CC,49.0 bhp,5.0
+Kia Seltos,Kia,Seltos,2017,2.93,91267,Diesel,Individual,Manual,Second Owner,18.7 kmpl,1519 CC,107.8 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2014,1.59,130227,Petrol,Trustmark Dealer,Manual,Second Owner,19.05 kmpl,1438 CC,111.2 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2013,1.78,49688,Petrol,Individual,Automatic,First Owner,17.81 kmpl,1152 CC,79.4 bhp,5.0
+Kia Sonet,Kia,Sonet,2018,2.99,85281,Petrol,Dealer,Automatic,First Owner,18.42 kmpl,1150 CC,77.7 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2013,0.85,186175,CNG,Dealer,Automatic,Second Owner,27.76 km/kg,1216 CC,85.2 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2011,0.85,149962,Diesel,Individual,Manual,Third Owner,17.56 kmpl,2249 CC,132.5 bhp,4.0
+Kia Sonet,Kia,Sonet,2018,2.99,52828,Diesel,Individual,Automatic,Second Owner,21.05 kmpl,1160 CC,79.1 bhp,5.0
+Tata Punch, Tata ,Punch,2022,3.86,27254,CNG,Individual,Manual,First Owner,25.81 km/kg,1242 CC,88.6 bhp,5.0
+Renault Kwid,Renault,Kwid,2021,2.34,42636,Petrol,Individual,Manual,First Owner,21.14 kmpl,1023 CC,67.4 bhp,5.0
+Honda City,Honda,City,2022,7.49,50783,Petrol,Individual,Automatic,First Owner,18.08 kmpl,1484 CC,117.3 bhp,5.0
+Tata Harrier,Tata,Harrier,2011,1.36,130658,Diesel,Individual,Automatic,Second Owner,19.54 kmpl,2012 CC,161.0 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2025,8.1,6825,Petrol,Trustmark Dealer,Manual,First Owner,23.67 kmpl,1212 CC,92.8 bhp,5.0
+Tata Altroz,Tata,Altroz,2023,5.04,26168,CNG,Individual,Automatic,First Owner,23.64 km/kg,1160 CC,90.6 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2019,7.41,60723,Petrol,Dealer,Automatic,Second Owner,16.27 kmpl,2014 CC,183.0 bhp,
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2012,0.85,159711,CNG,Individual,Manual,Second Owner,29.54 km/kg,774 CC,49.1 bhp,5.0
+Tata Harrier,Tata,Harrier,2021,7.29,62331,Diesel,Trustmark Dealer,Automatic,Third Owner,19.4 kmpl,1977 CC,169.4 bhp,5.0
+Kia Seltos,Kia,Seltos,2011,0.85,198732,Petrol,Individual,Manual,Second Owner,16.44 kmpl,1520 CC,116.9 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2026,16.23,7129,Petrol,Individual,Automatic,First Owner,19.5 kmpl,983 CC,118.6 bhp,5.0
+MG Hector,MG,Hector,2011,1.34,139742,Petrol,Trustmark Dealer,Automatic,Second Owner,14.53 kmpl,1419 CC,139.5 bhp,5.0
+Honda Amaze,Honda,Amaze,2024,7.18,17559,Petrol,Individual,Automatic,First Owner,18.03 kmpl,1159 CC,93.7 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2016,1.84,156037,CNG,Individual,Automatic,First Owner,25.71 km/kg,1405 CC,106.1 bhp,5.0
+Honda City,Honda,City,2024,11.27,26202,Petrol,Individual,Automatic,First Owner,18.52 kmpl,1553 CC,114.5 bhp,5.0
+Tata Punch,Tata,Punch,2018,1.28,137336,CNG,Trustmark Dealer,Automatic,Third Owner,25.26 km/kg,1228 CC,85.3 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2019,4.26,44814,Petrol,Individual,Manual,Second Owner,18.51 kmpl,1441 CC,115.5 bhp,5.0
+Kia Seltos,Kia,Seltos,2012,1.24,214843,Petrol,Individual,Automatic,First Owner,,1512 CC,116.8 bhp,5.0
+Tata Punch,Tata,Punch,2018,1.51,100031,Petrol,Individual,Manual,Second Owner,19.53 kmpl,1238 CC,89.9 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2015,1.58,82172,CNG,Trustmark Dealer,Automatic,First Owner,29.49 km/kg,1219 CC,87.6 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2024,17.81,21199,Petrol,Individual,Manual,First Owner,13.26 kmpl,2298 CC,152.3 bhp,7.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2012,0.85,84377,CNG,Trustmark Dealer,Manual,First Owner,27.8 km/kg,,47.1 bhp,5.0
+Tata Tiago,Tata,Tiago,2014,0.85,192568,Petrol,Dealer,Manual,First Owner,18.94 kmpl,1203 CC,81.6 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2013,1.34,108379,CNG,Individual,Automatic,First Owner,26.54 km/kg,1514 CC,107.5 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2015,2.55,77911,Petrol,Individual,Manual,First Owner,,1475 CC,117.0 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2022,10.18,28799,Diesel,Dealer,Automatic,First Owner,20.69 kmpl,1541 CC,115.0 bhp,5.0
+Honda City,Honda,City,2026,15.99,4487,Diesel,Dealer,Automatic,Second Owner,19.81 kmpl,1538 CC,114.8 bhp,5.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2019,4.58,87373,Petrol,Dealer,Automatic,Second Owner,16.24 kmpl,2146 CC,170.8 bhp,7.0
+Renault Kwid,Renault,Kwid,2015,0.92,64741,Petrol,Individual,Automatic,Second Owner,21.09 kmpl,981 CC,70.8 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2024,5.74,16956,CNG,Dealer,Manual,First Owner,27.08 km/kg,1209 CC,84.4 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2023,5.84,29734,Petrol,Dealer,Automatic,First Owner,17.97 kmpl,1007 CC,114.2 bhp,5.0
+Tata Harrier,Tata,Harrier,2019,4.34,90150,Diesel,Individual,Automatic,Third Owner,20.28 kmpl,1925 CC,166.2 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2011,0.91,108095,Diesel,Individual,Automatic,Second Owner,20.35 kmpl,,120.7 bhp,5.0
+Renault Kwid,Renault,Kwid,2026,6.34,4924,Petrol,Dealer,Automatic,First Owner,20.95 kmpl,981 CC,65.1 bhp,5.0
+Tata Harrier,Tata,Harrier,2025,17.52,18195,Diesel,Dealer,Manual,First Owner,18.4 kmpl,2004 CC,168.3 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2015,1.76,198631,Petrol,Trustmark Dealer,Manual,Second Owner,18.73 kmpl,981 CC,,5.0
+Tata Tiago, Tata ,Tiago,2017,1.06,144527,CNG,Individual,Automatic,First Owner,25.02 km/kg,1240 CC,88.0 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2012,2.46,198610,Diesel,Trustmark Dealer,Automatic,First Owner,15.84 kmpl,2352 CC,153.4 bhp,7.0
+Mahindra XUV300,Mahindra,XUV300,2014,1.06,127186,Petrol,Individual,Manual,Second Owner,18.04 kmpl,1498 CC,121.1 bhp,5.0
+Skoda Octavia,Skoda,Octavia,2016,5.24,86744,Petrol,Individual,Automatic,First Owner,16.51 kmpl,2063 CC,194.7 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2020,3.79,37911,CNG,Dealer,Automatic,First Owner,27.84 km/kg,1162 CC,92.3 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2012,2.63,177473,Petrol,Individual,Manual,Second Owner,9.54 kmpl,2766 CC,209.6 bhp,7.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2020,4.07,79844,Petrol,Dealer,Manual,First Owner,18.94 kmpl,1511 CC,99.5 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2020,3.57,92810,Petrol,Trustmark Dealer,Manual,First Owner,17.26 kmpl,1187 CC,84.4 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2023,11.19,37440,Diesel,Individual,Automatic,First Owner,19.58 kmpl,1491 CC,111.0 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2018,2.05,114826,Diesel,Trustmark Dealer,Manual,Second Owner,17.31 kmpl,1465 CC,78.0 bhp,7.0
+Honda Amaze,Honda,Amaze,2023,5.83,30491,Petrol,Individual,Manual,First Owner,17.82 kmpl,1199 CC,90.1 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2017,1.93,59824,Petrol,Individual,Manual,First Owner,18.44 kmpl,1015 CC,112.6 bhp,5.0
+MG Hector, MG ,Hector,2023,12.71,12991,Petrol,Individual,Automatic,First Owner,13.45 kmpl,1501 CC,146.4 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2022,5.65,31656,CNG,Individual,Manual,First Owner,24.75 km/kg,1502 CC,106.7 bhp,5.0
+Kia Sonet,Kia,Sonet,2012,1.1,32010,Petrol,Individual,Manual,Second Owner,18.22 kmpl,1190 CC,81.0 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2018,2.19,66982,Petrol,Dealer,Manual,First Owner,22.09 kmpl,1189 CC,88.2 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2018,1.98,125455,Diesel,Individual,Manual,First Owner,17.4 kmpl,1543 CC,71.9 bhp,7.0
+Volkswagen Virtus,Volkswagen,Virtus,2011,1.22,92966,Petrol,Individual,Manual,First Owner,18.58 kmpl,1009 CC,112.2 bhp,5.0
+Tata Harrier, Tata ,Harrier,2016,3.69,105467,Diesel,Dealer,Manual,First Owner,20.27 kmpl,1937 CC,175.4 bhp,5.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2011,1.46,172627,Petrol,Trustmark Dealer,Automatic,First Owner,16.2 kmpl,2136 CC,182.7 bhp,7.0
+Tata Harrier,Tata,Harrier,2022,9.92,66211,Diesel,Individual,Automatic,First Owner,18.64 kmpl,1895 CC,176.9 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2023,7.18,54237,CNG,Dealer,Automatic,First Owner,26.19 km/kg,1519 CC,104.6 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2012,0.85,178402,Petrol,Dealer,Automatic,Third Owner,18.68 kmpl,995 CC,105.6 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2020,9.57,30497,Petrol,Individual,Manual,First Owner,14.17 kmpl,,142.4 bhp,7.0
+Kia Seltos,Kia,Seltos,2019,4.68,74412,Petrol,Individual,Automatic,First Owner,17.16 kmpl,1461 CC,115.6 bhp,5.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2011,1.73,122575,Diesel,Trustmark Dealer,Automatic,First Owner,18.17 kmpl,2208 CC,175.1 bhp,7.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2019,1.77,21317,Petrol,Individual,Automatic,Fourth & Above Owner,24.41 kmpl,1195 CC,85.1 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2025,11.24,8340,CNG,Dealer,Automatic,First Owner,26.67 km/kg,1411 CC,105.8 bhp,7.0
+Skoda Kushaq,Skoda,Kushaq,2018,4.18,47860,Petrol,Dealer,Manual,First Owner,18.36 kmpl,993 CC,110.4 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2011,0.85,120663,CNG,Individual,Automatic,Second Owner,27.98 km/kg,1155 CC,87.8 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2017,1.54,113099,CNG,Individual,Manual,Second Owner,27.02 km/kg,1208 CC,86.2 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2021,7.08,40182,Petrol,Individual,Automatic,First Owner,15.21 kmpl,2210 CC,127.3 bhp,4.0
+MG Hector,MG,Hector,2023,13.38,27445,Diesel,Individual,Automatic,First Owner,16.19 kmpl,1459 CC,137.5 bhp,5.0
+Mahindra Bolero, Mahindra ,Bolero,2014,1.42,58822,Diesel,Individual,Manual,Second Owner,17.58 kmpl,1434 CC,76.6 bhp,7.0
+Mahindra Thar,Mahindra,Thar,2021,8.76,31688,Diesel,Dealer,Automatic,First Owner,17.78 kmpl,2122 CC,137.0 bhp,4.0
+Skoda Kushaq,Skoda,Kushaq,2019,3.82,60626,Petrol,Individual,Manual,Second Owner,18.68 kmpl,961 CC,116.8 bhp,5.0
+Kia Seltos,Kia,Seltos,2018,5.02,37996,Diesel,Trustmark Dealer,Manual,First Owner,19.01 kmpl,1506 CC,119.7 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2017,2.98,78645,Diesel,Individual,Manual,Third Owner,20.41 kmpl,1473 CC,116.2 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2025,13.17,13103,Petrol,Dealer,Automatic,Second Owner,,1027 CC,109.6 bhp,5.0
+Tata Altroz,Tata,Altroz,2017,1.56,80317,Diesel,Dealer,Automatic,Third Owner,22.15 kmpl,1242 CC,88.5 bhp,5.0
+Tata Nexon,Tata,Nexon,2023,6.79,27664,Petrol,Dealer,Manual,First Owner,18.44 kmpl,1227 CC,123.6 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2018,4.07,82519,Petrol,Dealer,Automatic,First Owner,18.74 kmpl,1503 CC,108.0 bhp,5.0
+Kia Sonet,Kia,Sonet,2018,2.41,109917,Diesel,Individual,Manual,First Owner,20.74 kmpl,1237 CC,81.4 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2022,6.83,63523,Petrol,Dealer,Automatic,Second Owner,19.25 kmpl,1005 CC,116.0 bhp,5.0
+Kia Sonet,Kia,Sonet,2021,5.7,57369,Diesel,Individual,Automatic,First Owner,21.29 kmpl,1241 CC,80.4 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2017,2.15,64146,Petrol,Individual,Manual,Fourth & Above Owner,19.32 kmpl,1003 CC,113.3 bhp,5.0
+Honda Amaze,Honda,Amaze,2025,8.02,4493,Diesel,Individual,Manual,First Owner,21.39 kmpl,1184 CC,86.6 bhp,5.0
+Kia Seltos,Kia,Seltos,2018,5.12,77835,Diesel,Trustmark Dealer,Automatic,First Owner,19.1 kmpl,1438 CC,116.8 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2021,3.03,92748,Petrol,Individual,Manual,First Owner,23.46 kmpl,1184 CC,93.7 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2020,2.57,93264,Petrol,Individual,Manual,First Owner,18.7 kmpl,1015 CC,106.2 bhp,5.0
+Kia Sonet,Kia,Sonet,2026,11.06,7784,Petrol,Dealer,Automatic,First Owner,18.84 kmpl,1202 CC,80.5 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2018,2.18,76964,CNG,Individual,Manual,First Owner,28.47 km/kg,1214 CC,89.6 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2021,2.4,47572,Petrol,Individual,Manual,Second Owner,23.38 kmpl,1198 CC,87.3 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2020,2.82,87510,Petrol,Dealer,Manual,First Owner,18.31 kmpl,1019 CC,111.5 bhp,5.0
+Hyundai i20,Hyundai,i20,2014,0.97,116425,Diesel,Individual,Automatic,Third Owner,22.82 kmpl,1206 CC,85.5 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2024,4.41,10320,CNG,Individual,Automatic,Second Owner,30.39 km/kg,1241 CC,86.7 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2013,0.9,167739,Diesel,Dealer,Automatic,First Owner,23.26 kmpl,1175 CC,79.2 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2012,0.85,157121,Petrol,Individual,Manual,Third Owner,22.87 kmpl,1244 CC,86.0 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2014,3.97,148478,Petrol,Trustmark Dealer,Automatic,Second Owner,10.15 kmpl,2786 CC,196.6 bhp,7.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2012,1.33,166455,Diesel,Dealer,Automatic,Third Owner,18.35 kmpl,2171 CC,178.4 bhp,7.0
+Skoda Kushaq,Skoda,Kushaq,2021,5.34,78958,Petrol,Individual,Manual,First Owner,18.06 kmpl,959 CC,115.4 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2014,1.29,200599,Petrol,Individual,Manual,Second Owner,19.71 kmpl,996 CC,115.3 bhp,5.0
+MG Hector,MG,Hector,2012,1.6,240000,Petrol,Dealer,Automatic,First Owner,14.01 kmpl,1451 CC,143.0 bhp,5.0
+Honda City,Honda,City,2011,1.2,240000,Petrol,Individual,Automatic,First Owner,17.91 kmpl,1452 CC,117.0 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2024,5.19,25401,Petrol,Individual,Manual,First Owner,,1240 CC,81.6 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2024,6.78,18690,Petrol,Trustmark Dealer,Manual,First Owner,22.83 kmpl,1171 CC,91.4 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2014,1.28,60339,Petrol,Individual,Manual,First Owner,21.97 kmpl,1196 CC,86.4 bhp,5.0
+Maruti Suzuki Brezza, Maruti Suzuki ,Brezza,2015,2.02,102693,CNG,Dealer,Automatic,First Owner,26.58 km/kg,1470 CC,96.9 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2019,1.03,83316,Petrol,Dealer,Manual,Second Owner,21.02 kmpl,788 CC,49.4 bhp,5.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2019,1.56,50243,Petrol,Individual,Manual,Third Owner,25.3 kmpl,1195 CC,91.4 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2012,1.23,197115,Petrol,Dealer,Automatic,Second Owner,20.28 kmpl,1020 CC,110.8 bhp,5.0
+Tata Tiago,Tata,Tiago,2016,1.09,91785,Petrol,Individual,Automatic,Second Owner,20.03 kmpl,1231 CC,85.4 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2013,3.83,125113,Diesel,Dealer,Automatic,Third Owner,11.98 kmpl,2780 CC,205.8 bhp,7.0
+Renault Kwid,Renault,Kwid,2016,0.85,99877,Petrol,Dealer,Automatic,Fourth & Above Owner,21.5 kmpl,968 CC,65.2 bhp,5.0
+Kia Sonet,Kia,Sonet,2023,6.76,46978,Diesel,Dealer,Manual,First Owner,19.98 kmpl,1162 CC,86.4 bhp,5.0
+Renault Kwid,Renault,Kwid,2024,3.77,20590,Petrol,Individual,Manual,First Owner,20.4 kmpl,1036 CC,66.2 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2017,2.62,44546,Petrol,Individual,Automatic,Second Owner,17.4 kmpl,1517 CC,120.0 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2021,6.18,51076,Petrol,Dealer,Manual,First Owner,,1500 CC,119.2 bhp,5.0
+Tata Punch,Tata,Punch,2020,2.28,70049,CNG,Dealer,Manual,Second Owner,25.37 km/kg,1175 CC,86.4 bhp,5.0
+Honda Amaze,Honda,Amaze,2018,2.43,67998,Diesel,Dealer,Automatic,Third Owner,20.17 kmpl,1174 CC,86.6 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2023,7.46,31273,CNG,Individual,Automatic,First Owner,25.88 km/kg,1420 CC,99.7 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2023,4.46,25387,Petrol,Individual,Manual,Second Owner,23.02 kmpl,1150 CC,92.7 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2011,1.09,74553,Petrol,Dealer,Automatic,Second Owner,17.74 kmpl,,83.8 bhp,5.0
+Maruti Suzuki Alto 800, Maruti Suzuki ,Alto 800,2023,2.75,41813,Petrol,Trustmark Dealer,Manual,First Owner,22.47 kmpl,807 CC,46.7 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2016,2.55,169356,Petrol,Individual,Manual,Second Owner,,2173 CC,181.6 bhp,7.0
+Skoda Octavia,Skoda,Octavia,2023,16.11,31743,Petrol,Individual,Automatic,First Owner,16.66 kmpl,1933 CC,189.9 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2020,2.79,76878,CNG,Dealer,Automatic,Second Owner,30.26 km/kg,1229 CC,85.4 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2013,2.66,231903,Petrol,Trustmark Dealer,Automatic,First Owner,13.36 kmpl,2385 CC,155.0 bhp,7.0
+Tata Tiago,Tata,Tiago,2011,0.85,132812,Petrol,Trustmark Dealer,Manual,Second Owner,20.57 kmpl,1157 CC,84.6 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2012,0.98,102995,Petrol,Individual,Manual,Second Owner,20.59 kmpl,1456 CC,103.1 bhp,7.0
+Mahindra XUV700, Mahindra ,XUV700,2023,15.49,29207,Diesel,Individual,Automatic,First Owner,18.25 kmpl,2116 CC,189.7 bhp,7.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2012,0.85,200045,Petrol,Individual,Automatic,First Owner,,1238 CC,92.7 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2016,1.25,122148,CNG,Dealer,Automatic,Second Owner,,1156 CC,90.5 bhp,5.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2013,1.71,126678,Petrol,Individual,Manual,First Owner,15.52 kmpl,2213 CC,171.9 bhp,7.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2011,0.85,194964,Petrol,Individual,Manual,Second Owner,22.95 kmpl,1227 CC,85.8 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2015,1.56,65857,Petrol,Dealer,Manual,First Owner,18.96 kmpl,1013 CC,109.6 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2019,9.5,115718,Diesel,Individual,Automatic,Third Owner,11.04 kmpl,2749 CC,192.2 bhp,7.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2021,1.82,38311,CNG,Dealer,Manual,First Owner,28.65 km/kg,772 CC,45.8 bhp,5.0
+Tata Nexon,Tata,Nexon,2025,10.78,2624,Petrol,Trustmark Dealer,Manual,First Owner,17.66 kmpl,1167 CC,119.3 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2023,9.97,17239,Diesel,Individual,Manual,First Owner,16.46 kmpl,2229 CC,131.8 bhp,4.0
+Kia Seltos,Kia,Seltos,2023,9.97,43105,Petrol,Dealer,Automatic,First Owner,16.32 kmpl,1463 CC,115.5 bhp,
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2018,2.74,86658,Petrol,Trustmark Dealer,Manual,Second Owner,19.93 kmpl,,105.4 bhp,7.0
+Kia Seltos,Kia,Seltos,2014,1.34,142225,Petrol,Trustmark Dealer,Automatic,Third Owner,16.96 kmpl,1529 CC,117.2 bhp,5.0
+MG Hector,MG,Hector,2013,1.96,96832,Petrol,Individual,Automatic,Second Owner,13.26 kmpl,1409 CC,140.3 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2019,4.97,59670,Diesel,Individual,Automatic,Second Owner,17.65 kmpl,2244 CC,137.4 bhp,4.0
+Mahindra Thar, Mahindra ,Thar,2021,6.7,88750,Diesel,Individual,Automatic,First Owner,18.29 kmpl,2247 CC,127.1 bhp,4.0
+Renault Kwid,Renault,Kwid,2012,0.85,102404,Petrol,Dealer,Automatic,Third Owner,20.64 kmpl,1005 CC,70.9 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2017,1.96,59359,Petrol,Dealer,Manual,Second Owner,19.25 kmpl,993 CC,,5.0
+Hyundai Verna,Hyundai,Verna,2019,3.64,86568,Diesel,Trustmark Dealer,Manual,Third Owner,20.74 kmpl,1455 CC,114.0 bhp,5.0
+Hyundai i20, Hyundai ,i20,2016,2.52,36520,Diesel,Individual,Automatic,First Owner,22.54 kmpl,1216 CC,84.4 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2024,4.99,42732,Petrol,Individual,Automatic,Second Owner,20.94 kmpl,1218 CC,78.2 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2013,2.07,56418,Petrol,Individual,Automatic,First Owner,20.34 kmpl,1000 CC,113.7 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2018,3.49,73144,Petrol,Individual,Automatic,Second Owner,20.3 kmpl,997 CC,115.9 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2011,0.85,176769,Petrol,Trustmark Dealer,Manual,Second Owner,22.91 kmpl,1153 CC,92.7 bhp,5.0
+Tata Tiago,Tata,Tiago,2011,0.85,147726,Petrol,Dealer,Manual,First Owner,21.13 kmpl,1245 CC,87.8 bhp,5.0
+Hyundai i20,Hyundai,i20,2012,1.19,81643,Diesel,Dealer,Manual,First Owner,23.38 kmpl,1170 CC,79.2 bhp,5.0
+Tata Tiago,Tata,Tiago,2011,0.85,148492,Petrol,Dealer,Automatic,Second Owner,19.81 kmpl,1202 CC,80.9 bhp,5.0
+Hyundai Verna,Hyundai,Verna,2011,1.26,127587,Petrol,Individual,Automatic,First Owner,19.53 kmpl,1446 CC,108.4 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2017,2.37,122794,CNG,Dealer,Automatic,First Owner,26.41 km/kg,1483 CC,105.4 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2022,8.08,42713,Petrol,Individual,Manual,First Owner,14.68 kmpl,2124 CC,136.5 bhp,4.0
+Tata Punch,Tata,Punch,2022,4.1,20391,CNG,Dealer,Manual,Second Owner,24.24 km/kg,1175 CC,88.5 bhp,5.0
+Tata Harrier,Tata,Harrier,2014,2.39,134720,Diesel,Individual,Automatic,First Owner,18.54 kmpl,1992 CC,166.6 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2023,8.87,22508,Petrol,Individual,Manual,First Owner,18.77 kmpl,1006 CC,120.1 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2021,8.84,43055,Petrol,Individual,Manual,First Owner,15.75 kmpl,2255 CC,193.2 bhp,7.0
+Mahindra XUV300,Mahindra,XUV300,2025,10.12,11116,Petrol,Dealer,Automatic,First Owner,18.4 kmpl,1476 CC,115.3 bhp,5.0
+Kia Sonet,Kia,Sonet,2013,0.96,134033,Diesel,Individual,Automatic,Third Owner,21.44 kmpl,1179 CC,85.3 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2023,4.81,57824,Petrol,Individual,Manual,First Owner,22.9 kmpl,1190 CC,91.5 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2012,2.55,161583,Petrol,Dealer,Manual,Third Owner,10.31 kmpl,2763 CC,210.0 bhp,7.0
+Honda Amaze,Honda,Amaze,2021,4.69,42789,Petrol,Trustmark Dealer,Automatic,First Owner,18.94 kmpl,1205 CC,85.1 bhp,5.0
+Mahindra Thar, Mahindra ,Thar,2015,1.87,132536,Petrol,Dealer,Manual,First Owner,15.96 kmpl,2231 CC,125.0 bhp,4.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2025,8.2,11452,Petrol,Dealer,Automatic,First Owner,23.56 kmpl,1176 CC,86.9 bhp,5.0
+Renault Kwid,Renault,Kwid,2017,1.03,52812,Petrol,Trustmark Dealer,Automatic,Fourth & Above Owner,21.93 kmpl,991 CC,68.1 bhp,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2014,2.13,58888,Petrol,Dealer,Automatic,First Owner,19.69 kmpl,1414 CC,,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2011,0.85,208991,Petrol,Individual,Automatic,Second Owner,23.47 kmpl,1205 CC,84.1 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2011,2.53,80794,Diesel,Individual,Manual,First Owner,16.24 kmpl,2300 CC,148.0 bhp,7.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2011,0.85,118854,Petrol,Trustmark Dealer,Manual,Third Owner,20.94 kmpl,1465 CC,105.4 bhp,7.0
+Volkswagen Polo,Volkswagen,Polo,2026,7.73,8530,Petrol,Individual,Manual,First Owner,17.95 kmpl,980 CC,108.2 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2015,2.39,66032,Petrol,Trustmark Dealer,Automatic,First Owner,17.65 kmpl,1167 CC,82.3 bhp,5.0
+Tata Nexon, Tata ,Nexon,2020,4.37,62761,Petrol,Individual,Automatic,First Owner,16.87 kmpl,1184 CC,120.8 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2021,5.04,66945,Diesel,Individual,Automatic,First Owner,20.81 kmpl,1459 CC,121.2 bhp,5.0
+Kia Sonet,Kia,Sonet,2012,0.85,224785,Petrol,Individual,Automatic,Fourth & Above Owner,17.5 kmpl,1153 CC,83.1 bhp,
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2015,1.58,105096,Petrol,Individual,Automatic,Second Owner,20.61 kmpl,1434 CC,97.5 bhp,7.0
+Renault Kwid,Renault,Kwid,2021,2.36,45762,Petrol,Dealer,Manual,First Owner,20.83 kmpl,1000 CC,64.4 bhp,5.0
+Kia Sonet,Kia,Sonet,2017,2.08,97205,Petrol,Individual,Automatic,Second Owner,19.4 kmpl,1214 CC,78.4 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2025,13.81,5698,Petrol,Individual,Automatic,First Owner,,2235 CC,135.1 bhp,4.0
+Honda Amaze,Honda,Amaze,2013,1.4,69072,Diesel,Trustmark Dealer,Manual,First Owner,21.33 kmpl,1162 CC,93.3 bhp,5.0
+Maruti Suzuki Swift,Maruti Suzuki,Swift,2018,1.52,72424,CNG,Dealer,Manual,Third Owner,27.98 km/kg,1179 CC,85.6 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2025,6.68,19610,Petrol,Individual,Manual,First Owner,19.24 kmpl,1034 CC,104.8 bhp,5.0
+MG Hector,MG,Hector,2023,11.66,21382,Petrol,Individual,Automatic,First Owner,12.97 kmpl,1441 CC,145.5 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2021,3.63,37894,Petrol,Individual,Manual,Second Owner,23.15 kmpl,,87.2 bhp,5.0
+Skoda Kushaq,Skoda,Kushaq,2014,1.86,89140,Petrol,Dealer,Manual,Second Owner,19.12 kmpl,978 CC,119.1 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2019,2.93,47749,Diesel,Individual,Manual,Second Owner,17.85 kmpl,1540 CC,72.7 bhp,7.0
+Skoda Kushaq,Skoda,Kushaq,2015,2.19,93567,Petrol,Individual,Manual,First Owner,19.95 kmpl,965 CC,109.9 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2019,2.65,63533,Petrol,Trustmark Dealer,Automatic,Second Owner,18.83 kmpl,1033 CC,114.8 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2013,0.85,155618,CNG,Individual,Manual,Third Owner,27.14 km/kg,787 CC,47.2 bhp,5.0
+Tata Punch,Tata,Punch,2019,2.07,91884,CNG,Dealer,Automatic,Second Owner,25.48 km/kg,1186 CC,82.6 bhp,5.0
+Tata Tiago,Tata,Tiago,2014,0.85,67812,Petrol,Individual,Manual,Second Owner,20.23 kmpl,1178 CC,88.2 bhp,5.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2021,13.71,38107,Petrol,Dealer,Automatic,First Owner,14.4 kmpl,2338 CC,147.6 bhp,7.0
+Renault Kwid,Renault,Kwid,2019,1.49,100046,Petrol,Dealer,Manual,First Owner,21.99 kmpl,980 CC,68.2 bhp,5.0
+Tata Tiago,Tata,Tiago,2018,1.35,130509,CNG,Trustmark Dealer,Automatic,First Owner,24.82 km/kg,1236 CC,81.6 bhp,5.0
+Toyota Innova Crysta, Toyota ,Innova Crysta,2016,4.42,103842,Petrol,Trustmark Dealer,Automatic,Second Owner,13.84 kmpl,2432 CC,155.6 bhp,7.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2016,1.54,108969,Petrol,Dealer,Automatic,Second Owner,21.27 kmpl,1185 CC,90.4 bhp,5.0
+Tata Harrier,Tata,Harrier,2019,5.95,81525,Diesel,Dealer,Automatic,Second Owner,20.14 kmpl,2002 CC,171.5 bhp,5.0
+MG Hector,MG,Hector,2026,19.53,6908,Diesel,Trustmark Dealer,Manual,First Owner,16.06 kmpl,1495 CC,139.0 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2011,0.85,51149,Petrol,Individual,Manual,Second Owner,,1009 CC,107.8 bhp,
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2025,7.68,5207,CNG,Individual,Manual,First Owner,28.18 km/kg,1224 CC,88.7 bhp,5.0
+Tata Tiago,Tata,Tiago,2023,3.28,35454,CNG,Individual,Manual,Second Owner,24.37 km/kg,1231 CC,89.3 bhp,5.0
+Renault Kwid,Renault,Kwid,2024,3.5,24770,Petrol,Individual,Manual,First Owner,20.85 kmpl,988 CC,64.4 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2022,4.24,44939,Petrol,Individual,Automatic,Second Owner,22.35 kmpl,1212 CC,85.0 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2021,2.9,55693,Petrol,Trustmark Dealer,Manual,Third Owner,21.24 kmpl,1209 CC,85.4 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2019,2.74,78016,Petrol,Individual,Automatic,First Owner,22.63 kmpl,1195 CC,84.3 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2026,22.5,8337,Diesel,Dealer,Automatic,Second Owner,17.96 kmpl,2214 CC,175.2 bhp,7.0
+Tata Nexon,Tata,Nexon,2013,1.26,83989,Diesel,Individual,Automatic,Third Owner,,1195 CC,121.0 bhp,5.0
+Mahindra XUV700,Mahindra,XUV700,2024,14.2,27646,Petrol,Individual,Manual,First Owner,15.85 kmpl,2225 CC,175.3 bhp,7.0
+Hyundai Grand i10 Nios, Hyundai ,Grand i10 Nios,2011,0.85,154279,Petrol,Dealer,Manual,First Owner,19.89 kmpl,1154 CC,86.4 bhp,5.0
+Honda City, Honda ,City,2026,14.73,1641,Petrol,Individual,Manual,First Owner,17.53 kmpl,1523 CC,118.0 bhp,5.0
+Tata Tiago,Tata,Tiago,2012,0.85,197757,CNG,Individual,Automatic,Third Owner,26.77 km/kg,1219 CC,84.6 bhp,5.0
+Maruti Suzuki Alto 800, Maruti Suzuki ,Alto 800,2016,0.85,102402,Petrol,Trustmark Dealer,Manual,Second Owner,23.15 kmpl,798 CC,45.8 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2024,6.44,17474,Diesel,Individual,Automatic,First Owner,24.21 kmpl,,79.5 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2018,4.02,58040,Petrol,Individual,Manual,First Owner,15.8 kmpl,2173 CC,123.8 bhp,4.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2013,2.72,56176,Diesel,Dealer,Manual,First Owner,16.58 kmpl,2208 CC,163.8 bhp,7.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2023,7.22,25794,CNG,Dealer,Automatic,Second Owner,25.72 km/kg,1474 CC,101.4 bhp,5.0
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2013,1.69,149443,Diesel,Dealer,Manual,Second Owner,17.57 kmpl,2256 CC,172.8 bhp,7.0
+Toyota Fortuner,Toyota,Fortuner,2022,23.31,19048,Petrol,Individual,Automatic,First Owner,9.6 kmpl,2715 CC,211.4 bhp,7.0
+Maruti Suzuki Wagon R,Maruti Suzuki,Wagon R,2023,3.81,30844,CNG,Individual,Manual,First Owner,32.06 km/kg,1200 CC,89.9 bhp,
+Tata Harrier,Tata,Harrier,2022,13.09,9636,Diesel,Dealer,Automatic,First Owner,19.12 kmpl,1959 CC,164.0 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2013,0.85,126779,Diesel,Dealer,Manual,Fourth & Above Owner,18.53 kmpl,1436 CC,75.7 bhp,7.0
+Hyundai Venue,Hyundai,Venue,2020,4.51,26508,Petrol,Dealer,Manual,First Owner,18.17 kmpl,1160 CC,86.5 bhp,5.0
+Maruti Suzuki Baleno, Maruti Suzuki ,Baleno,2024,5.5,23090,Petrol,Individual,Automatic,Second Owner,22.02 kmpl,1243 CC,,5.0
+Maruti Suzuki Brezza,Maruti Suzuki,Brezza,2015,1.7,103022,CNG,Individual,Automatic,First Owner,26.72 km/kg,1443 CC,104.7 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2023,6.5,38257,Diesel,Trustmark Dealer,Manual,First Owner,18.08 kmpl,1511 CC,74.2 bhp,7.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2019,1.11,75234,CNG,Dealer,Manual,Second Owner,28.09 km/kg,778 CC,48.1 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2020,6.37,52237,Diesel,Individual,Automatic,First Owner,,2152 CC,130.8 bhp,4.0
+Toyota Innova Crysta, Toyota ,Innova Crysta,2016,4.46,62602,Petrol,Dealer,Automatic,Third Owner,13.02 kmpl,2351 CC,147.5 bhp,7.0
+Mahindra XUV700,Mahindra,XUV700,2012,1.9,138814,Petrol,Individual,Automatic,First Owner,16.3 kmpl,2217 CC,175.4 bhp,7.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2022,11.55,50463,Petrol,Dealer,Manual,Second Owner,12.89 kmpl,2426 CC,146.5 bhp,7.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2026,11.85,3359,Petrol,Individual,Manual,First Owner,19.44 kmpl,1501 CC,101.0 bhp,7.0
+Renault Kwid,Renault,Kwid,2026,5.86,4639,Petrol,Individual,Automatic,First Owner,21.78 kmpl,,66.5 bhp,5.0
+MG Hector,MG,Hector,2020,6.36,83100,Diesel,Individual,Manual,First Owner,16.21 kmpl,1485 CC,138.5 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2014,0.88,135159,Petrol,Individual,Manual,First Owner,18.35 kmpl,1021 CC,104.9 bhp,5.0
+Honda Amaze,Honda,Amaze,2012,0.85,138855,Petrol,Individual,Automatic,Second Owner,18.56 kmpl,1232 CC,92.9 bhp,5.0
+Mahindra Thar,Mahindra,Thar,2021,6.65,54958,Diesel,Dealer,Automatic,Second Owner,18.26 kmpl,2222 CC,133.7 bhp,4.0
+Skoda Octavia,Skoda,Octavia,2014,3.11,111482,Petrol,Individual,Automatic,Second Owner,16.07 kmpl,1988 CC,197.4 bhp,5.0
+Volkswagen Polo,Volkswagen,Polo,2020,3.47,40083,Petrol,Dealer,Manual,First Owner,18.4 kmpl,1001 CC,113.9 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2022,4.62,57240,Petrol,Individual,Automatic,Second Owner,17.19 kmpl,1483 CC,121.5 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2023,2.62,33166,Petrol,Individual,Manual,First Owner,22.58 kmpl,813 CC,46.3 bhp,5.0
+Maruti Suzuki Ertiga, Maruti Suzuki ,Ertiga,2019,3.48,51879,Petrol,Dealer,Manual,Second Owner,21.14 kmpl,1449 CC,99.4 bhp,7.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2012,0.85,199257,CNG,Dealer,Automatic,Third Owner,30.05 km/kg,1199 CC,90.4 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2022,6.48,28168,Diesel,Trustmark Dealer,Manual,First Owner,17.18 kmpl,1489 CC,77.6 bhp,7.0
+Toyota Innova Crysta,Toyota,Innova Crysta,2019,9.04,28384,Diesel,Individual,Automatic,Second Owner,16.08 kmpl,2486 CC,143.6 bhp,7.0
+Hyundai i20, Hyundai ,i20,2020,3.57,73489,Diesel,Dealer,Manual,First Owner,23.46 kmpl,1191 CC,80.6 bhp,5.0
+Hyundai Grand i10 Nios,Hyundai,Grand i10 Nios,2015,1.4,67004,CNG,Individual,Automatic,First Owner,25.75 km/kg,1237 CC,80.4 bhp,5.0
+Volkswagen Virtus,Volkswagen,Virtus,2022,8.28,29974,Petrol,Individual,Automatic,First Owner,18.97 kmpl,997 CC,115.4 bhp,5.0
+Toyota Glanza,Toyota,Glanza,2011,0.85,148379,CNG,Individual,Automatic,First Owner,27.57 km/kg,1235 CC,91.8 bhp,5.0
+MG Hector,MG,Hector,2014,1.48,119255,Diesel,Individual,Manual,Fourth & Above Owner,14.8 kmpl,1469 CC,137.0 bhp,5.0
+Hyundai Venue,Hyundai,Venue,2012,0.98,182976,Diesel,Individual,Automatic,Second Owner,18.81 kmpl,1215 CC,79.5 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2026,44.29,6515,Diesel,Individual,Manual,First Owner,12.09 kmpl,2839 CC,209.3 bhp,7.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2012,0.85,212868,CNG,Individual,Manual,First Owner,28.58 km/kg,792 CC,48.6 bhp,5.0
+Hyundai Creta,Hyundai,Creta,2022,8.34,37773,Petrol,Individual,Manual,First Owner,18.4 kmpl,1445 CC,114.1 bhp,5.0
+Toyota Fortuner,Toyota,Fortuner,2019,11.63,27775,Petrol,Dealer,Manual,Second Owner,9.61 kmpl,2706 CC,211.6 bhp,7.0
+Skoda Octavia,Skoda,Octavia,2015,3.27,66233,Petrol,Dealer,Automatic,Fourth & Above Owner,16.46 kmpl,1919 CC,184.1 bhp,5.0
+Maruti Suzuki Alto 800,Maruti Suzuki,Alto 800,2023,2.3,30852,Petrol,Individual,Manual,First Owner,21.58 kmpl,827 CC,50.0 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2017,1.92,61163,Petrol,Individual,Manual,Third Owner,19.67 kmpl,1475 CC,96.9 bhp,7.0
+Volkswagen Polo,Volkswagen,Polo,2025,7.87,5017,Petrol,Individual,Automatic,First Owner,18.93 kmpl,1000 CC,104.2 bhp,5.0
+Maruti Suzuki Ertiga,Maruti Suzuki,Ertiga,2024,9.81,7406,CNG,Individual,Automatic,First Owner,25.75 km/kg,1494 CC,107.0 bhp,7.0
+Hyundai Venue,Hyundai,Venue,2015,1.8,95581,Petrol,Individual,Automatic,First Owner,16.53 kmpl,1184 CC,78.9 bhp,5.0
+Tata Nexon,Tata,Nexon,2019,3.65,75005,Petrol,Individual,Automatic,First Owner,16.74 kmpl,1197 CC,124.8 bhp,5.0
+Mahindra Thar, Mahindra ,Thar,2015,1.93,188491,Diesel,Individual,Manual,First Owner,16.96 kmpl,2190 CC,137.1 bhp,4.0
+Hyundai i20,Hyundai,i20,2014,1.48,61023,Diesel,Individual,Manual,Second Owner,23.74 kmpl,1234 CC,83.1 bhp,5.0
+Maruti Suzuki Baleno,Maruti Suzuki,Baleno,2011,0.85,135582,Petrol,Trustmark Dealer,Manual,First Owner,21.72 kmpl,1243 CC,85.7 bhp,5.0
+Maruti Suzuki Dzire,Maruti Suzuki,Dzire,2026,8.5,10960,Petrol,Dealer,Automatic,First Owner,21.13 kmpl,1203 CC,86.9 bhp,5.0
+Mahindra Bolero,Mahindra,Bolero,2017,1.71,118688,Diesel,Individual,Manual,Second Owner,18.45 kmpl,1535 CC,72.7 bhp,7.0
+Renault Kwid,Renault,Kwid,2022,3.21,31584,Petrol,Dealer,Automatic,First Owner,20.59 kmpl,1026 CC,64.8 bhp,5.0
+Mahindra XUV300,Mahindra,XUV300,2023,6.45,46677,Petrol,Individual,Automatic,First Owner,17.38 kmpl,1459 CC,113.1 bhp,5.0
+Hyundai i20,Hyundai,i20,2015,1.22,214880,Diesel,Individual,Manual,First Owner,,1235 CC,86.0 bhp,5.0
+Tata Punch,Tata,Punch,2020,2.44,58122,CNG,Individual,Automatic,Second Owner,26.98 km/kg,1177 CC,86.5 bhp,
+Mahindra Scorpio-N,Mahindra,Scorpio-N,2017,4.55,50032,Petrol,Dealer,Automatic,Second Owner,15.11 kmpl,2234 CC,176.0 bhp,7.0
+Hyundai i20,Hyundai,i20,2014,1.21,126684,Diesel,Individual,Manual,First Owner,22.43 kmpl,1166 CC,82.8 bhp,5.0
+Tata Altroz,Tata,Altroz,2023,5.51,12515,Diesel,Individual,Manual,First Owner,21.67 kmpl,1191 CC,83.5 bhp,5.0
